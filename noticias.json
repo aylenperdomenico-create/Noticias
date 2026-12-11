@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-10",
+  "titulo": "Lo que pasó el jueves 10 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street cae 3%: dudas sobre la IA y temor a más subas de tasas",
+      "texto": "El Dow Jones perdió 1.587 puntos (-3,1%), el S&P 500 bajó 2,9% hasta 7.046,57 y el Nasdaq retrocedió 3%. Los once sectores del S&P cerraron en rojo y el índice de semiconductores cayó 4,7%, con Nvidia en baja de 5,5% después de que la empresa reconociera que sus socios de centros de datos tienen dificultades para conseguir financiamiento.",
+      "porque": "Cuando el mercado duda de que las grandes inversiones en inteligencia artificial puedan financiarse, recalcula las ganancias futuras de esas empresas y paga menos por sus acciones. Si además las tasas suben, esas ganancias futuras valen menos hoy."
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "La inflación de EE.UU. se mantuvo en 3,7% tras la suba de la Fed",
+      "texto": "Los precios al consumidor bajaron 0,1% en noviembre por el abaratamiento de la nafta, pero la variación interanual quedó en 3,7% y la inflación núcleo subió a 2,9%. El dato llegó un día después de que la Reserva Federal subiera su tasa 0,25 puntos porcentuales, al rango de 4% a 4,25%, y anticipara dos aumentos más para 2027.",
+      "porque": "La inflación núcleo, que excluye alimentos y energía, muestra la tendencia de fondo de los precios. Si no cede, la Fed tiene motivos para seguir subiendo tasas, lo que encarece el crédito y le resta atractivo a las acciones frente a los bonos."
+    },
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "El dólar se fortalece y el oro cae más de 3%",
+      "texto": "El índice que mide al dólar frente a las principales monedas subió cerca de 1,1%, hasta la zona de 105,7. El oro cayó más de 3% y quedó por debajo de USD 3.700 la onza, mientras que la plata se desplomó alrededor de 8%.",
+      "porque": "Con tasas más altas en EE.UU., tener dólares rinde más y el oro, que no paga intereses, pierde atractivo. Además, como el oro cotiza en dólares, un dólar más fuerte lo encarece para quienes compran con otras monedas."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país sube a 923 puntos pese a señales de recompra",
+      "texto": "El riesgo país que calcula J.P. Morgan subió algo más de 1% y cerró en torno a 923 puntos básicos, después de haber empezado la jornada en baja. Los bonos en dólares terminaron mixtos y, en el Banco Nación, el dólar oficial cerró a $1.655 para la venta, con el blue en $1.670.",
+      "porque": "El riesgo país mide cuánto rendimiento extra le exigen los inversores a la deuda argentina frente a la de EE.UU. En días de aversión al riesgo global, el dinero sale de los activos emergentes y los bonos argentinos tienden a sufrir, aun con señales locales favorables como una posible recompra de deuda."
+    }
+  ]
+}
