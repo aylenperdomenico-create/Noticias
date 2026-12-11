@@ -25,6 +25,18 @@
       "titulo": "El riesgo país sube a 923 puntos pese a señales de recompra",
       "texto": "El riesgo país que calcula J.P. Morgan subió algo más de 1% y cerró en torno a 923 puntos básicos, después de haber empezado la jornada en baja. Los bonos en dólares terminaron mixtos y, en el Banco Nación, el dólar oficial cerró a $1.655 para la venta, con el blue en $1.670.",
       "porque": "El riesgo país mide cuánto rendimiento extra le exigen los inversores a la deuda argentina frente a la de EE.UU. En días de aversión al riesgo global, el dinero sale de los activos emergentes y los bonos argentinos tienden a sufrir, aun con señales locales favorables como una posible recompra de deuda."
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Broadcom casi duplica sus ventas gracias a los chips para IA",
+      "texto": "Broadcom informó ventas récord de USD 35.440 millones en su último trimestre fiscal, 97% más que un año antes, impulsadas por USD 22.300 millones en chips para inteligencia artificial. Para el próximo trimestre proyecta unos USD 38.700 millones, y su acción subió 2% en una jornada en la que el resto del sector tecnológico cayó.",
+      "porque": "Los resultados de las empresas son la prueba concreta de si la demanda de inteligencia artificial se sostiene. Por eso, un balance fuerte puede hacer subir una acción incluso cuando el mercado en general está en baja."
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo, entre la tensión en Ormuz y un dólar más fuerte",
+      "texto": "El Brent subió 0,5% hasta USD 90,18 por barril, sostenido por el riesgo en el estrecho de Ormuz, donde varios petroleros permanecían detenidos tras ataques recientes a buques. El WTI, en cambio, cerró casi sin cambios en USD 81,91, presionado por el dólar fuerte y por el quinto aumento semanal seguido de los inventarios de crudo en EE.UU.",
+      "porque": "Por el estrecho de Ormuz pasa una parte importante del petróleo que se exporta en el mundo, así que cualquier amenaza al tránsito suma una prima de riesgo al precio. A la vez, un dólar fuerte encarece el barril para el resto del mundo y frena la demanda."
     }
   ]
 }
