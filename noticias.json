@@ -1,42 +1,42 @@
 {
-  "fecha": "2026-12-10",
-  "titulo": "Lo que pasó el jueves 10 de diciembre",
+  "fecha": "2026-12-11",
+  "titulo": "Lo que pasó el viernes 11 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Wall Street cae 3%: dudas sobre la IA y temor a más subas de tasas",
-      "texto": "El Dow Jones perdió 1.587 puntos (-3,1%), el S&P 500 bajó 2,9% hasta 7.046,57 y el Nasdaq retrocedió 3%. Los once sectores del S&P cerraron en rojo y el índice de semiconductores cayó 4,7%, con Nvidia en baja de 5,5% después de que la empresa reconociera que sus socios de centros de datos tienen dificultades para conseguir financiamiento.",
-      "porque": "Cuando el mercado duda de que las grandes inversiones en inteligencia artificial puedan financiarse, recalcula las ganancias futuras de esas empresas y paga menos por sus acciones. Si además las tasas suben, esas ganancias futuras valen menos hoy."
-    },
-    {
-      "etiqueta": "MUNDO",
-      "titulo": "La inflación de EE.UU. se mantuvo en 3,7% tras la suba de la Fed",
-      "texto": "Los precios al consumidor bajaron 0,1% en noviembre por el abaratamiento de la nafta, pero la variación interanual quedó en 3,7% y la inflación núcleo subió a 2,9%. El dato llegó un día después de que la Reserva Federal subiera su tasa 0,25 puntos porcentuales, al rango de 4% a 4,25%, y anticipara dos aumentos más para 2027.",
-      "porque": "La inflación núcleo, que excluye alimentos y energía, muestra la tendencia de fondo de los precios. Si no cede, la Fed tiene motivos para seguir subiendo tasas, lo que encarece el crédito y le resta atractivo a las acciones frente a los bonos."
-    },
-    {
-      "etiqueta": "MERCADOS",
-      "titulo": "El dólar se fortalece y el oro cae más de 3%",
-      "texto": "El índice que mide al dólar frente a las principales monedas subió cerca de 1,1%, hasta la zona de 105,7. El oro cayó más de 3% y quedó por debajo de USD 3.700 la onza, mientras que la plata se desplomó alrededor de 8%.",
-      "porque": "Con tasas más altas en EE.UU., tener dólares rinde más y el oro, que no paga intereses, pierde atractivo. Además, como el oro cotiza en dólares, un dólar más fuerte lo encarece para quienes compran con otras monedas."
-    },
-    {
-      "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país sube a 923 puntos pese a señales de recompra",
-      "texto": "El riesgo país que calcula J.P. Morgan subió algo más de 1% y cerró en torno a 923 puntos básicos, después de haber empezado la jornada en baja. Los bonos en dólares terminaron mixtos y, en el Banco Nación, el dólar oficial cerró a $1.655 para la venta, con el blue en $1.670.",
-      "porque": "El riesgo país mide cuánto rendimiento extra le exigen los inversores a la deuda argentina frente a la de EE.UU. En días de aversión al riesgo global, el dinero sale de los activos emergentes y los bonos argentinos tienden a sufrir, aun con señales locales favorables como una posible recompra de deuda."
+      "titulo": "Wall Street termina mixto y acumula una semana de fuertes pérdidas",
+      "texto": "El S&P 500 subió 0,3% hasta 7.066,17 y el Nasdaq avanzó 1,1%, mientras que el Dow Jones cedió 0,3%. En la semana, el S&P 500 perdió 3,2%, el Dow 3,5% y el Nasdaq 2,5%, golpeados por la suba de tasas de la Fed y por las dudas sobre el financiamiento de la inteligencia artificial.",
+      "porque": "Un rebote de un día no cambia por sí solo la tendencia. Mientras el mercado espere más subas de tasas en 2027, las acciones compiten con bonos que rinden más, y eso limita cuánto están dispuestos a pagar los inversores por ellas."
     },
     {
       "etiqueta": "EMPRESAS",
-      "titulo": "Broadcom casi duplica sus ventas gracias a los chips para IA",
-      "texto": "Broadcom informó ventas récord de USD 35.440 millones en su último trimestre fiscal, 97% más que un año antes, impulsadas por USD 22.300 millones en chips para inteligencia artificial. Para el próximo trimestre proyecta unos USD 38.700 millones, y su acción subió 2% en una jornada en la que el resto del sector tecnológico cayó.",
-      "porque": "Los resultados de las empresas son la prueba concreta de si la demanda de inteligencia artificial se sostiene. Por eso, un balance fuerte puede hacer subir una acción incluso cuando el mercado en general está en baja."
+      "titulo": "Los fabricantes de chips rebotan y Broadcom sube casi 9%",
+      "texto": "Después de la caída del jueves, las acciones de semiconductores recuperaron terreno: Broadcom ganó 8,7%, Micron 6,6% y Nvidia también subió. En cambio, las petroleras fueron las más castigadas del S&P 500 por la baja del crudo, mientras que aerolíneas como United subieron más de 10%.",
+      "porque": "Un mismo hecho afecta distinto a cada empresa. Un petróleo más barato le resta ingresos a las petroleras, pero abarata el combustible, que es uno de los mayores costos de las aerolíneas."
     },
     {
       "etiqueta": "GEOPOLÍTICA",
-      "titulo": "El petróleo, entre la tensión en Ormuz y un dólar más fuerte",
-      "texto": "El Brent subió 0,5% hasta USD 90,18 por barril, sostenido por el riesgo en el estrecho de Ormuz, donde varios petroleros permanecían detenidos tras ataques recientes a buques. El WTI, en cambio, cerró casi sin cambios en USD 81,91, presionado por el dólar fuerte y por el quinto aumento semanal seguido de los inventarios de crudo en EE.UU.",
-      "porque": "Por el estrecho de Ormuz pasa una parte importante del petróleo que se exporta en el mundo, así que cualquier amenaza al tránsito suma una prima de riesgo al precio. A la vez, un dólar fuerte encarece el barril para el resto del mundo y frena la demanda."
+      "titulo": "Giro político en Israel y EE.UU. baja la tensión con Irán",
+      "texto": "Los mercados del viernes reaccionaron a dos novedades del día anterior. Gadi Eisenkot, exjefe del ejército, asumió como primer ministro de Israel en reemplazo de Benjamin Netanyahu, al frente de un gobierno en minoría. Además, la Cámara de Representantes de EE.UU. aprobó por 213 a 208 una resolución que pide terminar con la participación del país en la guerra con Irán sin autorización del Congreso, aunque el gobierno de Trump sostiene que no tiene fuerza legal.",
+      "porque": "Cuando los inversores temen que un conflicto se agrave, suman una prima de riesgo al precio de los activos. Las señales de menor escalada reducen esa prima, sobre todo en el petróleo, aunque no garantizan que la guerra termine pronto."
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El petróleo se desploma 6% y toca su menor nivel desde agosto",
+      "texto": "El Brent cayó 6% hasta USD 84,77 por barril y el WTI bajó 5,75% hasta USD 77,20, sus menores cierres desde agosto. En la semana, los dos perdieron más de 7%, presionados también por el aumento de los inventarios de crudo en EE.UU.",
+      "porque": "Cuando baja el riesgo de que se corte la oferta, el petróleo pierde el sobreprecio que tenía por la guerra. Un crudo más barato alivia la inflación, pero perjudica a los países y las empresas que viven de exportarlo."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país sube a 940 puntos y el blue llega a $1.680",
+      "texto": "El riesgo país que calcula J.P. Morgan subió 17 puntos y cerró en 940 puntos básicos. El dólar mayorista terminó en $1.629, el oficial del Banco Nación se mantuvo en $1.655 y el blue subió $10 hasta $1.680, mientras que las reservas brutas del BCRA aumentaron USD 86 millones, hasta USD 49.682 millones.",
+      "porque": "Un riesgo país más alto significa que los inversores exigen más rendimiento para prestarle a la Argentina, lo que encarece su financiamiento. Las reservas, por su parte, muestran cuántos dólares tiene el Banco Central para respaldar el peso y pagar deuda."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El Tesoro renueva el 91% de sus vencimientos y libera pesos",
+      "texto": "En su licitación de deuda en pesos, el Tesoro adjudicó $13,59 billones sobre ofertas por $14,53 billones y renovó el 91,28% de los vencimientos. La diferencia, unos $1,3 billones, quedó en manos de bancos e inversores.",
+      "porque": "Cuando el Tesoro no renueva toda su deuda, devuelve pesos a la economía. Más pesos disponibles pueden bajar las tasas en pesos, pero también aumentar la demanda de dólares si los inversores buscan cubrirse."
     }
   ]
 }

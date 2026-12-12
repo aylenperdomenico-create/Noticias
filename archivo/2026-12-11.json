@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-11",
+  "titulo": "Lo que pasó el viernes 11 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street termina mixto y acumula una semana de fuertes pérdidas",
+      "texto": "El S&P 500 subió 0,3% hasta 7.066,17 y el Nasdaq avanzó 1,1%, mientras que el Dow Jones cedió 0,3%. En la semana, el S&P 500 perdió 3,2%, el Dow 3,5% y el Nasdaq 2,5%, golpeados por la suba de tasas de la Fed y por las dudas sobre el financiamiento de la inteligencia artificial.",
+      "porque": "Un rebote de un día no cambia por sí solo la tendencia. Mientras el mercado espere más subas de tasas en 2027, las acciones compiten con bonos que rinden más, y eso limita cuánto están dispuestos a pagar los inversores por ellas."
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Los fabricantes de chips rebotan y Broadcom sube casi 9%",
+      "texto": "Después de la caída del jueves, las acciones de semiconductores recuperaron terreno: Broadcom ganó 8,7%, Micron 6,6% y Nvidia también subió. En cambio, las petroleras fueron las más castigadas del S&P 500 por la baja del crudo, mientras que aerolíneas como United subieron más de 10%.",
+      "porque": "Un mismo hecho afecta distinto a cada empresa. Un petróleo más barato le resta ingresos a las petroleras, pero abarata el combustible, que es uno de los mayores costos de las aerolíneas."
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "Giro político en Israel y EE.UU. baja la tensión con Irán",
+      "texto": "Los mercados del viernes reaccionaron a dos novedades del día anterior. Gadi Eisenkot, exjefe del ejército, asumió como primer ministro de Israel en reemplazo de Benjamin Netanyahu, al frente de un gobierno en minoría. Además, la Cámara de Representantes de EE.UU. aprobó por 213 a 208 una resolución que pide terminar con la participación del país en la guerra con Irán sin autorización del Congreso, aunque el gobierno de Trump sostiene que no tiene fuerza legal.",
+      "porque": "Cuando los inversores temen que un conflicto se agrave, suman una prima de riesgo al precio de los activos. Las señales de menor escalada reducen esa prima, sobre todo en el petróleo, aunque no garantizan que la guerra termine pronto."
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El petróleo se desploma 6% y toca su menor nivel desde agosto",
+      "texto": "El Brent cayó 6% hasta USD 84,77 por barril y el WTI bajó 5,75% hasta USD 77,20, sus menores cierres desde agosto. En la semana, los dos perdieron más de 7%, presionados también por el aumento de los inventarios de crudo en EE.UU.",
+      "porque": "Cuando baja el riesgo de que se corte la oferta, el petróleo pierde el sobreprecio que tenía por la guerra. Un crudo más barato alivia la inflación, pero perjudica a los países y las empresas que viven de exportarlo."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país sube a 940 puntos y el blue llega a $1.680",
+      "texto": "El riesgo país que calcula J.P. Morgan subió 17 puntos y cerró en 940 puntos básicos. El dólar mayorista terminó en $1.629, el oficial del Banco Nación se mantuvo en $1.655 y el blue subió $10 hasta $1.680, mientras que las reservas brutas del BCRA aumentaron USD 86 millones, hasta USD 49.682 millones.",
+      "porque": "Un riesgo país más alto significa que los inversores exigen más rendimiento para prestarle a la Argentina, lo que encarece su financiamiento. Las reservas, por su parte, muestran cuántos dólares tiene el Banco Central para respaldar el peso y pagar deuda."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El Tesoro renueva el 91% de sus vencimientos y libera pesos",
+      "texto": "En su licitación de deuda en pesos, el Tesoro adjudicó $13,59 billones sobre ofertas por $14,53 billones y renovó el 91,28% de los vencimientos. La diferencia, unos $1,3 billones, quedó en manos de bancos e inversores.",
+      "porque": "Cuando el Tesoro no renueva toda su deuda, devuelve pesos a la economía. Más pesos disponibles pueden bajar las tasas en pesos, pero también aumentar la demanda de dólares si los inversores buscan cubrirse."
+    }
+  ]
+}
