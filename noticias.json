@@ -1,75 +1,75 @@
 {
   "fecha": "2026-12-14",
-  "titulo": "La semana que empieza · lunes 14 de diciembre",
+  "titulo": "Lo que pasó el lunes 14 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Asia rebota y los futuros de Wall Street suben en semana de tasas",
-      "texto": "El Nikkei de Tokio subió 1,9% y el Kospi de Seúl más de 1%, tras una semana en la que el S&P 500 bajó 3,2%. Los futuros de Wall Street avanzan cerca de 0,5%, el Brent ronda los 85 dólares, el oro cede 0,4% a 3.714 dólares y el índice dólar se mantiene cerca de 105,5.",
-      "porque": "La suba ocurre antes de las decisiones de tasas del Banco Central Europeo, el Banco de Inglaterra y el Banco de Japón. Un dólar más fuerte encarece el crédito de los emergentes, y un petróleo más barato reduce ingresos de exportadores como Vaca Muerta.",
+      "titulo": "Wall Street cae más de 1% con bajas en chips y bancos",
+      "texto": "El S&P 500 cerró con una baja de 1,15%, el Dow Jones de 1,01% y el Nasdaq de 1,18%, después de abrir en alza. El índice de empresas de semiconductores retrocedió 3,07%. También cayeron los grandes bancos ante la expectativa de nuevas subas de tasas y las dudas sobre el gasto en inteligencia artificial.",
+      "porque": "La Reserva Federal de EE.UU. subió su tasa la semana pasada y los contratos de futuros, que reflejan lo que esperan los inversores, asignan 85% de probabilidad a otra suba en enero. Con tasas más altas, los bonos ganan atractivo frente a las acciones.",
       "bloque": "principal"
     },
     {
       "etiqueta": "GEOPOLÍTICA",
-      "titulo": "Arranca el G20 en Miami: comercio, chips y la cena Trump–Xi",
-      "texto": "Hoy y mañana se reúnen en Doral los líderes del G20, las mayores economías del mundo; EE.UU. es anfitrión por primera vez desde 2009. Xi Jinping cenará con Trump el martes, con una tregua comercial que vence el 10 de enero. Sudáfrica no fue invitada y podría no haber declaración conjunta.",
-      "porque": "Extender la tregua sostendría el comercio de soja, chips y tierras raras (metales clave para imanes y autos eléctricos, cuyo refinado concentra China). A Argentina le importa porque compite con EE.UU. en la venta de soja a China.",
+      "titulo": "Empezó la cumbre del G20 en Miami con diferencias sobre comercio",
+      "texto": "La cumbre de líderes del G20 comenzó en Trump National Doral. Es la primera con EE.UU. como anfitrión desde 2009 y Sudáfrica no fue invitada. Los líderes debatieron sobre comercio, inteligencia artificial y la guerra en Ucrania, y todavía no hay acuerdo sobre una declaración conjunta.",
+      "porque": "El foco está en la cena de Trump y Xi Jinping del martes: la tregua arancelaria entre EE.UU. y China vence el mes próximo y hay nuevos controles a la exportación de chips. Lo que acuerden puede influir en las tecnológicas y las materias primas.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "Milei, al G20 en busca de respaldo; el mercado especula con recompra",
-      "texto": "El Gobierno busca un encuentro de Milei con Trump, aunque no hay reunión bilateral confirmada. En el mercado circula una posible recompra de bonos con apoyo de EE.UU., que no fue confirmada. El viernes, el Tesoro renovó 91,3% de sus vencimientos y el riesgo país cerró por encima de 900 puntos.",
-      "porque": "Un respaldo de Washington o una recompra podría bajar el riesgo país antes de los pagos de enero (unos US$4.500 millones). Los pesos no renovados quedan en circulación en diciembre, cuando más se necesitan por aguinaldo, fiestas y vacaciones.",
+      "titulo": "El riesgo país supera los 970 puntos antes de la reunión con Bessent",
+      "texto": "El riesgo país subió más de 30 puntos y superó los 970, por cuarta jornada consecutiva de bajas en los bonos en dólares. El índice Merval ganó 1,8% y el dólar oficial cerró en $1.655 en el Banco Nación, el mismo valor que el viernes. En Miami, Milei defendió su programa económico ante el G20.",
+      "porque": "Cuanto mayor es el riesgo país, más caro le resulta a Argentina renovar los US$4.400 millones de deuda que vencen el 9 de enero. El martes, en Miami, Luis Caputo se reunirá con el secretario del Tesoro de EE.UU., Scott Bessent.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "AGENDA",
-      "titulo": "Semana de bancos centrales, inflación del INDEC y votos en el Senado",
-      "texto": "Martes: inflación de noviembre del INDEC (Instituto Nacional de Estadística y Censos). Miércoles: PIB del tercer trimestre. Jueves: deciden tasas el Banco Central Europeo y el Banco de Inglaterra, y el Senado vota el Presupuesto 2027. Viernes: Banco de Japón. Oracle y Micron presentan balances.",
-      "porque": "Para noviembre se espera una inflación de entre 1,7% y 1,8%, tras 2,2% en octubre. En Europa y Japón se esperan subas de 0,25 puntos porcentuales: tasas más altas en los países desarrollados fortalecen al dólar y encarecen el crédito emergente.",
+      "etiqueta": "EMPRESAS",
+      "titulo": "Oracle supera lo esperado por la nube y sostiene su gasto en IA",
+      "texto": "Oracle informó ingresos trimestrales de US$22.100 millones, 38% más que hace un año y por encima de los US$21.320 millones que esperaban los analistas. Invirtió US$30.800 millones en centros de datos, más de lo que generó con su operación, y la acción subió hasta 7% después del cierre.",
+      "porque": "Oracle es un termómetro de la cadena de la inteligencia artificial, porque sus compras de chips y energía sostienen a otras empresas. El mercado evalúa si su crecimiento compensa una deuda de US$134.900 millones en un contexto de tasas en alza.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Haití: miles dejan Carrefour en medio de la ofensiva contra pandillas",
-      "texto": "El sábado se evacuó a miles de vecinos de Carrefour, comuna de medio millón de habitantes cerca de Puerto Príncipe, controlada por una pandilla desde hace casi tres años. La ofensiva policial y militar, con apoyo de soldados salvadoreños, ya desplazó a más de 2.600 personas, que denuncian falta de agua y alimentos.",
-      "porque": "Carrefour une la capital con el sur: quien controla esa ruta controla el paso de alimentos y combustible, y el costo lo pagan las familias más pobres. Sin elecciones desde hace una década, la economía depende de remesas y ayuda externa.",
+      "titulo": "Brasil avanza hacia la semana laboral de cinco días",
+      "texto": "Tres de los once jueces del Supremo Tribunal Federal de Brasil votaron para que el miércoles 16 empiece la semana de cinco días de trabajo y dos de descanso pagos. Aún no hay votos en contra y la votación cierra el martes. Una reforma constitucional baja la jornada máxima de 44 a 42 horas semanales.",
+      "porque": "Los trabajadores tendrán dos días de descanso por semana, mientras que las cámaras de la industria y del comercio cuestionaron la medida ante la Justicia por sus costos. Como principal socio comercial de Argentina, sus costos inciden en el intercambio.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Bélgica se queda sin gobierno por el ajuste fiscal",
-      "texto": "El rey Felipe aceptó el sábado la renuncia del primer ministro Bart De Wever, luego de que su coalición de cinco partidos no acordara el presupuesto de 2027. Debatían recortar 10.000 millones de euros hasta 2029: el déficit supera el 5% del PIB, por encima del 3% que fijan las reglas europeas.",
-      "porque": "Cuando un país no logra cumplir las reglas fiscales europeas, los inversores piden más tasa por sus bonos. En Bélgica está Euroclear, que custodia activos rusos congelados, por lo que la crisis suma incertidumbre en toda la Unión Europea.",
+      "titulo": "Francia: el gobierno supera cuatro mociones de censura",
+      "texto": "La Asamblea Nacional rechazó cuatro mociones de censura de la izquierda contra el primer ministro Sébastien Lecornu. El gobierno aprobó los ingresos del presupuesto 2027 con el artículo 49.3 de la Constitución, que permite sancionar una ley sin que la Asamblea la vote. Ninguna moción llegó a los 288 votos necesarios.",
+      "porque": "Francia busca bajar su déficit fiscal de 5,4% a 5% del PIB en 2027, por encima del límite de 3% que fijan las reglas europeas. Su estabilidad política influye en el euro y en la tasa que exigen los inversores para financiar su deuda.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Malasia: Sarawak, el estado del gas, ratifica a su coalición local",
-      "texto": "En las elecciones del sábado en Sarawak, en la isla de Borneo, la Coalición de Partidos de Sarawak (Gabungan Parti Sarawak) obtuvo 76 de los 82 escaños, 29 de ellos sin rival. La alianza, socia del gobierno federal, impulsa más autonomía frente a Kuala Lumpur sobre su petróleo y su gas.",
-      "porque": "Sarawak alberga el complejo de gas natural licuado de Bintulu. Un mandato amplio le da más peso para negociar regalías con Petronas, lo que incide en la oferta de gas para Japón, Corea del Sur y China y en los precios internacionales.",
+      "titulo": "Japón: la confianza de la gran industria, en su máximo desde 1991",
+      "texto": "El Tankan, la encuesta trimestral del Banco de Japón a empresas, marcó 27 puntos para las grandes industrias, frente a 24 en septiembre y por encima de los 26 que esperaban los analistas. Es el nivel más alto desde 1991, aunque las empresas anticipan que la situación empeorará en los próximos meses.",
+      "porque": "El dato refuerza la expectativa de que el Banco de Japón suba su tasa a 1,5% el viernes, la más alta en tres décadas. Un yen más fuerte encarecería las exportaciones japonesas y movería capitales que hoy se financian a bajo costo en Japón.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Yemen: se intensifica la guerra entre Arabia Saudita y los hutíes",
-      "texto": "Un bombardeo atribuido a la coalición saudí sobre una prisión en Saada dejó el viernes decenas de muertos, según la agencia de los hutíes (el movimiento armado yemení que controla el norte del país). El sábado, los hutíes atacaron territorio saudí y Adén, y el príncipe heredero saudí canceló su viaje al G20.",
-      "porque": "Desde una mirada realista (centrada en el poder y la seguridad de cada país), Riad busca asegurar su frontera y el mar Rojo. Con Ormuz ya afectado, otra traba en Bab el-Mandeb encarece fletes y energía, en uno de los países más pobres del mundo.",
+      "titulo": "Irán ataca una base en Kuwait y crece la tensión en Ormuz",
+      "texto": "La Guardia Revolucionaria de Irán informó que atacó con misiles y drones un centro de comunicaciones usado por EE.UU. en la base Ali Al Salem, en Kuwait, que denunció una violación de su soberanía; no se informaron víctimas. Además, un petrolero fue alcanzado frente a Omán y se incendió, sin heridos.",
+      "porque": "En el conflicto entre EE.UU., Israel e Irán, que comenzó en febrero, Irán restringe el paso por el estrecho de Ormuz, ruta clave del petróleo mundial. Irán informó choques de buques con minas y EE.UU. lo niega; cada incidente suma riesgo al crudo.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "La CEDEAO se reúne con la moneda común ECO en la mira",
-      "texto": "El domingo comenzó en Abuja, Nigeria, la cumbre de la CEDEAO (Comunidad Económica de los Estados de África Occidental), que tiene 12 miembros desde la salida de Mali, Burkina Faso y Níger en 2025. La prioridad es lanzar en 2027 la moneda común ECO, primero con los países que cumplan metas de inflación y deuda.",
-      "porque": "Varios miembros usan aún el franco CFA, heredado de la época colonial francesa y atado al euro. Una moneda propia podría bajar costos de comercio en una región clave para el cacao, el petróleo y el oro, con efecto en sus precios internacionales.",
+      "titulo": "Kenia interviene el banco ABC por problemas de liquidez",
+      "texto": "El Banco Central de Kenia puso al banco African Banking Corporation (ABC) bajo el control de la agencia de garantía de depósitos durante 12 meses porque no podía cumplir con sus pagos. Sus depósitos cayeron 14% en tres meses y su nivel de liquidez bajó a 8,86%, menos de la mitad del mínimo legal de 20%.",
+      "porque": "Es el primer banco intervenido en Kenia desde 2016. El Banco Central afirma que el caso no compromete al resto del sistema, pero muestra cómo la salida de depósitos y los préstamos impagos pueden poner en riesgo a un banco mediano.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "Islas Cook: el ciclón Yani golpea atolones que aún se reponían",
-      "texto": "El ciclón Yani, de categoría 3, avanza sobre el norte de las Islas Cook con vientos de hasta 150 km/h. En el atolón de Pukapuka la población se trasladó al centro de evacuación. Es el segundo ciclón en un mes: en noviembre, Xavier llegó a categoría 5 en la misma zona.",
-      "porque": "Estas islas emiten muy poco, pero cargan con buena parte del costo climático. La COP31 (cumbre climática de la ONU) terminó sin acuerdo de fondos, y para economías que importan su combustible, cada reconstrucción se paga con deuda o ayuda.",
+      "titulo": "El ciberataque a Woolworths ya le costó A$180 millones en ventas",
+      "texto": "La mayor cadena de supermercados de Australia informó que el ciberataque detectado el 4 de diciembre redujo sus ventas en 180 millones de dólares australianos. La venta online sigue suspendida en Australia y Nueva Zelanda, hay faltantes en las góndolas y su acción cayó 4,72%.",
+      "porque": "Otras empresas australianas, como Bunnings y Origin Energy, también informaron incidentes. Desde el martes, las empresas podrán cooperar ante ciberataques sin violar las reglas de competencia, un tema que también se trata en el G20.",
       "bloque": "mundo"
     }
   ]
