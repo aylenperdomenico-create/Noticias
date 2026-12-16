@@ -1,75 +1,75 @@
 {
-  "fecha": "2026-12-14",
-  "titulo": "Lo que pasó el lunes 14 de diciembre",
+  "fecha": "2026-12-15",
+  "titulo": "Lo que pasó el martes 15 de diciembre",
   "noticias": [
     {
-      "etiqueta": "MERCADOS",
-      "titulo": "Wall Street cae más de 1% con bajas en chips y bancos",
-      "texto": "El S&P 500 cerró con una baja de 1,15%, el Dow Jones de 1,01% y el Nasdaq de 1,18%, después de abrir en alza. El índice de empresas de semiconductores retrocedió 3,07%. También cayeron los grandes bancos ante la expectativa de nuevas subas de tasas y las dudas sobre el gasto en inteligencia artificial.",
-      "porque": "La Reserva Federal de EE.UU. subió su tasa la semana pasada y los contratos de futuros, que reflejan lo que esperan los inversores, asignan 85% de probabilidad a otra suba en enero. Con tasas más altas, los bonos ganan atractivo frente a las acciones.",
-      "bloque": "principal"
-    },
-    {
       "etiqueta": "GEOPOLÍTICA",
-      "titulo": "Empezó la cumbre del G20 en Miami con diferencias sobre comercio",
-      "texto": "La cumbre de líderes del G20 comenzó en Trump National Doral. Es la primera con EE.UU. como anfitrión desde 2009 y Sudáfrica no fue invitada. Los líderes debatieron sobre comercio, inteligencia artificial y la guerra en Ucrania, y todavía no hay acuerdo sobre una declaración conjunta.",
-      "porque": "El foco está en la cena de Trump y Xi Jinping del martes: la tregua arancelaria entre EE.UU. y China vence el mes próximo y hay nuevos controles a la exportación de chips. Lo que acuerden puede influir en las tecnológicas y las materias primas.",
+      "titulo": "El G20 cerró en Miami con una declaración sin el apoyo de Brasil",
+      "texto": "El G20 cerró con la Declaración de Doral, sobre energía, inteligencia artificial y comercio, que por primera vez omite el cambio climático y no menciona a Ucrania; Brasil no la respaldó. El Reino Unido asumió la presidencia y Trump cenó con Xi Jinping en Florida, sin anuncios oficiales.",
+      "porque": "El foco está en la tregua comercial firmada en Corea del Sur en 2025, que mantiene aranceles más bajos y frenó las restricciones chinas a las tierras raras (minerales para chips y baterías). Cualquier señal sobre su continuidad moverá soja, cobre y bolsas.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país supera los 970 puntos antes de la reunión con Bessent",
-      "texto": "El riesgo país subió más de 30 puntos y superó los 970, por cuarta jornada consecutiva de bajas en los bonos en dólares. El índice Merval ganó 1,8% y el dólar oficial cerró en $1.655 en el Banco Nación, el mismo valor que el viernes. En Miami, Milei defendió su programa económico ante el G20.",
-      "porque": "Cuanto mayor es el riesgo país, más caro le resulta a Argentina renovar los US$4.400 millones de deuda que vencen el 9 de enero. El martes, en Miami, Luis Caputo se reunirá con el secretario del Tesoro de EE.UU., Scott Bessent.",
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street cayó y el Dow Jones borró toda su ganancia de 2026",
+      "texto": "El Dow Jones bajó 1,61%, el S&P 500 1,30%, y el Nasdaq 0,86%, luego de que los precios mayoristas sin alimentos ni energía subieran 0,4% en noviembre, el doble de lo esperado por el mercado. Nvidia cayó 3,6% y el S&P 500 acumula en diciembre una baja superior al 9%.",
+      "porque": "La Reserva Federal de EE.UU. subió su tasa la semana pasada y el mercado asigna 85% de probabilidad a otra suba en enero. Tasas más altas encarecen el crédito, restan atractivo a las acciones y presionan a los mercados emergentes, incluido Argentina.",
       "bloque": "principal"
     },
     {
       "etiqueta": "EMPRESAS",
-      "titulo": "Oracle supera lo esperado por la nube y sostiene su gasto en IA",
-      "texto": "Oracle informó ingresos trimestrales de US$22.100 millones, 38% más que hace un año y por encima de los US$21.320 millones que esperaban los analistas. Invirtió US$30.800 millones en centros de datos, más de lo que generó con su operación, y la acción subió hasta 7% después del cierre.",
-      "porque": "Oracle es un termómetro de la cadena de la inteligencia artificial, porque sus compras de chips y energía sostienen a otras empresas. El mercado evalúa si su crecimiento compensa una deuda de US$134.900 millones en un contexto de tasas en alza.",
+      "titulo": "Oracle subió 9,86% tras firmar contratos de nube con Google y Meta",
+      "texto": "Oracle informó ingresos trimestrales por US$22.100 millones, 38% más que un año atrás, y nuevos contratos de infraestructura en la nube por US$42.000 millones con Google, Meta y otros clientes. Su acción cerró con una suba de 9,86%, en contra de la tendencia general del mercado.",
+      "porque": "Sus ingresos comprometidos por contratos llegan a US$638.000 millones: la demanda de centros de datos para inteligencia artificial sigue firme. El dato pesa en un mercado que duda de la rentabilidad de esas inversiones, como muestra Nvidia.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "La inflación bajó a 1,5% y el riesgo país quedó debajo de 960",
+      "texto": "Según el INDEC, los precios subieron 1,5% en noviembre, contra 2,2% en octubre, y 31,9% en los últimos doce meses. El riesgo país bajó a menos de 960 puntos, el S&P Merval subió más de 2% y Supervielle, Central Puerto y Galicia ganaron más de 6% en Wall Street.",
+      "porque": "Fue el dato mensual más bajo del año y quedó debajo de lo que esperaban las consultoras. Además, Luis Caputo calificó de \"excelente\" su reunión con el secretario del Tesoro de EE.UU., Scott Bessent, y anticipó precisiones sobre lo conversado.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Brasil avanza hacia la semana laboral de cinco días",
-      "texto": "Tres de los once jueces del Supremo Tribunal Federal de Brasil votaron para que el miércoles 16 empiece la semana de cinco días de trabajo y dos de descanso pagos. Aún no hay votos en contra y la votación cierra el martes. Una reforma constitucional baja la jornada máxima de 44 a 42 horas semanales.",
-      "porque": "Los trabajadores tendrán dos días de descanso por semana, mientras que las cámaras de la industria y del comercio cuestionaron la medida ante la Justicia por sus costos. Como principal socio comercial de Argentina, sus costos inciden en el intercambio.",
+      "titulo": "México, Brasil y Canadá crearon un grupo para comercio e inversión",
+      "texto": "Claudia Sheinbaum, Lula da Silva y Mark Carney acordaron en Miami, al margen del G20, un marco trilateral para ampliar el comercio y la inversión, asegurar cadenas de minerales críticos y cooperar contra el crimen organizado. Sus ministros prepararán un plan de trabajo y volverán a reunirse en 2027.",
+      "porque": "Frente a los aranceles de EE.UU., tres grandes economías del continente diversifican socios y defienden a la OMC como eje de las reglas del comercio. Para Argentina, el bloque es competidor y posible socio en minerales como el litio.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Francia: el gobierno supera cuatro mociones de censura",
-      "texto": "La Asamblea Nacional rechazó cuatro mociones de censura de la izquierda contra el primer ministro Sébastien Lecornu. El gobierno aprobó los ingresos del presupuesto 2027 con el artículo 49.3 de la Constitución, que permite sancionar una ley sin que la Asamblea la vote. Ninguna moción llegó a los 288 votos necesarios.",
-      "porque": "Francia busca bajar su déficit fiscal de 5,4% a 5% del PIB en 2027, por encima del límite de 3% que fijan las reglas europeas. Su estabilidad política influye en el euro y en la tasa que exigen los inversores para financiar su deuda.",
+      "titulo": "El Parlamento Europeo flexibilizó la meta de emisiones para 2035",
+      "texto": "La Eurocámara votó, por 363 a 189 y 102 abstenciones, que en 2035 los fabricantes reduzcan 87,5% las emisiones de CO₂ de los autos nuevos respecto de 2021, en lugar del 100% vigente, que en la práctica prohibía los motores a combustión. Ahora negociará el texto final con los gobiernos.",
+      "porque": "Las automotrices europeas ganan tiempo frente a los eléctricos chinos más baratos, y los ambientalistas advierten que se frena la transición energética. Una electrificación más lenta puede moderar la demanda de litio, clave para Argentina.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Japón: la confianza de la gran industria, en su máximo desde 1991",
-      "texto": "El Tankan, la encuesta trimestral del Banco de Japón a empresas, marcó 27 puntos para las grandes industrias, frente a 24 en septiembre y por encima de los 26 que esperaban los analistas. Es el nivel más alto desde 1991, aunque las empresas anticipan que la situación empeorará en los próximos meses.",
-      "porque": "El dato refuerza la expectativa de que el Banco de Japón suba su tasa a 1,5% el viernes, la más alta en tres décadas. Un yen más fuerte encarecería las exportaciones japonesas y movería capitales que hoy se financian a bajo costo en Japón.",
+      "titulo": "China: las ventas minoristas crecieron solo 0,5% en noviembre",
+      "texto": "Según la Oficina Nacional de Estadísticas de China, las ventas minoristas subieron 0,5% interanual, debajo del 0,8% esperado; la producción industrial creció 4,6% y la inversión en activos fijos (fábricas, obras e inmuebles) cayó 8,9% entre enero y noviembre. El Gobierno apunta a crecer entre 4,5% y 5% este año.",
+      "porque": "El consumo interno débil y la caída de la inversión reducen la demanda china de materias primas, desde el cobre hasta la soja. Como China es el segundo socio comercial de Argentina, su ritmo influye en los precios y volúmenes que exporta el país.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Irán ataca una base en Kuwait y crece la tensión en Ormuz",
-      "texto": "La Guardia Revolucionaria de Irán informó que atacó con misiles y drones un centro de comunicaciones usado por EE.UU. en la base Ali Al Salem, en Kuwait, que denunció una violación de su soberanía; no se informaron víctimas. Además, un petrolero fue alcanzado frente a Omán y se incendió, sin heridos.",
-      "porque": "En el conflicto entre EE.UU., Israel e Irán, que comenzó en febrero, Irán restringe el paso por el estrecho de Ormuz, ruta clave del petróleo mundial. Irán informó choques de buques con minas y EE.UU. lo niega; cada incidente suma riesgo al crudo.",
+      "titulo": "Arabia Saudita condiciona las cuotas de la OPEP+ a la seguridad",
+      "texto": "El ministro de Energía saudí dijo que la OPEP+ (la Organización de Países Exportadores de Petróleo y aliados como Rusia) no fijará cuotas de producción hasta resolver los problemas de seguridad que afectan las exportaciones. La producción saudí cayó más de 10% en noviembre por los ataques a buques en Ormuz.",
+      "porque": "Para Arabia Saudita, hoy pesa más proteger sus rutas de exportación que acordar cuánto produce cada país. Aun así, el Brent bajó por temor a un exceso de oferta global, lo que reduce los ingresos que puede generar Vaca Muerta.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Kenia interviene el banco ABC por problemas de liquidez",
-      "texto": "El Banco Central de Kenia puso al banco African Banking Corporation (ABC) bajo el control de la agencia de garantía de depósitos durante 12 meses porque no podía cumplir con sus pagos. Sus depósitos cayeron 14% en tres meses y su nivel de liquidez bajó a 8,86%, menos de la mitad del mínimo legal de 20%.",
-      "porque": "Es el primer banco intervenido en Kenia desde 2016. El Banco Central afirma que el caso no compromete al resto del sistema, pero muestra cómo la salida de depósitos y los préstamos impagos pueden poner en riesgo a un banco mediano.",
+      "titulo": "Senegal: el presidente aplicó por decreto el presupuesto de 2027",
+      "texto": "Bassirou Diomaye Faye puso en vigor por decreto, firmado el lunes, el presupuesto 2027 que la Asamblea Nacional había rechazado, en medio de su disputa con el partido mayoritario Pastef (Patriotas Africanos de Senegal), de Ousmane Sonko. El plan prevé un déficit de 4,7% del PIB.",
+      "porque": "El FMI exige un presupuesto vigente para tratar un programa de US$2.200 millones, clave tras detectarse deuda no declarada. El caso muestra cuánto dependen las economías periféricas del financiamiento externo para sostener sus cuentas.",
       "bloque": "mundo"
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "El ciberataque a Woolworths ya le costó A$180 millones en ventas",
-      "texto": "La mayor cadena de supermercados de Australia informó que el ciberataque detectado el 4 de diciembre redujo sus ventas en 180 millones de dólares australianos. La venta online sigue suspendida en Australia y Nueva Zelanda, hay faltantes en las góndolas y su acción cayó 4,72%.",
-      "porque": "Otras empresas australianas, como Bunnings y Origin Energy, también informaron incidentes. Desde el martes, las empresas podrán cooperar ante ciberataques sin violar las reglas de competencia, un tema que también se trata en el G20.",
+      "titulo": "Australia pidió reformar la OMC y avanza en minerales con EE.UU.",
+      "texto": "En el G20, el primer ministro australiano, Anthony Albanese, reclamó una reforma de la OMC para lograr un comercio más justo, recordó que su país eliminó más de 1.000 aranceles y dijo que ya hay siete proyectos de minerales críticos en marcha gracias a su acuerdo con EE.UU.",
+      "porque": "Los minerales críticos son materias primas como el litio y las tierras raras, que se usan en baterías, chips y defensa. China procesa la mayor parte, y Australia busca ser un proveedor alternativo para EE.UU., un lugar al que también aspira Argentina.",
       "bloque": "mundo"
     }
   ]
