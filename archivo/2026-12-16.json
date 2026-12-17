@@ -1,0 +1,76 @@
+{
+  "fecha": "2026-12-16",
+  "titulo": "Lo que pasó el miércoles 16 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street sube impulsada por los chips tras el diálogo Trump-Xi",
+      "texto": "El S&P 500 subió 1,17%, el Nasdaq 1,48% y el Dow Jones 0,43%, con el índice de semiconductores en alza de 5,99%. El impulso llegó después de que China informara que Trump le dijo a Xi Jinping, en la cena posterior al G20 en Miami, que EE.UU. está dispuesto a exportar más chips.",
+      "porque": "Las empresas de chips dependen en buena parte de las ventas a China, y una apertura ampliaría sus ingresos esperados. Como el comunicado chino no dio detalles y la Casa Blanca no lo confirmó, el mercado sigue atento a cualquier precisión oficial.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "El petróleo Brent sube 3,62% por menores reservas y ataques a buques",
+      "texto": "El Brent cerró a US$86,18 por barril y el WTI (referencia de EE.UU.) a US$78,34, con subas de 3,62% y 2,97%. Las reservas de crudo de EE.UU. bajaron 2,1 millones de barriles, cuando se esperaba un aumento, y se informaron ataques a petroleros cerca de Irak, Arabia Saudita y el estrecho de Ormuz.",
+      "porque": "Menos inventarios y más riesgo en las rutas del crudo del Golfo encarecen el barril, y eso se traslada a combustibles, transporte e inflación. Para Argentina, un petróleo más caro mejora los ingresos de Vaca Muerta, pero eleva costos de importación.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El oro cae más de 2% y el dólar toca su nivel más alto en 21 meses",
+      "texto": "El oro al contado bajó más de 2% y quedó por debajo de US$3.640 por onza, su menor nivel desde el 2 de diciembre, y el índice del dólar llegó a 105,6 puntos. Los operadores asignan un 83% de probabilidad a otra suba de tasas de la Reserva Federal de EE.UU. en enero.",
+      "porque": "Tasas más altas en EE.UU. vuelven más atractivos los activos que pagan interés frente al oro, que no rinde nada, y fortalecen al dólar. Un dólar firme suele presionar a las monedas y a los bonos de los países emergentes, entre ellos los de Argentina.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país baja a 877 puntos y los bonos suben hasta 4%",
+      "texto": "El riesgo país cayó 7,5% hasta 877 puntos, su menor nivel desde el 18 de noviembre, y los bonos en dólares subieron 2% en promedio. El Merval bajó 1,3% en pesos, el dólar mayorista cerró en $1.618 y el Banco Central de la República Argentina compró US$175 millones.",
+      "porque": "El mercado reaccionó a la continuidad del swap (intercambio de monedas) por US$20.000 millones con el Tesoro de EE.UU. y al aval del FMI a un desembolso de US$900 millones. Más respaldo financiero reduce el riesgo percibido de pago de la deuda.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "La CEPAL recorta a 1,9% el crecimiento de América Latina en 2026",
+      "texto": "La CEPAL (Comisión Económica para América Latina y el Caribe) estimó que la región crecerá 1,9% en 2026 y 2,4% en 2027, por debajo de su previsión de octubre. También advirtió que la creación de empleo se desacelera por quinto año seguido y que la población ocupada crecerá 1,1% en 2027.",
+      "porque": "La región sigue exportando sobre todo materias primas, con poca inversión y baja productividad, y eso la expone a los precios internacionales y al crédito caro. Un menor crecimiento de los vecinos puede reducir la demanda de productos argentinos.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "La Unión Europea e India firman un acuerdo de libre comercio",
+      "texto": "El primer ministro indio, Narendra Modi, firmó en Bruselas con los líderes de la Unión Europea un acuerdo de libre comercio. India liberalizará el 96,6% de sus importaciones europeas hasta 2032; el texto aún necesita el aval del Parlamento Europeo, previsto para el primer semestre de 2027.",
+      "porque": "Al profundizar sus lazos comerciales, ambos buscan diversificar socios y reducir su exposición a las tensiones con EE.UU. y China. Más productos europeos en India suman competencia para otros exportadores, como los del Mercosur.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "Japón vuelve al déficit comercial en noviembre por la energía cara",
+      "texto": "Japón tuvo en noviembre un déficit comercial de ¥1,22 billones, frente a un superávit un año antes, según su Ministerio de Finanzas. Las exportaciones subieron 11,5%, pero las importaciones crecieron 27,5%, empujadas por las compras de combustibles, que aumentaron 69,3%.",
+      "porque": "Japón depende de la energía importada, así que el conflicto en el Golfo y el crudo más caro pesan sobre sus cuentas externas y el yen. Para un país sin recursos propios, asegurar el abastecimiento de energía es una cuestión de seguridad nacional.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Arabia Saudita y los hutíes de Yemen intensifican sus ataques",
+      "texto": "Arabia Saudita informó que interceptó un misil lanzado hacia Riad por los hutíes, el movimiento armado que controla el norte de Yemen. Los hutíes afirmaron haber atacado Riad, el puerto de Yeda y una planta eléctrica, y acusaron a Arabia Saudita de bombardear Saná; el gobierno saudita no respondió a esa acusación.",
+      "porque": "La escalada se suma al conflicto entre EE.UU. e Irán y pone en riesgo al mar Rojo y al Golfo, rutas clave para el petróleo y el comercio. Detrás de los datos hay civiles expuestos a la violencia, en un Yemen que ya vive una grave crisis humanitaria.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Zimbabue cierra su programa con el FMI y busca saldar sus atrasos",
+      "texto": "Zimbabue alcanzó un acuerdo técnico con el FMI en la revisión final de su programa de monitoreo y se propone pagar sus deudas externas atrasadas para marzo de 2027. Necesita US$2.940 millones para saldar atrasos con tres bancos de desarrollo, aún sin financiamiento comprometido.",
+      "porque": "Sin regularizar esos atrasos, Zimbabue no puede acceder a crédito nuevo y más barato, una traba frecuente en países que dependen de exportar minerales y tabaco. El caso muestra cómo la deuda condiciona las opciones de desarrollo de las economías periféricas.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "Woolworths no reabrirá su venta online en Australia hasta 2027",
+      "texto": "La mayor cadena de supermercados de Australia informó que su venta online seguirá suspendida hasta el año nuevo, tras un ciberataque detectado el 4 de diciembre que le costó 180 millones de dólares australianos en ventas en seis días. Sus acciones bajaron 1,1% y el ASX 200 (índice de la Bolsa australiana) cayó 1,3%.",
+      "porque": "El ataque forma parte de una serie que también afectó a Australia Post y al banco NAB, y muestra cuánto dependen el consumo y el empleo de los sistemas digitales. En plenas fiestas, las fallas afectan a clientes, proveedores y trabajadores de logística.",
+      "bloque": "mundo"
+    }
+  ]
+}
