@@ -1,0 +1,29 @@
+{
+  "estado": "en_curso",
+  "titulo": "La semana hasta hoy",
+  "periodo": "Semana del 14 al 18 de diciembre",
+  "dias": [
+    {
+      "dia": "LUNES 14",
+      "titulo": "Wall Street cae y el riesgo país supera los 970 puntos",
+      "texto": "Empezó en Miami la cumbre del G20, la primera con EE.UU. como anfitrión desde 2009. Wall Street cayó más de 1% por las bajas en chips y bancos, y en Argentina el riesgo país superó los 970 puntos por cuarta jornada de baja de los bonos."
+    },
+    {
+      "dia": "MARTES 15",
+      "titulo": "Cierra el G20 y la inflación argentina baja a 1,5%",
+      "texto": "El G20 cerró con la Declaración de Doral, sin el apoyo de Brasil. El Dow Jones bajó 1,61% y borró su ganancia de 2026, y en Argentina el INDEC (Instituto Nacional de Estadística y Censos) informó una inflación de 1,5% en noviembre."
+    },
+    {
+      "dia": "MIÉRCOLES 16",
+      "titulo": "Suben los chips y el riesgo país baja a 877 puntos",
+      "texto": "Wall Street subió con los chips después de que China informara que Trump le dijo a Xi Jinping que EE.UU. está dispuesto a exportar más chips. El Brent subió 3,62% y en Argentina el riesgo país cayó 7,5%, a 877 puntos."
+    },
+    {
+      "dia": "JUEVES 17",
+      "titulo": "Europa sube tasas y Wall Street repunta con los chips",
+      "texto": "El Banco Central Europeo subió su tasa por tercera vez en 2026, el Nasdaq ganó 4,1% con Nvidia en alza de 12% y el petróleo subió 4% por ataques a buques. En Argentina, el riesgo país bajó a 832 puntos."
+    }
+  ],
+  "falta": "Viernes: decide su tasa el Banco de Japón, que el mercado espera subir a 1,5%.",
+  "noticias": []
+}

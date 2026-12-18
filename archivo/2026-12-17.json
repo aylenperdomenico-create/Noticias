@@ -1,0 +1,76 @@
+{
+  "fecha": "2026-12-17",
+  "titulo": "Lo que pasó el jueves 17 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "El S&P 500 sube 3,2% y Nvidia gana 12% en una sola jornada",
+      "texto": "El Nasdaq subió 4,1%, el S&P 500 3,2% y el Dow Jones 2,2%, con Nvidia en alza de 12% y el índice de semiconductores en 8,6%. El impulso llegó después de que el secretario de Comercio de EE.UU., Howard Lutnick, dijera en el Senado que es improbable que chips de Nvidia hayan ido directo a China.",
+      "porque": "Nvidia acumulaba una baja de más de 40% desde su récord del 6 de octubre por las dudas sobre controles de exportación, y el alivio regulatorio reactivó la compra. Por su peso en los índices, su suba arrastra a toda la cadena de la inteligencia artificial.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "El petróleo sube 4% tras ataques de Irán a ocho buques petroleros",
+      "texto": "El Brent cerró en US$89,66 por barril (+4,04%) y el WTI (crudo de referencia de EE.UU.) en US$81,51 (+4,05%). Según fuentes de seguridad marítima, Irán atacó al menos ocho buques petroleros en 24 horas cerca del estrecho de Ormuz, de Fujairah (Emiratos Árabes Unidos) y de Basora (Irak), con un tripulante herido.",
+      "porque": "Es la mayor cantidad de ataques en un día desde que comenzó la guerra de EE.UU. e Israel con Irán en febrero. El riesgo encarece fletes y seguros, y un crudo más caro presiona la inflación y las tasas de interés en todo el mundo.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El Banco Central Europeo sube su tasa por tercera vez en 2026",
+      "texto": "El Banco Central Europeo elevó sus tasas 0,25 puntos porcentuales y la de depósito quedará en 2,75% desde el 23 de diciembre. Proyecta una inflación de 3,1% en 2026 y 2027 por un shock de energía iniciado en marzo; el euro subió 0,5% y el Banco de Inglaterra mantuvo su tasa en 4%.",
+      "porque": "Una tasa más alta encarece el crédito para frenar el traslado de la energía cara al resto de los precios. Con Europa y EE.UU. subiendo tasas a la vez, el financiamiento se vuelve más costoso también para los países emergentes.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país baja 5,1% a 832 puntos y el Merval sube 3,6%",
+      "texto": "El riesgo país cerró en 832 puntos, su menor nivel desde noviembre, y los bonos AL41 y AL35 subieron 3,6% y 3,1%. El S&P Merval avanzó 3,6% a 91.019 puntos, el ADR de YPF ganó 6,6% en Wall Street y las reservas internacionales subieron US$1.326 millones, a US$51.574 millones.",
+      "porque": "El ingreso del desembolso del FMI, tras aprobar la tercera revisión del acuerdo, y las compras de dólares del Banco Central de la República Argentina bajan la percepción de riesgo. Eso abarata el financiamiento posible del país y de sus empresas.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "Colombia y EE.UU. cierran un acuerdo comercial que baja aranceles",
+      "texto": "La Casa Blanca publicó el marco de un acuerdo comercial recíproco con Colombia, con negociaciones sustancialmente concluidas. Flores, textiles, aceite de palma y esmeraldas dejarán de pagar el recargo de 12,5%, y la parte exenta de las exportaciones colombianas pasará de 69% a 81%.",
+      "porque": "A cambio, Colombia eliminará aranceles y cupos a productos agrícolas de EE.UU. y abrirá su mercado al etanol y los lácteos. Sus exportadores ganan acceso, pero los productores locales suman competencia, un esquema similar al que EE.UU. anunció con Argentina.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "La Unión Europea multa a TikTok con €1.910 millones por su diseño",
+      "texto": "La Comisión Europea multó a TikTok con €1.910 millones, la mayor sanción de la Ley de Servicios Digitales, por el impacto de su diseño adictivo en los usuarios, en especial los menores. Le exige quitar el desplazamiento infinito, desactivar la reproducción automática y limitar el uso nocturno de menores.",
+      "porque": "TikTok rechazó la decisión y apelará ante la Justicia europea. Las reglas de la Unión Europea suelen fijar estándares que las plataformas globales terminan aplicando, y pueden cambiar un negocio publicitario que gana con el tiempo de uso.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "Taiwán sube su tasa y eleva a 13,5% su previsión de crecimiento",
+      "texto": "El banco central de Taiwán subió 0,125 puntos porcentuales su tasa de redescuento, a 2,125%, la más alta en 18 años, tras diez trimestres sin cambios. Además elevó su previsión de crecimiento para 2026 a 13,5%, por las exportaciones y la inversión vinculadas a la inteligencia artificial.",
+      "porque": "La inflación de noviembre (2,53%) superó por séptimo mes el umbral de 2%, y la brecha de tasas con EE.UU. debilitaba al dólar taiwanés. Como Taiwán fabrica buena parte de los chips avanzados, su economía refleja la demanda mundial de inteligencia artificial.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "La ONU confirma la muerte de cuatro cascos azules en el sur de Siria",
+      "texto": "La ONU elevó a cuatro los cascos azules de Nepal muertos, además de varios heridos, tras el impacto de un proyectil de artillería israelí en una posición de su misión junto a los Altos del Golán. Israel dijo que fue involuntario y abrió una investigación; Siria lo condenó como una violación de su soberanía.",
+      "porque": "La misión vigila desde 1974 la zona de separación entre Siria e Israel, donde hay tropas israelíes desde la caída de Bashar al Assad a fines de 2024. El hecho pone a prueba a los organismos internacionales en una región cuya tensión ya encarece la energía.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Egipto mantiene su tasa en 20% con una inflación anual de 14,3%",
+      "texto": "El Banco Central de Egipto dejó su tasa de depósito a un día en 20% y la de préstamo en 21% en su última reunión de 2026, después de subirlas 1 punto porcentual en la anterior. La inflación anual llegó a 14,3% en noviembre y el banco prevé crecer 5,1% en el año fiscal 2026/27.",
+      "porque": "La suba reciente de los combustibles y el precio del gas natural, que sigue alto por las bajas reservas de los grandes consumidores, presionan los precios. Las tasas altas buscan frenar la inflación y sostener la libra egipcia, aunque encarecen el crédito.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "La economía de Nueva Zelanda crece 0,3%, menos de lo previsto",
+      "texto": "La economía de Nueva Zelanda creció 0,3% entre julio y septiembre, debajo del 0,5% que esperaba el mercado, y el trimestre anterior se corrigió de 0,2% a 0%. Crecieron los servicios profesionales, el comercio y el alojamiento, mientras que la construcción cayó 1,2% y las exportaciones, 1,7%.",
+      "porque": "Analistas como los del banco Westpac esperaban una suba de tasa en febrero, y el dato más débil complica esa decisión. Nueva Zelanda es gran exportadora de lácteos y carne, mercados mundiales en los que también compite Argentina.",
+      "bloque": "mundo"
+    }
+  ]
+}
