@@ -1,0 +1,54 @@
+{
+  "estado": "cerrado",
+  "titulo": "Resumen de la semana",
+  "periodo": "Semana del 14 al 18 de diciembre",
+  "dias": [
+    {
+      "dia": "LUNES 14",
+      "titulo": "Wall Street cae y el riesgo país supera los 970 puntos",
+      "texto": "Empezó en Miami la cumbre del G20, la primera con EE.UU. como anfitrión desde 2009. Wall Street cayó más de 1% por las bajas en chips y bancos, y en Argentina el riesgo país superó los 970 puntos por cuarta jornada de baja de los bonos."
+    },
+    {
+      "dia": "MARTES 15",
+      "titulo": "Cierra el G20 y la inflación argentina baja a 1,5%",
+      "texto": "El G20 cerró con la Declaración de Doral, sin el apoyo de Brasil. El Dow Jones bajó 1,61% y borró su ganancia de 2026, y en Argentina el INDEC (Instituto Nacional de Estadística y Censos) informó una inflación de 1,5% en noviembre."
+    },
+    {
+      "dia": "MIÉRCOLES 16",
+      "titulo": "Suben los chips y el riesgo país baja a 877 puntos",
+      "texto": "Wall Street subió con los chips después de que China informara que Trump le dijo a Xi Jinping que EE.UU. está dispuesto a exportar más chips. El Brent subió 3,62% y en Argentina el riesgo país cayó 7,5%, a 877 puntos."
+    },
+    {
+      "dia": "JUEVES 17",
+      "titulo": "Europa sube tasas y Wall Street repunta con los chips",
+      "texto": "El Banco Central Europeo subió su tasa por tercera vez en 2026, el Nasdaq ganó 4,1% con Nvidia en alza de 12% y el petróleo subió 4% por ataques a buques. En Argentina, el riesgo país bajó a 832 puntos."
+    }
+  ],
+  "falta": "",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street se recupera de dos caídas con la suba de los chips",
+      "texto": "El lunes y el martes el S&P 500 cayó 1,15% y 1,30%, y el Dow Jones borró su ganancia de 2026. El miércoles y el jueves rebotó con los chips, con Nvidia en alza de 12%, y el viernes, en la mañana de Nueva York, el S&P 500 subía 0,9%, rumbo a su primera suba semanal en tres semanas.",
+      "porque": "Tras la suba de tasas de la Reserva Federal de EE.UU., el bono del Tesoro a 10 años llegó a rendir 4,99% el jueves, y eso resta atractivo a las acciones. El alivio sobre las ventas de chips a China mostró cuánto pesa la inteligencia artificial en los índices."
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "Europa y Japón suben sus tasas y el Banco de Inglaterra espera",
+      "texto": "El jueves, el Banco Central Europeo subió sus tasas 0,25 puntos porcentuales y la de depósito quedará en 2,75%, mientras el Banco de Inglaterra mantuvo la suya en 4%. El viernes, el Banco de Japón la llevó de 1,25% a 1,5%, su nivel más alto desde 1995, con una votación de 7 a 2.",
+      "porque": "Con la Reserva Federal de EE.UU., Europa y Japón subiendo tasas a la vez, el crédito se encarece en todo el mundo. Japón pesa en especial: durante años, su dinero barato financió inversiones en otros mercados, incluidos los emergentes."
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo sube en la semana por los ataques a buques en el Golfo",
+      "texto": "El Brent pasó de US$84,78 por barril el lunes a US$89,66 al cierre del jueves, tras ataques a buques petroleros cerca de Irak, Emiratos Árabes Unidos y el estrecho de Ormuz, en el marco de la guerra de EE.UU. e Israel con Irán. El viernes, en la mañana de Nueva York, subía 1%, a US$90,60.",
+      "porque": "Los ataques encarecen fletes y seguros y elevan el riesgo en la ruta por la que sale el crudo del Golfo. Para Argentina, un barril más caro mejora los ingresos de Vaca Muerta, pero encarece la importación de combustibles y presiona la inflación mundial."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país desciende por debajo de los 800 puntos en la semana",
+      "texto": "El riesgo país pasó de más de 970 puntos el lunes a 788 en la rueda del viernes y acumula una baja de 20% en diciembre. En la semana, el INDEC (Instituto Nacional de Estadística y Censos) informó una inflación de 1,5% en noviembre y las reservas subieron a US$51.574 millones.",
+      "porque": "El FMI aprobó la tercera revisión del acuerdo y giró un desembolso, y siguió vigente el swap con el Tesoro de EE.UU. Un riesgo país más bajo reduce el costo del financiamiento antes del vencimiento de US$4.400 millones del 9 de enero."
+    }
+  ]
+}
