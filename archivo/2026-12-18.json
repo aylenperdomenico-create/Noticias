@@ -1,0 +1,76 @@
+{
+  "fecha": "2026-12-18",
+  "titulo": "Lo que pasó el viernes 18 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street sube por tercera rueda seguida y el Nasdaq gana 1,92%",
+      "texto": "El S&P 500 subió 1,46% y el Nasdaq 1,92%, con alzas en los 11 sectores del índice, en una jornada de vencimiento trimestral de opciones sobre acciones por US$8,3 billones. Micron cayó 6,2% por las restricciones a la exportación y la menor demanda de China, y Nike bajó 6,7% por sus ventas en ese país.",
+      "porque": "Tras dos meses de bajas, tres subas seguidas muestran un regreso del apetito por el riesgo, algo que suele favorecer a los activos emergentes. Los casos de Micron y Nike muestran que la relación comercial con China sigue pesando en las ganancias.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país perforó los 800 puntos y las reservas suben",
+      "texto": "El riesgo país llegó a 788 puntos durante la rueda y acumuló en la semana una baja de más de 130 puntos, con subas de bonos y ADRs. Las reservas brutas del Banco Central de la República Argentina cerraron en US$51.822 millones, el nivel más alto desde septiembre de 2019.",
+      "porque": "El desembolso del FMI por US$845 millones, la renovación del swap con EE.UU. por US$20.000 millones y la inflación de 1,5% de noviembre mejoraron la visión sobre la capacidad de pago. Un riesgo país menor abarata refinanciar la deuda.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El Banco de Japón sube su tasa a 1,5%, el nivel más alto desde 1995",
+      "texto": "El Banco de Japón subió su tasa 0,25 puntos porcentuales, a 1,5%, en una votación de siete contra dos, por una inflación subyacente de 2,6% en noviembre y el encarecimiento de la energía por la guerra que involucra a Irán. El dólar se mantuvo por encima de los 161 yenes.",
+      "porque": "La tasa de la Reserva Federal de EE.UU., de 4% a 4,25%, sigue muy por encima y alienta a pedir prestado en yenes para invertir en otros mercados. Si Japón sigue subiendo, esa operación pierde atractivo y puede restar fondos a los activos de riesgo.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo Brent sube 6,18% en la semana por ataques a buques",
+      "texto": "El Brent cerró en US$90,01 por barril y el WTI en US$81,25, con subas semanales de 6,18% y 5,25%, respectivamente. El mayor salto fue el jueves, cuando al menos ocho buques petroleros fueron atacados en Medio Oriente, dos de ellos mientras cargaban combustible cerca del puerto iraquí de Basora.",
+      "porque": "Los ataques encarecen seguros y fletes y generan dudas sobre el abastecimiento, lo que se traslada al precio del crudo. Un barril más caro presiona la inflación global y mejora los ingresos de exportadores de energía como Argentina.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "Colombia sube su tasa a 12,5% ante el repunte de la inflación",
+      "texto": "El Banco de la República de Colombia subió su tasa 0,25 puntos porcentuales, a 12,5%, con una junta dividida: cuatro votos a favor, dos por mantenerla y uno por bajarla. La inflación anual pasó de 6,3% en octubre a 6,6% en noviembre, con los alimentos en 8,3%.",
+      "porque": "El banco explicó la suba por dos motivos: el aumento de 10,1% del salario mínimo para 2027 y las tasas más altas en el mundo. El crédito más caro puede frenar aún más a una economía que ya se desaceleró en el tercer trimestre.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "Un ciberataque a la petrolera polaca Orlen afecta a tres países",
+      "texto": "Orlen, la principal petrolera de Polonia, sufrió un ciberataque que alteró sus operaciones en Polonia, Lituania y República Checa y la obligó a suspender sus operaciones de gas en la Bolsa de Energía polaca. Este viernes retomaba los despachos de combustible tras cerrar sus 30 estaciones en Lituania.",
+      "porque": "La agencia AFP citó una fuente que atribuye el ataque a un grupo ruso, algo que ni el gobierno polaco ni la empresa confirmaron. La seguridad digital de la energía pasa a ser un riesgo para el abastecimiento y los precios en Europa.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "El comercio exterior de Vietnam supera los US$1,1 billones",
+      "texto": "Entre enero y noviembre, el comercio exterior de Vietnam sumó US$1.137.200 millones, 35,2% más que el año anterior, con exportaciones por US$564.700 millones e importaciones por US$572.500 millones. Las ventas de computadoras y componentes electrónicos crecieron 83,9%.",
+      "porque": "El 89,3% de lo que exporta son manufacturas, con fuerte peso de fábricas de capital extranjero, y las importaciones crecen más que las ventas: el país gana empleo, pero buena parte del valor queda afuera. Además, negocia con el Mercosur.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Las protestas de Hezbollah frenan el turismo de fin de año en Líbano",
+      "texto": "Las reservas hoteleras en Líbano están un tercio por debajo de hace un año y los arribos al aeropuerto de Beirut cayeron 10%, en medio de cortes de ruta de seguidores de Hezbollah, partido y milicia chiita libanés, que rechaza la prohibición de sus actividades militares dispuesta en marzo.",
+      "porque": "El gobierno de Nawaf Salam afirma que no retrocederá, mientras que Hezbollah sostiene que defiende su existencia. Desde la crisis bancaria de 2019, el turismo de temporada ganó peso como fuente de ingresos, y su caída afecta a familias y comercios.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Zimbabue: trabajadores del diamante llevan meses sin cobrar",
+      "texto": "Empleados de las principales minas de diamantes de Zimbabue, como ZCDC, Anjin y Murowa, denuncian hasta nueve meses de salarios impagos y despidos sin el pago de sus beneficios. La Cámara de Minas del país indica que el precio promedio cayó de US$72 a US$22 por quilate.",
+      "porque": "La competencia de los diamantes creados en laboratorio, más baratos, redujo la demanda de piedras naturales, y el ajuste recae sobre los trabajadores. El gobierno propone bajar a 5% la regalía para piedras de hasta US$100 por quilate.",
+      "bloque": "mundo"
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "Papúa Nueva Guinea confirma un proyecto de gas de US$13.850 millones",
+      "texto": "ExxonMobil, TotalEnergies, Santos y la japonesa ENEOS, junto al Estado de Papúa Nueva Guinea, tomaron la decisión final de inversión en Papua LNG, un proyecto de gas natural licuado de US$13.850 millones que producirá 6 millones de toneladas por año desde 2031.",
+      "porque": "El Estado tendrá 22,5% del proyecto y espera sumar ingresos, aunque la operación queda en manos de petroleras extranjeras. Con el estrecho de Ormuz bajo ataques, los compradores asiáticos valoran proveedores fuera del golfo Pérsico.",
+      "bloque": "mundo"
+    }
+  ]
+}
