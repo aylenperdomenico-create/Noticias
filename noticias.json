@@ -1,76 +1,100 @@
 {
-  "fecha": "2026-12-18",
-  "titulo": "Lo que pasó el viernes 18 de diciembre",
+  "fecha": "2026-12-21",
+  "titulo": "La semana que empieza · lunes 21 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Wall Street sube por tercera rueda seguida y el Nasdaq gana 1,92%",
-      "texto": "El S&P 500 subió 1,46% y el Nasdaq 1,92%, con alzas en los 11 sectores del índice, en una jornada de vencimiento trimestral de opciones sobre acciones por US$8,3 billones. Micron cayó 6,2% por las restricciones a la exportación y la menor demanda de China, y Nike bajó 6,7% por sus ventas en ese país.",
-      "porque": "Tras dos meses de bajas, tres subas seguidas muestran un regreso del apetito por el riesgo, algo que suele favorecer a los activos emergentes. Los casos de Micron y Nike muestran que la relación comercial con China sigue pesando en las ganancias.",
+      "titulo": "Las principales bolsas de Asia suben y Europa abre en alza",
+      "texto": "Este lunes, el Nikkei de Tokio subió 1,3% hasta 61.276,35 puntos, el Kospi de Seúl 1,8% y el Taiex de Taiwán 2,9%, y el Banco Popular de China mantuvo su tasa a un año en 3% por 19.° mes. En Europa, el Stoxx 600 subía 0,12% a las 5:10 de Argentina, con alzas en defensa y tecnología.",
+      "porque": "El impulso viene del viernes, cuando el S&P 500 subió 1,5% y cerró su mejor racha de tres días desde abril de 2025. El Brent subía 0,6%, a US$90,52 por barril, por los ataques a petroleros en el Golfo, y los futuros de Wall Street operaban sin cambios.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país perforó los 800 puntos y las reservas suben",
-      "texto": "El riesgo país llegó a 788 puntos durante la rueda y acumuló en la semana una baja de más de 130 puntos, con subas de bonos y ADRs. Las reservas brutas del Banco Central de la República Argentina cerraron en US$51.822 millones, el nivel más alto desde septiembre de 2019.",
-      "porque": "El desembolso del FMI por US$845 millones, la renovación del swap con EE.UU. por US$20.000 millones y la inflación de 1,5% de noviembre mejoraron la visión sobre la capacidad de pago. Un riesgo país menor abarata refinanciar la deuda.",
+      "titulo": "Caputo confirmó un desembolso de China y una recompra de deuda",
+      "texto": "En una entrevista del domingo en LN+, el ministro de Economía, Luis Caputo, confirmó que llegaron US$1.800 millones, primer tramo de los US$5.000 millones pedidos a China a través del swap de monedas. También anunció que el Gobierno recomprará bonos, sin precisar el monto.",
+      "porque": "Recomprar deuda que cotiza entre 60 y 65 centavos por dólar permite cancelarla con descuento y reducir pagos futuros. El riesgo país cerró el viernes en 805 puntos, y el anuncio, junto con más reservas, puede sostener la demanda de bonos argentinos.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "MUNDO",
-      "titulo": "El Banco de Japón sube su tasa a 1,5%, el nivel más alto desde 1995",
-      "texto": "El Banco de Japón subió su tasa 0,25 puntos porcentuales, a 1,5%, en una votación de siete contra dos, por una inflación subyacente de 2,6% en noviembre y el encarecimiento de la energía por la guerra que involucra a Irán. El dólar se mantuvo por encima de los 161 yenes.",
-      "porque": "La tasa de la Reserva Federal de EE.UU., de 4% a 4,25%, sigue muy por encima y alienta a pedir prestado en yenes para invertir en otros mercados. Si Japón sigue subiendo, esa operación pierde atractivo y puede restar fondos a los activos de riesgo.",
+      "etiqueta": "EMPRESAS",
+      "titulo": "El Senado de EE.UU. aprobó más límites a la venta de chips a China",
+      "texto": "En la madrugada del domingo, el Senado aprobó sin objeciones un paquete de leyes que limita la venta de chips avanzados de inteligencia artificial a China y exige sistemas de verificación de ubicación en los chips exportados. La Cámara de Representantes prevé tratarlo este lunes.",
+      "porque": "China es un mercado clave para fabricantes como Nvidia y AMD, y las leyes también piden a los aliados frenar la venta de equipos para fabricar chips, como los de la neerlandesa ASML. Eso puede mover las acciones de toda la cadena de la inteligencia artificial.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "GEOPOLÍTICA",
-      "titulo": "El petróleo Brent sube 6,18% en la semana por ataques a buques",
-      "texto": "El Brent cerró en US$90,01 por barril y el WTI en US$81,25, con subas semanales de 6,18% y 5,25%, respectivamente. El mayor salto fue el jueves, cuando al menos ocho buques petroleros fueron atacados en Medio Oriente, dos de ellos mientras cargaban combustible cerca del puerto iraquí de Basora.",
-      "porque": "Los ataques encarecen seguros y fletes y generan dudas sobre el abastecimiento, lo que se traslada al precio del crudo. Un barril más caro presiona la inflación global y mejora los ingresos de exportadores de energía como Argentina.",
+      "etiqueta": "AGENDA",
+      "titulo": "Semana corta por Navidad, con la inflación de EE.UU. como eje",
+      "texto": "Lunes: actividad económica de octubre del INDEC (Instituto Nacional de Estadística y Censos). Martes: Diputados trata el Presupuesto 2027 y el INDEC publica la balanza de pagos. Miércoles: inflación PCE (gastos de consumo personal) y PIB de EE.UU. Jueves: Wall Street cierra antes. Viernes: Navidad.",
+      "porque": "El PCE es la medida de inflación que más sigue la Reserva Federal de EE.UU., que el 9 de diciembre subió su tasa 0,25 puntos porcentuales, a un rango de 4% a 4,25%. En Argentina, el Presupuesto 2027 fija las metas fiscales que miran los inversores.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Colombia sube su tasa a 12,5% ante el repunte de la inflación",
-      "texto": "El Banco de la República de Colombia subió su tasa 0,25 puntos porcentuales, a 12,5%, con una junta dividida: cuatro votos a favor, dos por mantenerla y uno por bajarla. La inflación anual pasó de 6,3% en octubre a 6,6% en noviembre, con los alimentos en 8,3%.",
-      "porque": "El banco explicó la suba por dos motivos: el aumento de 10,1% del salario mínimo para 2027 y las tasas más altas en el mundo. El crédito más caro puede frenar aún más a una economía que ya se desaceleró en el tercer trimestre.",
-      "bloque": "mundo"
+      "titulo": "Colombia aprobó una Ley de Rescate Económico con más impuestos",
+      "texto": "En la madrugada del lunes, el Congreso de Colombia aprobó la Ley de Rescate Económico para enfrentar la crisis fiscal: lleva al 19% el IVA de licores, vinos y autos eléctricos y grava los alquileres temporales por plataformas. El Senado votó 55 a 36 y la Cámara de Representantes, 111 a 42.",
+      "porque": "El Gobierno busca un ahorro equivalente al 2% del PIB para 2030 y recibe facultades por seis meses para reorganizar el Estado; la oposición la considera regresiva y anunció que la impugnará. Ordenar las cuentas puede bajar el costo de la deuda colombiana.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En 2025, Colombia produjo 13,67 millones de sacos de café de 60 kilos y exportó 13,1 millones, con lo que las ventas al exterior crecieron 7% en el año.",
+        "fuente": "Federación Nacional de Cafeteros de Colombia (vía La República, Colombia)"
+      }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Un ciberataque a la petrolera polaca Orlen afecta a tres países",
-      "texto": "Orlen, la principal petrolera de Polonia, sufrió un ciberataque que alteró sus operaciones en Polonia, Lituania y República Checa y la obligó a suspender sus operaciones de gas en la Bolsa de Energía polaca. Este viernes retomaba los despachos de combustible tras cerrar sus 30 estaciones en Lituania.",
-      "porque": "La agencia AFP citó una fuente que atribuye el ataque a un grupo ruso, algo que ni el gobierno polaco ni la empresa confirmaron. La seguridad digital de la energía pasa a ser un riesgo para el abastecimiento y los precios en Europa.",
-      "bloque": "mundo"
+      "titulo": "Francia: protestas por el costo de vida con 70.000 policías",
+      "texto": "El sábado, 73.000 personas marcharon en Francia contra el alto costo de vida y los ajustes, según el Ministerio del Interior, que desplegó 70.000 policías y gendarmes y prohibió marchas en el centro de París y de otras ciudades. Hubo más de 600 detenciones y uso de gases lacrimógenos.",
+      "porque": "Las protestas empezaron en septiembre con reclamos estudiantiles por escuelas y universidades y luego sumaron el costo de vida. Comercios cubrieron vidrieras en pleno fin de semana de compras navideñas y hoteles de París bajaron precios por cancelaciones.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En Francia, el salario mínimo sube a mitad de año si los precios aumentan al menos 2% desde el último ajuste: así ocurrió en junio de 2026, cuando llegó a 1.867,02 euros brutos por mes.",
+        "fuente": "Gobierno de Francia (info.gouv.fr)"
+      }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "El comercio exterior de Vietnam supera los US$1,1 billones",
-      "texto": "Entre enero y noviembre, el comercio exterior de Vietnam sumó US$1.137.200 millones, 35,2% más que el año anterior, con exportaciones por US$564.700 millones e importaciones por US$572.500 millones. Las ventas de computadoras y componentes electrónicos crecieron 83,9%.",
-      "porque": "El 89,3% de lo que exporta son manufacturas, con fuerte peso de fábricas de capital extranjero, y las importaciones crecen más que las ventas: el país gana empleo, pero buena parte del valor queda afuera. Además, negocia con el Mercosur.",
-      "bloque": "mundo"
+      "titulo": "Pakistán terminó el subsidio a combustibles creado por la guerra",
+      "texto": "El domingo terminó en Pakistán el subsidio a los combustibles lanzado el 13 de septiembre para amortiguar la suba del petróleo por la guerra en Medio Oriente. Llegó a 20 millones de familias y costó 80.000 millones de rupias pakistaníes; la nafta pasó de 411 a 301 rupias por litro.",
+      "porque": "Pakistán importa la mayor parte del petróleo que consume, por eso la suba del crudo pesa sobre su inflación, su moneda y sus cuentas públicas. El Gobierno dijo que seguirá con ayudas focalizadas para los hogares que más dependen de ese apoyo.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Los pakistaníes que trabajan en el exterior enviaron un récord de 41.600 millones de dólares en el año fiscal 2025-2026; Arabia Saudita fue el principal origen.",
+        "fuente": "Banco del Estado de Pakistán (vía Dawn, Pakistán)"
+      }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Las protestas de Hezbollah frenan el turismo de fin de año en Líbano",
-      "texto": "Las reservas hoteleras en Líbano están un tercio por debajo de hace un año y los arribos al aeropuerto de Beirut cayeron 10%, en medio de cortes de ruta de seguidores de Hezbollah, partido y milicia chiita libanés, que rechaza la prohibición de sus actividades militares dispuesta en marzo.",
-      "porque": "El gobierno de Nawaf Salam afirma que no retrocederá, mientras que Hezbollah sostiene que defiende su existencia. Desde la crisis bancaria de 2019, el turismo de temporada ganó peso como fuente de ingresos, y su caída afecta a familias y comercios.",
-      "bloque": "mundo"
+      "titulo": "Un dron alcanzó un petrolero en Basora y frenó la carga de crudo",
+      "texto": "El domingo, un dron no identificado impactó en el petrolero SHT2 en la zona de Basora, en el sur de Irak, donde se trasvasa crudo entre buques, y sus restos cayeron sobre otro barco cercano. No hubo heridos y el bombeo de petróleo se suspendió de forma temporal por precaución.",
+      "porque": "Basora concentra la mayor parte de las exportaciones de Irak, que salen por el estrecho de Ormuz, escenario de ataques desde que empezó la guerra entre EE.UU., Israel e Irán el 28 de febrero. Cada interrupción suma presión al precio del petróleo.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En octubre de 2026, las exportaciones de crudo le dejaron a Irak 8.800 millones de dólares en un solo mes, y las de fueloil, azufre y nafta sumaron más de 4.500 millones.",
+        "fuente": "Ministerio de Petróleo de Irak (vía The National, Emiratos Árabes Unidos)"
+      }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Zimbabue: trabajadores del diamante llevan meses sin cobrar",
-      "texto": "Empleados de las principales minas de diamantes de Zimbabue, como ZCDC, Anjin y Murowa, denuncian hasta nueve meses de salarios impagos y despidos sin el pago de sus beneficios. La Cámara de Minas del país indica que el precio promedio cayó de US$72 a US$22 por quilate.",
-      "porque": "La competencia de los diamantes creados en laboratorio, más baratos, redujo la demanda de piedras naturales, y el ajuste recae sobre los trabajadores. El gobierno propone bajar a 5% la regalía para piedras de hasta US$100 por quilate.",
-      "bloque": "mundo"
+      "titulo": "Malí, Burkina Faso y Níger preparan la cumbre de su confederación",
+      "texto": "Desde el domingo, los ministros de la Alianza de Estados del Sahel (Burkina Faso, Malí y Níger) se reúnen en Uagadugú para fijar las prioridades del tercer año de la confederación, con avances en un banco propio de inversión y en la libre circulación, antes de la cumbre presidencial del 23.",
+      "porque": "Los tres países, gobernados por juntas militares, dejaron en enero de 2025 la CEDEAO (Comunidad Económica de Estados de África Occidental) y buscan financiarse por su cuenta. Son productores de oro y uranio, y su integración puede cambiar la inversión minera.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Burkina Faso produjo un récord de 90,8 toneladas de oro en 2025, 49,4% más que en 2024, y la minería explicó el 91,5% de sus exportaciones.",
+        "fuente": "Ministerio de Energía, Minas y Canteras de Burkina Faso (vía Burkina24, Burkina Faso)"
+      }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "Papúa Nueva Guinea confirma un proyecto de gas de US$13.850 millones",
-      "texto": "ExxonMobil, TotalEnergies, Santos y la japonesa ENEOS, junto al Estado de Papúa Nueva Guinea, tomaron la decisión final de inversión en Papua LNG, un proyecto de gas natural licuado de US$13.850 millones que producirá 6 millones de toneladas por año desde 2031.",
-      "porque": "El Estado tendrá 22,5% del proyecto y espera sumar ingresos, aunque la operación queda en manos de petroleras extranjeras. Con el estrecho de Ormuz bajo ataques, los compradores asiáticos valoran proveedores fuera del golfo Pérsico.",
-      "bloque": "mundo"
+      "titulo": "Fiyi extendió 30 días el estado de desastre por la sequía",
+      "texto": "El primer ministro de Fiyi, Sitiveni Rabuka, anunció que el estado de desastre nacional por la sequía vinculada a El Niño seguirá hasta el 16 de enero, con 29 de las 44 fuentes de agua monitoreadas en niveles críticos. Ya se repartieron 73 millones de litros de agua por tierra y mar.",
+      "porque": "El Niño es un calentamiento del océano Pacífico que altera las lluvias, y no se espera alivio antes de marzo. La sequía afecta a agricultores y ganaderos, y el Gobierno destinó 20 millones de dólares fiyianos y un subsidio para contener el costo de la energía.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En 2025, Fiyi recibió un récord de 986.367 visitantes del exterior, frente a 982.938 en 2024, según el organismo oficial de estadísticas del país.",
+        "fuente": "Oficina de Estadísticas de Fiyi (vía The Fiji Times, Fiyi)"
+      }
     }
   ]
 }
