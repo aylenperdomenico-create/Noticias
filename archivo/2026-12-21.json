@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-21",
+  "titulo": "Lo que pasó el lunes 21 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Wall Street sube por cuarta rueda seguida impulsada por tecnológicas",
+      "texto": "El S&P 500 subió 0,66% hasta 7.349,16 puntos, el Nasdaq 0,52% y el Dow Jones 0,45%, al inicio de una semana corta por Navidad. Alphabet, Broadcom, Meta y Microsoft lideraron las subas, mientras que Anthropic llegó a caer más de 10% en su primer día dentro del índice Nasdaq-100.",
+      "porque": "Las grandes tecnológicas pesan mucho en los índices de EE.UU.: sus subas mueven fondos globales, además de los CEDEARs que cotizan en Argentina. El avance se dio aun con tasas de interés en alza, que suelen restar atractivo a las acciones frente a los bonos.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "La tasa del bono a 10 años de EE.UU. vuelve a superar el 5%",
+      "texto": "El rendimiento del bono del Tesoro de EE.UU. a 10 años superó el 5% por primera vez en dos semanas y el de 30 años llegó a 5,40%. La Reserva Federal de EE.UU. subió su tasa 0,25 puntos porcentuales en diciembre y los futuros asignan más de 80% de probabilidad a otra suba en enero.",
+      "porque": "La tasa a 10 años es la referencia del costo del crédito en el mundo: si sube, se encarece la deuda de empresas y de países emergentes como Argentina. El miércoles se publican la inflación PCE (gasto de consumo personal) y el PIB de EE.UU.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "El riesgo país baja a 791 puntos tras el uso del swap con China",
+      "texto": "El riesgo país cayó 1,7% hasta 791 puntos, su menor nivel desde fines de octubre, con subas en bonos y acciones. El Banco Central de la República Argentina confirmó que usó US$1.788 millones del swap con China y que aún quedan US$3.428 millones disponibles del tramo activado.",
+      "porque": "Esos fondos se destinarían a completar el pago de más de US$4.300 millones que vencen en enero con acreedores privados. Tener cubierto ese vencimiento reduce el riesgo de impago percibido, sube el precio de los bonos y abarata el crédito.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "La actividad económica cae 1,8% interanual en octubre",
+      "texto": "Según el INDEC (Instituto Nacional de Estadística y Censos), la actividad cayó 1,8% frente a octubre de 2025 y no varió frente a septiembre. Solo 4 de 15 sectores crecieron, con minería (11,5%) y hoteles y restaurantes (8,4%) al frente; comercio (-5,6%) e industria (-2,6%) restaron.",
+      "porque": "Es el cuarto mes seguido de caída interanual, después de que el PIB retrocediera en el segundo y el tercer trimestre. Menos actividad reduce las ventas de las empresas y la recaudación, y eso pesa sobre las acciones de bancos y comercios.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "Colombia aprueba una ley de impuestos y recortes por su déficit",
+      "texto": "El Congreso de Colombia aprobó en la madrugada la Ley de Rescate Económico, que sube la tasa máxima de renta personal de 35% a 39% y grava más cigarrillos y licores. También recorta 20% el gasto en personal del Estado en 2028 y fija un ahorro de al menos 2% del PIB para 2030.",
+      "porque": "La ley, que espera la firma presidencial, busca cubrir parte del déficit en un país con ventas de petróleo y carbón en baja. Si los inversores la consideran suficiente, puede bajar la tasa que paga Colombia por su deuda y estabilizar el peso colombiano.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Los combustibles y productos de industrias extractivas fueron el 38,2% de las exportaciones de Colombia en 2025, aunque sus ventas cayeron 17,9% frente a 2024.",
+        "fuente": "Departamento Administrativo Nacional de Estadística (DANE) de Colombia"
+      }
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "El precio del gas en Europa cae a su menor nivel desde agosto",
+      "texto": "El TTF (precio de referencia del gas en Europa, que se negocia en Países Bajos) cayó más de 5% y quedó por debajo de 67 euros por megavatio hora. La baja se explica por llegadas récord de gas natural licuado, en su mayoría desde EE.UU., y por una demanda débil en Asia.",
+      "porque": "Un gas más barato alivia los costos de energía de la industria europea y la inflación de la zona euro. Pero las reservas de la Unión Europea no superan el 56% de su capacidad, menos de lo habitual, y eso puede volver a presionar el precio.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En 2025, Estados Unidos fue el origen de más de la mitad del gas natural licuado que importó la Unión Europea, y Noruega aportó el 30,9% de todo su gas importado.",
+        "fuente": "Consejo de la Unión Europea"
+      }
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "China mantiene sus tasas de préstamos por decimonoveno mes seguido",
+      "texto": "El Banco Popular de China dejó la tasa preferencial de préstamos a un año en 3% y la de cinco años, referencia para las hipotecas, en 3,5%. Es el mes 19 sin cambios, en una economía que depende cada vez más de las exportaciones mientras la demanda interna sigue débil.",
+      "porque": "Con la Reserva Federal de EE.UU. subiendo tasas, bajar las de China podría debilitar su moneda, el yuan, y alentar la salida de capitales. Si Pekín estimula su consumo en 2027, como prometió, puede crecer su demanda de alimentos y minerales.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "China cerró noviembre de 2026 con más de US$3,38 billones en reservas de divisas, aunque en el mes bajaron US$21.000 millones.",
+        "fuente": "Administración Estatal de Divisas de China, citada por el Diario del Pueblo"
+      }
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Los hutíes de Yemen atacan puertos e instalaciones sauditas",
+      "texto": "Un proyectil alcanzó un muelle del puerto saudita de Jazán, en el mar Rojo, y causó la muerte de un trabajador filipino y heridas a otras dos personas. Los hutíes, grupo armado que controla Saná, la capital de Yemen, también reivindicaron ataques en Yeda y a un oleoducto.",
+      "porque": "Los hutíes dicen responder a ataques de la coalición liderada por Riad sobre el puerto yemení de Ras Isa, y la coalición afirma que actuó contra buques de contrabando. El riesgo para la energía llevó al Brent a US$90,61, con una suba de 0,66%.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "El oleoducto Este-Oeste de Arabia Saudita puede llevar 7 millones de barriles diarios de petróleo hasta el puerto de Yanbu, en el mar Rojo, sin pasar por el estrecho de Ormuz.",
+        "fuente": "Al Arabiya"
+      }
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Burkina Faso, Malí y Níger preparan su cumbre del Sahel",
+      "texto": "Los ministros de la Confederación de Estados del Sahel, que integran Burkina Faso, Malí y Níger, se reunieron el domingo y el lunes en Uagadugú para preparar la cumbre de presidentes del 23 de diciembre. En la agenda están un banco confederal de inversión y la libre circulación de bienes.",
+      "porque": "Los tres países dejaron en 2025 la CEDEAO (Comunidad Económica de Estados de África Occidental) y buscan instituciones propias para financiar obras y comerciar. Su peso en el oro y el uranio hace que esas decisiones importen a esos mercados.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Burkina Faso produjo 90,8 toneladas de oro en 2025, un récord, y su minería artesanal pasó de 7,1 a 39,1 toneladas en un año.",
+        "fuente": "Ministerio de Energía, Minas y Canteras de Burkina Faso (anuario estadístico 2025), citado por Burkina24"
+      }
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "Australia prevé que sus ventas de hierro caigan más de 25%",
+      "texto": "Según el informe trimestral de recursos y energía del gobierno, los ingresos por exportar mineral de hierro bajarían de 103.000 millones de dólares australianos en 2026-27 a 77.000 millones en 2030-31, sin contar la inflación. El total de exportaciones de recursos llegaría a 430.000 millones este año.",
+      "porque": "La caída se explica por una menor demanda de China, nueva oferta de otras minas y un mineral de menor calidad. Australia depende de vender materias primas a China, y estos cambios anticipan precios más bajos para el hierro y presión sobre su moneda.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Australia Occidental es el mayor proveedor de mineral de hierro del mundo: sus ventas pasaron de 317 millones de toneladas en 2008-09 a 794 millones en 2018-19.",
+        "fuente": "Departamento de Energía y Diversificación Económica del Gobierno de Australia Occidental"
+      }
+    }
+  ]
+}

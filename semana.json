@@ -2,7 +2,13 @@
   "estado": "en_curso",
   "titulo": "La semana hasta hoy",
   "periodo": "Semana del 21 al 25 de diciembre",
-  "dias": [],
-  "falta": "• Lunes: actividad de octubre del INDEC (Instituto Nacional de Estadística y Censos).\n• Martes: Diputados trata el Presupuesto 2027.\n• Miércoles: inflación PCE y PIB de EE.UU.\n• Jueves: Wall Street cierra antes.\n• Viernes: Navidad, mercados cerrados.",
+  "dias": [
+    {
+      "dia": "LUNES 21",
+      "titulo": "El riesgo país baja a 791 puntos y la actividad cae 1,8%",
+      "texto": "El riesgo país tocó su menor nivel desde fines de octubre tras el uso de US$1.788 millones del swap con China para pagos de enero. La actividad económica cayó 1,8% interanual en octubre y Wall Street subió por cuarta rueda seguida."
+    }
+  ],
+  "falta": "Martes: Diputados trata el Presupuesto 2027. Miércoles: inflación PCE y PIB de EE.UU. Jueves: Wall Street cierra antes. Viernes: Navidad, mercados cerrados.",
   "noticias": []
 }
