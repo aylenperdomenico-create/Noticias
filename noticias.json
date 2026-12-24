@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-22",
-  "titulo": "Lo que pasó el martes 22 de diciembre",
+  "fecha": "2026-12-23",
+  "titulo": "Lo que pasó el miércoles 23 de diciembre",
   "noticias": [
     {
-      "etiqueta": "EMPRESAS",
-      "titulo": "Nvidia cae 4,6% tras la ley que endurece la venta de chips a China",
-      "texto": "Nvidia cerró en US$134,93, con una baja de 4,6%, luego de que el Congreso de EE.UU. aprobara una ley que endurece la venta de chips a China, mientras que S&P Global bajó su calificación crediticia de AA a AA-. El Nasdaq cayó 1,08% y el S&P 500, 0,42%, tras cuatro ruedas de subas.",
-      "porque": "Nvidia es una de las empresas que más pesan en los índices de EE.UU. y en los CEDEARs, por eso su caída arrastra a toda la cadena de la inteligencia artificial. Una nota crediticia más baja puede encarecer su deuda y señala fallas en sus controles internos.",
-      "bloque": "principal"
-    },
-    {
       "etiqueta": "MERCADOS",
-      "titulo": "El petróleo sube 3,6% por nuevos ataques a buques en el Golfo",
-      "texto": "El Brent subió 3,6% y superó los US$93,8 por barril, mientras que el WTI ganó más de 3,3% y superó los US$84,3 por barril. Un petrolero fue alcanzado por un proyectil en el puerto iraquí de Basora, sin heridos, en medio de los ataques a buques en el estrecho de Ormuz.",
-      "porque": "Por el estrecho de Ormuz pasa una parte clave del petróleo mundial, y cada ataque suma un costo por riesgo al precio del barril. Un crudo más caro presiona la inflación y las tasas, aunque las mayores exportaciones de Arabia Saudita limitan la suba.",
+      "titulo": "Wall Street sube pese a la inflación más alta en tres años en EE.UU.",
+      "texto": "El índice PCE, la medida de inflación que sigue la Reserva Federal de EE.UU., subió a 3,8% anual en noviembre, mientras que la inflación núcleo llegó a 3,4%, su mayor nivel desde 2023. Aun así, el Dow Jones superó los 50.000 puntos (+0,65%), el S&P 500 ganó 0,82% y el Nasdaq, 1,14%.",
+      "porque": "Más inflación refuerza la expectativa de nuevas subas de tasas de la Reserva Federal de EE.UU., con el bono a 10 años en 5,03%. Que las acciones suban igual muestra que el mercado prioriza el crecimiento: el PIB avanzó 4,3% anualizado en el tercer trimestre.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "MUNDO",
-      "titulo": "La confianza del consumidor de EE.UU. cae 10,2 puntos en diciembre",
-      "texto": "El índice del Conference Board (centro privado de estudios económicos) bajó de 102,4 a 92,2 puntos, por la caída de las bolsas, la suba de tasas y la inflación. Aun así, la tasa del bono del Tesoro a 10 años se mantuvo por encima del 5%, con los inversores atentos a la inflación PCE que se publica el miércoles.",
-      "porque": "El consumo explica gran parte de la economía de EE.UU.: si los hogares gastan menos, el crecimiento se frena. Pero con la inflación alta, la Reserva Federal de EE.UU. podría seguir subiendo la tasa, y eso mantiene caro el crédito, también para Argentina.",
+      "etiqueta": "EMPRESAS",
+      "titulo": "Anthropic sube 10,92% y Nvidia 4,36% en un rebote de la tecnología",
+      "texto": "Anthropic cerró en US$152,91, con una suba de 10,92%, mientras que Nvidia ganó 4,36%, hasta US$140,81, y recuperó parte de la caída del martes. El impulso llegó después de que Trump dudara en firmar la ley que endurece la venta de chips a China, al decir que podría hacer caer mucho estas acciones.",
+      "porque": "Anthropic y Nvidia están entre las empresas que más pesan en el Nasdaq, por lo que sus movimientos arrastran a los índices y a los CEDEARs que se negocian en Argentina. La suerte de la ley de chips sigue siendo clave para la cadena de inteligencia artificial.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo cae 3,5% tras decir Trump que no prevé atacar a Irán",
+      "texto": "El Brent cerró en US$90,65 por barril, con una baja de 3,5%, y el WTI, en US$81,29 (-3,6%), luego de que Trump dijera que no hay planes inmediatos de atacar a Irán. Pesaron también el dólar firme y la suba de inventarios de crudo de EE.UU., pese a nuevos ataques con drones a buques frente a Basora, en Irak.",
+      "porque": "Desde febrero, el temor a cortes de suministro en el Golfo suma un premio por riesgo al precio del crudo, que se reduce cuando baja la tensión. Un crudo más barato alivia la inflación global, pero resta ingresos a petroleras como YPF y a las provincias.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "El Merval sube por cuarta rueda y llega a su máximo desde octubre",
-      "texto": "El Merval subió 0,6% hasta 96.080 puntos, su mayor nivel desde el 27 de octubre, y acumula 9,2% en cuatro ruedas, mientras que en Nueva York YPF ganó 3,9% y Central Puerto, 4%. El riesgo país subió 8 puntos hasta 793 y el dólar mayorista cerró sin cambios en $1.628.",
-      "porque": "La suba del petróleo favoreció a energéticas argentinas como YPF y Vista, que pesan mucho en la bolsa local. El riesgo país, en cambio, acompañó la cautela global, mientras que el mercado sigue atento a los vencimientos de deuda de enero.",
+      "titulo": "El riesgo país se mantiene en 792 puntos y el Merval corta su racha",
+      "texto": "El riesgo país bajó 1 punto, a 792, mientras que los bonos en dólares subieron en su mayoría, como el GD35 (+0,4%). El Merval cortó una racha de cuatro subas, con bajas en energéticas como YPF tras la caída del petróleo, y el dólar mayorista cerró en $1.629 (+0,1%).",
+      "porque": "Un riesgo país por debajo de 800 puntos indica que el mercado ve menos probable un problema para pagar la deuda, lo que abarata el financiamiento. El Gobierno ya reunió los fondos para los vencimientos de enero, que superan los US$4.300 millones.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Chile denuncia nuevas descargas de la mina de cobre Los Bronces",
-      "texto": "La Superintendencia del Medio Ambiente de Chile presentó una tercera denuncia ante la Fiscalía contra Anglo American por descargas ácidas de su mina Los Bronces a un afluente del río Mapocho. La empresa afirma que se detuvieron el domingo, mientras que el organismo sostiene que seguían el lunes.",
-      "porque": "La mina tiene sus operaciones suspendidas por orden judicial, y el cobre es clave para cables, autos eléctricos y centros de datos. El caso muestra la tensión entre los ingresos de la minería y el cuidado del agua, un debate que también existe en Argentina.",
+      "titulo": "La inflación de México sube a 4,68% y supera el rango de su meta",
+      "texto": "La inflación anual de México llegó a 4,68% en la primera quincena de diciembre, su mayor nivel desde octubre de 2024, según el INEGI (Instituto Nacional de Estadística y Geografía). El jitomate (tomate rojo) subió 58,2% en la quincena, mientras que los pasajes aéreos aumentaron 24,49%.",
+      "porque": "El dato supera el techo de 4% del Banco de México, cuya meta es 3% con un margen de un punto, y le resta espacio para bajar las tasas. Como el alza viene de alimentos y viajes de fin de año, la duda es si se traslada al resto de los precios.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Chile aportó el 22,9% de la producción minera mundial de cobre en 2025, y desde 2017 su participación se mantuvo entre el 22% y el 26%.",
-        "fuente": "Comisión Chilena del Cobre (Cochilco), citada por Energiminas"
+        "texto": "Entre enero y mayo de 2026, el comercio entre México y Estados Unidos sumó US$404.566 millones, lo que convirtió a México en el principal socio comercial de ese país.",
+        "fuente": "Secretaría de Economía de México"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Reino Unido corrige a la baja su crecimiento del tercer trimestre",
-      "texto": "La Oficina Nacional de Estadísticas británica revisó el crecimiento del tercer trimestre de 0,7% a 0,6%, con una caída de 1,3% en la construcción. La programación informática y la consultoría, impulsadas por el gasto en inteligencia artificial, fueron el sector que más aportó.",
-      "porque": "Una economía que depende de pocos sectores y con ingresos familiares estancados es más frágil frente a subas de energía o de tasas. Para los mercados, estos datos inciden en las decisiones de tasa del Banco de Inglaterra y en el valor de la libra esterlina.",
+      "titulo": "Rusia lanza un ataque masivo sobre Ucrania antes de la tregua",
+      "texto": "Un ataque ruso con decenas de misiles y más de 140 drones dejó al menos 17 muertos en Ucrania, según las autoridades, y dañó redes de electricidad, calefacción y agua en Kiev. Rusia sostuvo que atacó objetivos militares e industriales; la tregua navideña de 48 horas, mediada por EE.UU., empieza el 24 de diciembre.",
+      "porque": "Los ataques a la red eléctrica en invierno afectan sobre todo a la población civil y a la industria, que necesita un suministro estable. Las treguas de Navidad, Año Nuevo y Navidad ortodoxa se ven como una prueba de confianza para una negociación más amplia.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Los servicios aportaban el 46% del PIB británico en 1948 y llegaron al 79% en 2013: hoy son el motor de la economía del Reino Unido.",
-        "fuente": "Oficina Nacional de Estadísticas del Reino Unido (ONS)"
+        "texto": "La central nuclear de Zaporiyia, en Ucrania, es la más grande de Europa: tiene seis reactores y antes de la guerra generaba más de un quinto de la electricidad del país.",
+        "fuente": "Oenergetice.cz"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Indonesia cobrará una tasa a sus exportaciones de carbón y palma",
-      "texto": "La empresa estatal Danantara Sumberdaya Indonesia anunció que desde el 1 de enero cobrará un 0,5% del valor de las exportaciones de carbón, aceite de palma crudo y ferroaleaciones (mezclas de hierro y níquel para acero inoxidable), más un cargo fijo por contrato.",
-      "porque": "Indonesia es el mayor exportador mundial de aceite de palma, carbón térmico y productos de níquel, así que un costo extra puede llegar a los precios globales. El gobierno busca más control estatal y evitar ventas declaradas por debajo de su valor real.",
+      "titulo": "Tailandia mantiene su tasa en 1% y mejora su previsión económica",
+      "texto": "El Banco de Tailandia mantuvo por unanimidad su tasa de interés en 1%, por quinta reunión seguida, y elevó su previsión de crecimiento a 2,5% para 2026 y a 2,4% para 2027. Su moneda, el baht, se debilitó frente al dólar, en línea con otras monedas de la región.",
+      "porque": "El crecimiento se apoya en exportaciones ligadas a la inteligencia artificial y en el turismo, pero el crédito a pequeñas empresas sigue en baja. Una tasa baja frente a otra en alza en EE.UU. tiende a debilitar las monedas emergentes.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Indonesia produjo 51,7 millones de toneladas de aceite de palma crudo en 2025 y exportó 32,3 millones; el aceite de palma se usa en alimentos, cosméticos y biodiésel.",
-        "fuente": "Asociación Indonesia de Aceite de Palma (GAPKI), citada por InfoSAWIT"
+        "texto": "Tailandia fue el mayor exportador de caucho del mundo en el primer semestre de 2022, con 2,19 millones de toneladas, y China compró el 49% de esos envíos.",
+        "fuente": "Autoridad del Caucho de Tailandia, citada por The Nation"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Macron propone una nueva misión internacional para el sur de Líbano",
-      "texto": "En Beirut, el presidente francés Emmanuel Macron ofreció sumar a Francia a una nueva fuerza multinacional de apoyo al ejército libanés cuando a fin de mes termine el mandato de la FINUL (misión de paz de la ONU en Líbano). También pidió a Israel retirar sus tropas del sur del país.",
-      "porque": "Un vacío de seguridad en el sur podría frenar la reconstrucción y las inversiones en una economía en crisis desde 2019. El gobierno libanés valoró el apoyo francés, mientras que Hezbolá rechaza cualquier fuerza extranjera.",
+      "titulo": "Irán cierra oficinas públicas por la falta de gas en pleno invierno",
+      "texto": "Irán cerró por tercera vez en el mes sus oficinas públicas y pasó las clases universitarias a modo virtual para ahorrar gas, ante un faltante que la guerra agravó en 130 millones de metros cúbicos diarios, según el Ministerio del Interior. Los ataques de marzo dañaron plantas del yacimiento South Pars.",
+      "porque": "Aunque tiene enormes reservas, Irán no logra procesar todo el gas que consume, en un contexto de sanciones y menores ventas de petróleo. Los recortes a industrias y centrales eléctricas frenan la producción y afectan la vida diaria de millones de personas.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Líbano tiene 286,8 toneladas de oro en sus reservas, las segundas más grandes entre los países árabes, pese a la profunda crisis económica que atraviesa.",
-        "fuente": "Byblos Bank (Líbano)"
+        "texto": "Irán tiene las segundas mayores reservas probadas de gas natural del mundo, solo detrás de Rusia, y por delante de Qatar, que ocupa el tercer lugar.",
+        "fuente": "QatarEnergy LNG"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "El FMI aprueba un programa de más de US$2.000 millones para Senegal",
-      "texto": "El directorio del Fondo Monetario Internacional aprobó para Senegal un programa de 36 meses por más de US$2.000 millones, con un desembolso inicial de más de US$365 millones. También dispensó al país por los datos de deuda mal informados por el gobierno anterior.",
-      "porque": "Senegal tiene una deuda alta y el aval del FMI suele destrabar otros créditos, como los US$3.000 millones en apoyo presupuestario que se esperan de otros socios. El desafío es ordenar las cuentas sin afectar el gasto social, uno de los ejes del acuerdo.",
+      "titulo": "Nigeria cierra pasos con Níger tras la llegada de expulsados",
+      "texto": "Nigeria cerró algunos pasos de su frontera con Níger después de que miles de árabes mahamid, pastores nómadas expulsados por el gobierno militar nigerino, llegaran al estado de Yobe. Ese estado registra 12.998 llegadas y la Agencia de la ONU para los Refugiados advierte que miles podrían quedar sin nacionalidad.",
+      "porque": "Níger sostiene que expulsó a personas vinculadas al tráfico de armas, mientras que miembros de la comunidad lo niegan. Los cierres de frontera suelen frenar el comercio de ganado y alimentos en una zona ya afectada por la sequía y la violencia armada.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Senegal es productor de petróleo desde junio de 2024: su yacimiento marino de Sangomar alcanzó los 100.000 barriles diarios durante gran parte de 2025.",
-        "fuente": "Le Soleil (Senegal)"
+        "texto": "El lago Chad, que comparten Nigeria, Níger, Chad y Camerún, ocupaba más de 25.000 km² en 1964 y hoy conserva menos del 10% de esa superficie.",
+        "fuente": "Comisión de la Cuenca del Lago Chad"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "El banco central de Australia no descarta subir ni bajar la tasa",
-      "texto": "Las minutas (resumen de la última reunión) del Banco de la Reserva de Australia muestran que su directorio ve escenarios tanto para subir como para bajar la tasa en 2027, hoy en 4,85%, la más alta desde 2008. La tasa subió cinco veces en 2026 y el desempleo llegó a 4,8% en noviembre.",
-      "porque": "El mercado esperaba bajas de tasa en 2027 y las minutas enfriaron esa idea, lo que suele sostener al dólar australiano. Australia compite con Argentina en exportaciones de alimentos y minerales, así que su moneda incide en la competitividad de ambos.",
+      "titulo": "Vanuatu recibe US$20 millones de la ONU por daños del clima",
+      "texto": "Vanuatu obtuvo US$20 millones del Fondo para Responder a las Pérdidas y Daños de la ONU, como uno de los cinco primeros países aprobados junto con Jamaica, Costa de Marfil, Somalia y Armenia. El proyecto, de cuatro años, incluye subsidios, microseguros y la relocalización de una comunidad.",
+      "porque": "Los países insulares del Pacífico emiten muy poco, pero enfrentan algunos de los mayores costos del cambio climático y reclaman financiamiento a las economías que más emiten. El fondo es chico frente a la demanda, pero marca un precedente.",
       "bloque": "mundo",
       "dato": {
-        "texto": "El mineral de hierro es la mayor exportación de Australia: en el año fiscal 2025-26 le dejó 118.727 millones de dólares australianos.",
-        "fuente": "Departamento de Industria, Ciencia y Recursos de Australia"
+        "texto": "Vanuatu impulsó la resolución de la ONU, aprobada en 2023 con el apoyo de más de 130 países, que pidió a la Corte Internacional de Justicia una opinión sobre el cambio climático.",
+        "fuente": "RNZ Pacific"
       }
     }
   ]

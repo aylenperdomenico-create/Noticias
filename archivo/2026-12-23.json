@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-23",
+  "titulo": "Lo que pasó el miércoles 23 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street sube pese a la inflación más alta en tres años en EE.UU.",
+      "texto": "El índice PCE, la medida de inflación que sigue la Reserva Federal de EE.UU., subió a 3,8% anual en noviembre, mientras que la inflación núcleo llegó a 3,4%, su mayor nivel desde 2023. Aun así, el Dow Jones superó los 50.000 puntos (+0,65%), el S&P 500 ganó 0,82% y el Nasdaq, 1,14%.",
+      "porque": "Más inflación refuerza la expectativa de nuevas subas de tasas de la Reserva Federal de EE.UU., con el bono a 10 años en 5,03%. Que las acciones suban igual muestra que el mercado prioriza el crecimiento: el PIB avanzó 4,3% anualizado en el tercer trimestre.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Anthropic sube 10,92% y Nvidia 4,36% en un rebote de la tecnología",
+      "texto": "Anthropic cerró en US$152,91, con una suba de 10,92%, mientras que Nvidia ganó 4,36%, hasta US$140,81, y recuperó parte de la caída del martes. El impulso llegó después de que Trump dudara en firmar la ley que endurece la venta de chips a China, al decir que podría hacer caer mucho estas acciones.",
+      "porque": "Anthropic y Nvidia están entre las empresas que más pesan en el Nasdaq, por lo que sus movimientos arrastran a los índices y a los CEDEARs que se negocian en Argentina. La suerte de la ley de chips sigue siendo clave para la cadena de inteligencia artificial.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo cae 3,5% tras decir Trump que no prevé atacar a Irán",
+      "texto": "El Brent cerró en US$90,65 por barril, con una baja de 3,5%, y el WTI, en US$81,29 (-3,6%), luego de que Trump dijera que no hay planes inmediatos de atacar a Irán. Pesaron también el dólar firme y la suba de inventarios de crudo de EE.UU., pese a nuevos ataques con drones a buques frente a Basora, en Irak.",
+      "porque": "Desde febrero, el temor a cortes de suministro en el Golfo suma un premio por riesgo al precio del crudo, que se reduce cuando baja la tensión. Un crudo más barato alivia la inflación global, pero resta ingresos a petroleras como YPF y a las provincias.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país se mantiene en 792 puntos y el Merval corta su racha",
+      "texto": "El riesgo país bajó 1 punto, a 792, mientras que los bonos en dólares subieron en su mayoría, como el GD35 (+0,4%). El Merval cortó una racha de cuatro subas, con bajas en energéticas como YPF tras la caída del petróleo, y el dólar mayorista cerró en $1.629 (+0,1%).",
+      "porque": "Un riesgo país por debajo de 800 puntos indica que el mercado ve menos probable un problema para pagar la deuda, lo que abarata el financiamiento. El Gobierno ya reunió los fondos para los vencimientos de enero, que superan los US$4.300 millones.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "La inflación de México sube a 4,68% y supera el rango de su meta",
+      "texto": "La inflación anual de México llegó a 4,68% en la primera quincena de diciembre, su mayor nivel desde octubre de 2024, según el INEGI (Instituto Nacional de Estadística y Geografía). El jitomate (tomate rojo) subió 58,2% en la quincena, mientras que los pasajes aéreos aumentaron 24,49%.",
+      "porque": "El dato supera el techo de 4% del Banco de México, cuya meta es 3% con un margen de un punto, y le resta espacio para bajar las tasas. Como el alza viene de alimentos y viajes de fin de año, la duda es si se traslada al resto de los precios.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Entre enero y mayo de 2026, el comercio entre México y Estados Unidos sumó US$404.566 millones, lo que convirtió a México en el principal socio comercial de ese país.",
+        "fuente": "Secretaría de Economía de México"
+      }
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "Rusia lanza un ataque masivo sobre Ucrania antes de la tregua",
+      "texto": "Un ataque ruso con decenas de misiles y más de 140 drones dejó al menos 17 muertos en Ucrania, según las autoridades, y dañó redes de electricidad, calefacción y agua en Kiev. Rusia sostuvo que atacó objetivos militares e industriales; la tregua navideña de 48 horas, mediada por EE.UU., empieza el 24 de diciembre.",
+      "porque": "Los ataques a la red eléctrica en invierno afectan sobre todo a la población civil y a la industria, que necesita un suministro estable. Las treguas de Navidad, Año Nuevo y Navidad ortodoxa se ven como una prueba de confianza para una negociación más amplia.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "La central nuclear de Zaporiyia, en Ucrania, es la más grande de Europa: tiene seis reactores y antes de la guerra generaba más de un quinto de la electricidad del país.",
+        "fuente": "Oenergetice.cz"
+      }
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "Tailandia mantiene su tasa en 1% y mejora su previsión económica",
+      "texto": "El Banco de Tailandia mantuvo por unanimidad su tasa de interés en 1%, por quinta reunión seguida, y elevó su previsión de crecimiento a 2,5% para 2026 y a 2,4% para 2027. Su moneda, el baht, se debilitó frente al dólar, en línea con otras monedas de la región.",
+      "porque": "El crecimiento se apoya en exportaciones ligadas a la inteligencia artificial y en el turismo, pero el crédito a pequeñas empresas sigue en baja. Una tasa baja frente a otra en alza en EE.UU. tiende a debilitar las monedas emergentes.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Tailandia fue el mayor exportador de caucho del mundo en el primer semestre de 2022, con 2,19 millones de toneladas, y China compró el 49% de esos envíos.",
+        "fuente": "Autoridad del Caucho de Tailandia, citada por The Nation"
+      }
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Irán cierra oficinas públicas por la falta de gas en pleno invierno",
+      "texto": "Irán cerró por tercera vez en el mes sus oficinas públicas y pasó las clases universitarias a modo virtual para ahorrar gas, ante un faltante que la guerra agravó en 130 millones de metros cúbicos diarios, según el Ministerio del Interior. Los ataques de marzo dañaron plantas del yacimiento South Pars.",
+      "porque": "Aunque tiene enormes reservas, Irán no logra procesar todo el gas que consume, en un contexto de sanciones y menores ventas de petróleo. Los recortes a industrias y centrales eléctricas frenan la producción y afectan la vida diaria de millones de personas.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Irán tiene las segundas mayores reservas probadas de gas natural del mundo, solo detrás de Rusia, y por delante de Qatar, que ocupa el tercer lugar.",
+        "fuente": "QatarEnergy LNG"
+      }
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Nigeria cierra pasos con Níger tras la llegada de expulsados",
+      "texto": "Nigeria cerró algunos pasos de su frontera con Níger después de que miles de árabes mahamid, pastores nómadas expulsados por el gobierno militar nigerino, llegaran al estado de Yobe. Ese estado registra 12.998 llegadas y la Agencia de la ONU para los Refugiados advierte que miles podrían quedar sin nacionalidad.",
+      "porque": "Níger sostiene que expulsó a personas vinculadas al tráfico de armas, mientras que miembros de la comunidad lo niegan. Los cierres de frontera suelen frenar el comercio de ganado y alimentos en una zona ya afectada por la sequía y la violencia armada.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "El lago Chad, que comparten Nigeria, Níger, Chad y Camerún, ocupaba más de 25.000 km² en 1964 y hoy conserva menos del 10% de esa superficie.",
+        "fuente": "Comisión de la Cuenca del Lago Chad"
+      }
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "Vanuatu recibe US$20 millones de la ONU por daños del clima",
+      "texto": "Vanuatu obtuvo US$20 millones del Fondo para Responder a las Pérdidas y Daños de la ONU, como uno de los cinco primeros países aprobados junto con Jamaica, Costa de Marfil, Somalia y Armenia. El proyecto, de cuatro años, incluye subsidios, microseguros y la relocalización de una comunidad.",
+      "porque": "Los países insulares del Pacífico emiten muy poco, pero enfrentan algunos de los mayores costos del cambio climático y reclaman financiamiento a las economías que más emiten. El fondo es chico frente a la demanda, pero marca un precedente.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Vanuatu impulsó la resolución de la ONU, aprobada en 2023 con el apoyo de más de 130 países, que pidió a la Corte Internacional de Justicia una opinión sobre el cambio climático.",
+        "fuente": "RNZ Pacific"
+      }
+    }
+  ]
+}

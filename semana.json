@@ -12,8 +12,13 @@
       "dia": "MARTES 22",
       "titulo": "Nvidia arrastra a Wall Street y el petróleo sube 3,6%",
       "texto": "Nvidia cayó 4,6% tras la aprobación de una ley de EE.UU. que endurece la venta de chips a China, y el Nasdaq perdió 1,08%. El Brent subió 3,6% por ataques a buques en el Golfo, mientras que el Merval tocó su mayor nivel desde octubre."
+    },
+    {
+      "dia": "MIÉRCOLES 23",
+      "titulo": "Wall Street sube pese a la inflación y el petróleo cae",
+      "texto": "La inflación PCE de EE.UU. llegó a 3,8% anual, pero el Dow Jones superó los 50.000 puntos y Anthropic subió 10,92%. El Brent cayó 3,5% tras decir Trump que no prevé atacar a Irán, mientras que el riesgo país se mantuvo en 792 puntos."
     }
   ],
-  "falta": "Miércoles: inflación PCE y PIB de EE.UU.; jueves, Wall Street cierra más temprano; viernes, Navidad.",
+  "falta": "Jueves: Wall Street cierra más temprano. Viernes: Navidad, con los mercados cerrados.",
   "noticias": []
 }
