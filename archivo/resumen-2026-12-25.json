@@ -1,0 +1,54 @@
+{
+  "estado": "cerrado",
+  "titulo": "Resumen de la semana",
+  "periodo": "Semana del 21 al 25 de diciembre",
+  "dias": [
+    {
+      "dia": "LUNES 21",
+      "titulo": "El riesgo país baja a 791 puntos y la actividad cae 1,8%",
+      "texto": "El riesgo país tocó su menor nivel desde fines de octubre tras el uso de US$1.788 millones del swap con China para pagos de enero. La actividad económica cayó 1,8% interanual en octubre y Wall Street subió por cuarta rueda seguida."
+    },
+    {
+      "dia": "MARTES 22",
+      "titulo": "Nvidia arrastra a Wall Street y el petróleo sube 3,6%",
+      "texto": "Nvidia cayó 4,6% tras la aprobación de una ley de EE.UU. que endurece la venta de chips a China, y el Nasdaq perdió 1,08%. El Brent subió 3,6% por ataques a buques en el Golfo, mientras que el Merval tocó su mayor nivel desde octubre."
+    },
+    {
+      "dia": "MIÉRCOLES 23",
+      "titulo": "Wall Street sube pese a la inflación y el petróleo cae",
+      "texto": "La inflación PCE de EE.UU. llegó a 3,8% anual, pero el Dow Jones superó los 50.000 puntos y Anthropic subió 10,92%. El Brent cayó 3,5% tras decir Trump que no prevé atacar a Irán, mientras que el riesgo país se mantuvo en 792 puntos."
+    },
+    {
+      "dia": "JUEVES 24",
+      "titulo": "Wall Street sube y EE.UU. y China extienden su tregua",
+      "texto": "EE.UU. y China prorrogaron seis meses su tregua comercial y el Dow Jones subió 0,86% en una rueda corta por Nochebuena. Las reservas del Banco Central de la República Argentina llegaron a US$52.978 millones, su nivel más alto desde 2019."
+    }
+  ],
+  "falta": "",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street cierra la semana en alza y el Dow supera los 50.000",
+      "texto": "Los tres índices de Wall Street subieron entre 1,2% y 1,95% en una semana corta, y el Dow Jones cerró el jueves en 50.539,15 puntos tras superar el miércoles los 50.000 puntos. El viernes no hubo operaciones por Navidad, y EE.UU. y China prorrogaron seis meses su tregua comercial.",
+      "porque": "Las subas se dieron aun con la inflación PCE en 3,8% anual y el bono a 10 años en 5,03%, que refuerzan la expectativa de más subas de tasas. Para el inversor argentino, el avance de las grandes empresas de EE.UU. llega a través de los CEDEARs."
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "La ley de chips sacude a Nvidia y queda a la espera de Trump",
+      "texto": "El Congreso de EE.UU. aprobó por unanimidad una ley que endurece la venta de chips avanzados a China, y Nvidia cayó 4,6% el martes. El miércoles recuperó 4,36%, hasta US$140,81, después de que Trump evitara confirmar si la firmará; tiene 10 días para promulgarla o vetarla.",
+      "porque": "China es un mercado clave para Nvidia y para toda la cadena de la inteligencia artificial, que pesa mucho en el Nasdaq. Si la ley entra en vigor, puede reducir las ventas de esas empresas y mover los CEDEARs tecnológicos que se negocian en Argentina."
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo sube y baja con los ataques a buques en el Golfo",
+      "texto": "El Brent subió 3,6% el martes y superó los US$93,8 por barril tras nuevos ataques a petroleros cerca de Basora y del estrecho de Ormuz. El miércoles cayó 3,5%, a US$90,65, luego de que Trump dijera que no hay planes inmediatos de atacar a Irán, y el jueves un ataque frente a Omán dejó dos marinos desaparecidos.",
+      "porque": "Cada ataque en la ruta del Golfo agrega un costo por riesgo al barril, que se reduce cuando baja la tensión. Para Argentina, un crudo más caro mejora los ingresos de Vaca Muerta y de YPF, pero encarece la importación de combustibles."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país desciende a 792 puntos y las reservas suben",
+      "texto": "El riesgo país pasó de 805 puntos el viernes anterior a 792 el jueves, después de que el Banco Central de la República Argentina usara US$1.788 millones del swap con China. Las reservas brutas cerraron en US$52.978 millones, su mayor nivel desde 2019, y el Merval tocó el martes su máximo desde octubre.",
+      "porque": "Con esos fondos, el Gobierno cubre los vencimientos de enero, que superan los US$4.300 millones, y eso reduce el riesgo de impago que percibe el mercado. Un riesgo país más bajo abarata el crédito para el Estado y las empresas."
+    }
+  ]
+}
