@@ -17,8 +17,13 @@
       "dia": "MIÉRCOLES 23",
       "titulo": "Wall Street sube pese a la inflación y el petróleo cae",
       "texto": "La inflación PCE de EE.UU. llegó a 3,8% anual, pero el Dow Jones superó los 50.000 puntos y Anthropic subió 10,92%. El Brent cayó 3,5% tras decir Trump que no prevé atacar a Irán, mientras que el riesgo país se mantuvo en 792 puntos."
+    },
+    {
+      "dia": "JUEVES 24",
+      "titulo": "Wall Street sube y EE.UU. y China extienden su tregua",
+      "texto": "EE.UU. y China prorrogaron seis meses su tregua comercial y el Dow Jones subió 0,86% en una rueda corta por Nochebuena. Las reservas del Banco Central de la República Argentina llegaron a US$52.978 millones, su nivel más alto desde 2019."
     }
   ],
-  "falta": "Jueves: Wall Street cierra más temprano. Viernes: Navidad, con los mercados cerrados.",
+  "falta": "Viernes: Navidad, con los mercados cerrados.",
   "noticias": []
 }

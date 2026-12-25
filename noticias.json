@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-23",
-  "titulo": "Lo que pasó el miércoles 23 de diciembre",
+  "fecha": "2026-12-24",
+  "titulo": "Lo que pasó el jueves 24 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Wall Street sube pese a la inflación más alta en tres años en EE.UU.",
-      "texto": "El índice PCE, la medida de inflación que sigue la Reserva Federal de EE.UU., subió a 3,8% anual en noviembre, mientras que la inflación núcleo llegó a 3,4%, su mayor nivel desde 2023. Aun así, el Dow Jones superó los 50.000 puntos (+0,65%), el S&P 500 ganó 0,82% y el Nasdaq, 1,14%.",
-      "porque": "Más inflación refuerza la expectativa de nuevas subas de tasas de la Reserva Federal de EE.UU., con el bono a 10 años en 5,03%. Que las acciones suban igual muestra que el mercado prioriza el crecimiento: el PIB avanzó 4,3% anualizado en el tercer trimestre.",
-      "bloque": "principal"
-    },
-    {
-      "etiqueta": "EMPRESAS",
-      "titulo": "Anthropic sube 10,92% y Nvidia 4,36% en un rebote de la tecnología",
-      "texto": "Anthropic cerró en US$152,91, con una suba de 10,92%, mientras que Nvidia ganó 4,36%, hasta US$140,81, y recuperó parte de la caída del martes. El impulso llegó después de que Trump dudara en firmar la ley que endurece la venta de chips a China, al decir que podría hacer caer mucho estas acciones.",
-      "porque": "Anthropic y Nvidia están entre las empresas que más pesan en el Nasdaq, por lo que sus movimientos arrastran a los índices y a los CEDEARs que se negocian en Argentina. La suerte de la ley de chips sigue siendo clave para la cadena de inteligencia artificial.",
+      "titulo": "Wall Street cierra en alza en una rueda corta por Nochebuena",
+      "texto": "En una jornada que terminó a las 13 (hora de Nueva York) por Nochebuena, el Dow Jones subió 0,86% y cerró en 50.539,15 puntos, mientras que el S&P 500 ganó 0,71% y el Nasdaq, 0,63%. En la semana, los tres índices acumularon subas de entre 1,2% y 1,95% antes del feriado de Navidad.",
+      "porque": "La extensión de la tregua comercial entre EE.UU. y China redujo la incertidumbre y favoreció a las acciones, pese a que el bono a 10 años rinde 5,03%. Con poco volumen por las fiestas, los precios pueden moverse más que en una semana normal.",
       "bloque": "principal"
     },
     {
       "etiqueta": "GEOPOLÍTICA",
-      "titulo": "El petróleo cae 3,5% tras decir Trump que no prevé atacar a Irán",
-      "texto": "El Brent cerró en US$90,65 por barril, con una baja de 3,5%, y el WTI, en US$81,29 (-3,6%), luego de que Trump dijera que no hay planes inmediatos de atacar a Irán. Pesaron también el dólar firme y la suba de inventarios de crudo de EE.UU., pese a nuevos ataques con drones a buques frente a Basora, en Irak.",
-      "porque": "Desde febrero, el temor a cortes de suministro en el Golfo suma un premio por riesgo al precio del crudo, que se reduce cuando baja la tensión. Un crudo más barato alivia la inflación global, pero resta ingresos a petroleras como YPF y a las provincias.",
+      "titulo": "EE.UU. y China extienden su tregua comercial hasta julio de 2027",
+      "texto": "Washington y Pekín prorrogaron seis meses, hasta el 10 de julio de 2027, la tregua que frena nuevas subas de aranceles y nuevos controles a las exportaciones. Según la Casa Blanca, China se comprometió a comprar al menos 25 millones de toneladas de soja de EE.UU. por año hasta 2028.",
+      "porque": "La tregua sostiene el comercio entre las dos mayores economías, aunque sigue pendiente una ley de EE.UU. que endurece la venta de chips a China. Para Argentina importa por la soja: las compras chinas a EE.UU. compiten con las exportaciones argentinas.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país se mantiene en 792 puntos y el Merval corta su racha",
-      "texto": "El riesgo país bajó 1 punto, a 792, mientras que los bonos en dólares subieron en su mayoría, como el GD35 (+0,4%). El Merval cortó una racha de cuatro subas, con bajas en energéticas como YPF tras la caída del petróleo, y el dólar mayorista cerró en $1.629 (+0,1%).",
-      "porque": "Un riesgo país por debajo de 800 puntos indica que el mercado ve menos probable un problema para pagar la deuda, lo que abarata el financiamiento. El Gobierno ya reunió los fondos para los vencimientos de enero, que superan los US$4.300 millones.",
+      "titulo": "Las reservas de Argentina llegan a su nivel más alto desde 2019",
+      "texto": "Las reservas brutas del Banco Central de la República Argentina subieron US$306 millones y cerraron en US$52.978 millones, su mayor nivel desde 2019, aunque la entidad no compró dólares en la rueda. El riesgo país terminó en 792 puntos y el dólar oficial minorista, en $1.655.",
+      "porque": "Más reservas mejoran la capacidad de Argentina para pagar su deuda en dólares, como el vencimiento de bonos del 9 de enero, y eso tiende a bajar el riesgo país. También dan margen al Banco Central de la República Argentina ante presiones sobre el dólar.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El oro sube en Nochebuena, pero va camino a su peor año desde 2013",
+      "texto": "La onza de oro cerró por encima de US$3.646, impulsada por un dólar más débil, mientras que la plata ganó más de 1% y el platino, más de 3%. Aun así, el oro acumula una baja de más de 15% en 2026 y se ubica más de 30% por debajo del máximo histórico que alcanzó en enero.",
+      "porque": "El mercado asigna más de 80% de probabilidad a una suba de tasas de la Reserva Federal de EE.UU. en enero, y tasas más altas le restan atractivo al oro, que no paga intereses. Un dólar débil, en cambio, lo abarata para quienes compran con otras monedas.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "La inflación de México sube a 4,68% y supera el rango de su meta",
-      "texto": "La inflación anual de México llegó a 4,68% en la primera quincena de diciembre, su mayor nivel desde octubre de 2024, según el INEGI (Instituto Nacional de Estadística y Geografía). El jitomate (tomate rojo) subió 58,2% en la quincena, mientras que los pasajes aéreos aumentaron 24,49%.",
-      "porque": "El dato supera el techo de 4% del Banco de México, cuya meta es 3% con un margen de un punto, y le resta espacio para bajar las tasas. Como el alza viene de alimentos y viajes de fin de año, la duda es si se traslada al resto de los precios.",
+      "titulo": "Paraguay declara la catástrofe climática por inundaciones",
+      "texto": "El Gobierno de Paraguay decretó la catástrofe climática en todo el país por 120 días, tras inundaciones que dejaron al menos 24 muertos y más de 200.000 personas afectadas. El río Paraguay llegó a 8,82 metros en Asunción, cerca del récord de 9,01 metros registrado en 1983.",
+      "porque": "Las lluvias vinculadas a El Niño, un calentamiento del océano Pacífico que altera el clima, afectan a un país sin salida al mar que depende de sus ríos para comerciar. La crecida complica puertos y pasos fronterizos con Argentina y puede demorar envíos.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Entre enero y mayo de 2026, el comercio entre México y Estados Unidos sumó US$404.566 millones, lo que convirtió a México en el principal socio comercial de ese país.",
-        "fuente": "Secretaría de Economía de México"
+        "texto": "Más del 80% del comercio exterior de Paraguay, un país sin salida al mar, se transporta por sus ríos, en barcazas empujadas por remolcadores.",
+        "fuente": "Centro de Armadores Fluviales y Marítimos del Paraguay, vía ABC Color"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Rusia lanza un ataque masivo sobre Ucrania antes de la tregua",
-      "texto": "Un ataque ruso con decenas de misiles y más de 140 drones dejó al menos 17 muertos en Ucrania, según las autoridades, y dañó redes de electricidad, calefacción y agua en Kiev. Rusia sostuvo que atacó objetivos militares e industriales; la tregua navideña de 48 horas, mediada por EE.UU., empieza el 24 de diciembre.",
-      "porque": "Los ataques a la red eléctrica en invierno afectan sobre todo a la población civil y a la industria, que necesita un suministro estable. Las treguas de Navidad, Año Nuevo y Navidad ortodoxa se ven como una prueba de confianza para una negociación más amplia.",
+      "titulo": "Rige una tregua de Navidad de 48 horas entre Rusia y Ucrania",
+      "texto": "Desde la noche del miércoles rige una pausa de 48 horas en los combates, pedida por EE.UU., que es la primera de tres previstas para las fiestas. Rusia afirma que Ucrania siguió atacando sus posiciones, mientras que el presidente ucraniano denunció ataques rusos con drones y artillería, con víctimas en el frente.",
+      "porque": "Las pausas no forman parte de un acuerdo de paz y los líderes europeos piden extenderlas hasta el 8 de enero. Una baja sostenida de la violencia podría aliviar los precios del trigo, el gas y el aceite de girasol, en los que ambos países pesan mucho.",
       "bloque": "mundo",
       "dato": {
-        "texto": "La central nuclear de Zaporiyia, en Ucrania, es la más grande de Europa: tiene seis reactores y antes de la guerra generaba más de un quinto de la electricidad del país.",
-        "fuente": "Oenergetice.cz"
+        "texto": "Según el Gobierno de Ucrania, el país aporta el 46% de las exportaciones mundiales de aceite de girasol y más del 12% del maíz que se comercia en el mundo.",
+        "fuente": "Gobierno de Ucrania (primera ministra Yulia Svyrydenko), vía UkrAgroConsult"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Tailandia mantiene su tasa en 1% y mejora su previsión económica",
-      "texto": "El Banco de Tailandia mantuvo por unanimidad su tasa de interés en 1%, por quinta reunión seguida, y elevó su previsión de crecimiento a 2,5% para 2026 y a 2,4% para 2027. Su moneda, el baht, se debilitó frente al dólar, en línea con otras monedas de la región.",
-      "porque": "El crecimiento se apoya en exportaciones ligadas a la inteligencia artificial y en el turismo, pero el crédito a pequeñas empresas sigue en baja. Una tasa baja frente a otra en alza en EE.UU. tiende a debilitar las monedas emergentes.",
+      "titulo": "Nissan llega a subir 14,6% por posibles alianzas con Toyota y Honda",
+      "texto": "Las acciones de Nissan llegaron a subir 14,6% en Tokio, hasta 292,8 yenes (la moneda de Japón), tras reportes de que Toyota negocia venderle motores híbridos y de que Nissan reabrió charlas de fusión con Honda. Toyota dijo que no evalúa comprar parte de Nissan, que perdió 39.700 millones de yenes en el semestre.",
+      "porque": "La competencia de los autos eléctricos chinos y los aranceles de EE.UU. empujan a las automotrices japonesas a sumar fuerzas para compartir costos de tecnología. Una alianza podría reordenar el mercado mundial de autos, incluido el de Argentina y Brasil.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Tailandia fue el mayor exportador de caucho del mundo en el primer semestre de 2022, con 2,19 millones de toneladas, y China compró el 49% de esos envíos.",
-        "fuente": "Autoridad del Caucho de Tailandia, citada por The Nation"
+        "texto": "En Japón, 5,59 millones de personas trabajan en la fabricación de autos y en industrias relacionadas, el 8,2% de toda la fuerza laboral del país.",
+        "fuente": "Asociación de Fabricantes de Automóviles de Japón (JAMA)"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Irán cierra oficinas públicas por la falta de gas en pleno invierno",
-      "texto": "Irán cerró por tercera vez en el mes sus oficinas públicas y pasó las clases universitarias a modo virtual para ahorrar gas, ante un faltante que la guerra agravó en 130 millones de metros cúbicos diarios, según el Ministerio del Interior. Los ataques de marzo dañaron plantas del yacimiento South Pars.",
-      "porque": "Aunque tiene enormes reservas, Irán no logra procesar todo el gas que consume, en un contexto de sanciones y menores ventas de petróleo. Los recortes a industrias y centrales eléctricas frenan la producción y afectan la vida diaria de millones de personas.",
+      "titulo": "Un ataque a un buque frente a Omán deja dos marinos desaparecidos",
+      "texto": "Un ataque con un proyectil contra el petrolero Al Tarf, anclado frente a Shinas, en Omán, dejó dos marinos indios desaparecidos y tres heridos, según el ministro de Navegación de India. Luego, el centro marítimo británico UKMTO indicó que el impacto fue en un remolcador y que el buque está a salvo.",
+      "porque": "Los ataques a barcos cerca del estrecho de Ormuz se repiten en medio del conflicto que involucra a Irán y elevan los costos y riesgos del transporte de petróleo. Esos riesgos recaen sobre tripulaciones de India y otros países que sostienen el comercio mundial.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Irán tiene las segundas mayores reservas probadas de gas natural del mundo, solo detrás de Rusia, y por delante de Qatar, que ocupa el tercer lugar.",
-        "fuente": "QatarEnergy LNG"
+        "texto": "Por el estrecho de Ormuz, que en su punto más angosto mide 33 kilómetros, pasa la quinta parte del petróleo que se consume en el mundo.",
+        "fuente": "Gulf News (Emiratos Árabes Unidos)"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Nigeria cierra pasos con Níger tras la llegada de expulsados",
-      "texto": "Nigeria cerró algunos pasos de su frontera con Níger después de que miles de árabes mahamid, pastores nómadas expulsados por el gobierno militar nigerino, llegaran al estado de Yobe. Ese estado registra 12.998 llegadas y la Agencia de la ONU para los Refugiados advierte que miles podrían quedar sin nacionalidad.",
-      "porque": "Níger sostiene que expulsó a personas vinculadas al tráfico de armas, mientras que miembros de la comunidad lo niegan. Los cierres de frontera suelen frenar el comercio de ganado y alimentos en una zona ya afectada por la sequía y la violencia armada.",
+      "titulo": "Un tribunal de Kenia demora la compra de EABL por la japonesa Asahi",
+      "texto": "La venta del 65% de East African Breweries (EABL), en manos de la británica Diageo, al grupo japonés Asahi por 306.000 millones de chelines kenianos (la moneda de Kenia) se demorará hasta 2027 por una orden judicial temporal. EABL cotiza en las bolsas de Kenia, Uganda y Tanzania.",
+      "porque": "La operación muestra el peso del capital extranjero en las empresas de consumo de África Oriental. Accionistas minoritarios cuestionan la exención que liberó a Asahi de ofrecerles comprar sus acciones, y el resultado incidirá en las bolsas de la región.",
       "bloque": "mundo",
       "dato": {
-        "texto": "El lago Chad, que comparten Nigeria, Níger, Chad y Camerún, ocupaba más de 25.000 km² en 1964 y hoy conserva menos del 10% de esa superficie.",
-        "fuente": "Comisión de la Cuenca del Lago Chad"
+        "texto": "EABL le compra sorgo, un cereal resistente a la sequía, a 45.000 agricultores de Kenia para elaborar Senator Keg, su cerveza de bajo costo.",
+        "fuente": "Business Daily Africa (Kenia)"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "Vanuatu recibe US$20 millones de la ONU por daños del clima",
-      "texto": "Vanuatu obtuvo US$20 millones del Fondo para Responder a las Pérdidas y Daños de la ONU, como uno de los cinco primeros países aprobados junto con Jamaica, Costa de Marfil, Somalia y Armenia. El proyecto, de cuatro años, incluye subsidios, microseguros y la relocalización de una comunidad.",
-      "porque": "Los países insulares del Pacífico emiten muy poco, pero enfrentan algunos de los mayores costos del cambio climático y reclaman financiamiento a las economías que más emiten. El fondo es chico frente a la demanda, pero marca un precedente.",
+      "titulo": "Una huelga de pilotos cancela 46 vuelos de Qantas en Nochebuena",
+      "texto": "La huelga de los pilotos de National Jet Systems, la filial de Qantas que opera sus 18 aviones Airbus A220, provocó la cancelación de 46 vuelos en 13 aeropuertos de Australia. La medida rige del 20 al 27 de diciembre: Qantas afirma que los gremios piden subas de 60% en cuatro años.",
+      "porque": "Los gremios sostienen que estos pilotos están entre los peor pagos del grupo Qantas, porque trabajan para una filial con condiciones distintas a las de la aerolínea principal. Llega en la semana de más viajes, en un mercado dominado por dos aerolíneas.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Vanuatu impulsó la resolución de la ONU, aprobada en 2023 con el apoyo de más de 130 países, que pidió a la Corte Internacional de Justicia una opinión sobre el cambio climático.",
-        "fuente": "RNZ Pacific"
+        "texto": "Qantas se fundó en 1920 en Queensland como Servicios Aéreos de Queensland y el Territorio del Norte, y es una de las aerolíneas más antiguas del mundo.",
+        "fuente": "Museo Nacional de Australia"
       }
     }
   ]
