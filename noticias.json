@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-24",
-  "titulo": "Lo que pasó el jueves 24 de diciembre",
+  "fecha": "2026-12-25",
+  "titulo": "Lo que pasó el viernes 25 de diciembre",
   "noticias": [
     {
-      "etiqueta": "MERCADOS",
-      "titulo": "Wall Street cierra en alza en una rueda corta por Nochebuena",
-      "texto": "En una jornada que terminó a las 13 (hora de Nueva York) por Nochebuena, el Dow Jones subió 0,86% y cerró en 50.539,15 puntos, mientras que el S&P 500 ganó 0,71% y el Nasdaq, 0,63%. En la semana, los tres índices acumularon subas de entre 1,2% y 1,95% antes del feriado de Navidad.",
-      "porque": "La extensión de la tregua comercial entre EE.UU. y China redujo la incertidumbre y favoreció a las acciones, pese a que el bono a 10 años rinde 5,03%. Con poco volumen por las fiestas, los precios pueden moverse más que en una semana normal.",
-      "bloque": "principal"
-    },
-    {
-      "etiqueta": "GEOPOLÍTICA",
-      "titulo": "EE.UU. y China extienden su tregua comercial hasta julio de 2027",
-      "texto": "Washington y Pekín prorrogaron seis meses, hasta el 10 de julio de 2027, la tregua que frena nuevas subas de aranceles y nuevos controles a las exportaciones. Según la Casa Blanca, China se comprometió a comprar al menos 25 millones de toneladas de soja de EE.UU. por año hasta 2028.",
-      "porque": "La tregua sostiene el comercio entre las dos mayores economías, aunque sigue pendiente una ley de EE.UU. que endurece la venta de chips a China. Para Argentina importa por la soja: las compras chinas a EE.UU. compiten con las exportaciones argentinas.",
-      "bloque": "principal"
-    },
-    {
-      "etiqueta": "ARGENTINA",
-      "titulo": "Las reservas de Argentina llegan a su nivel más alto desde 2019",
-      "texto": "Las reservas brutas del Banco Central de la República Argentina subieron US$306 millones y cerraron en US$52.978 millones, su mayor nivel desde 2019, aunque la entidad no compró dólares en la rueda. El riesgo país terminó en 792 puntos y el dólar oficial minorista, en $1.655.",
-      "porque": "Más reservas mejoran la capacidad de Argentina para pagar su deuda en dólares, como el vencimiento de bonos del 9 de enero, y eso tiende a bajar el riesgo país. También dan margen al Banco Central de la República Argentina ante presiones sobre el dólar.",
+      "etiqueta": "EMPRESAS",
+      "titulo": "Trump firmará la ley que limita la venta de chips de IA a China",
+      "texto": "Trump confirmó que firmará la Ley de Modernización de los Controles de Exportación, aprobada por unanimidad, que mantiene al menos 18 meses la prohibición de vender a China chips avanzados como los Blackwell de Nvidia. Este viernes, la cancillería china prometió “contramedidas firmes”.",
+      "porque": "La cadena de la inteligencia artificial depende de vender chips y de las tierras raras, minerales clave para imanes y componentes electrónicos que China domina. Si China restringe esos minerales, podrían encarecerse insumos clave para las tecnológicas.",
       "bloque": "principal"
     },
     {
       "etiqueta": "MUNDO",
-      "titulo": "El oro sube en Nochebuena, pero va camino a su peor año desde 2013",
-      "texto": "La onza de oro cerró por encima de US$3.646, impulsada por un dólar más débil, mientras que la plata ganó más de 1% y el platino, más de 3%. Aun así, el oro acumula una baja de más de 15% en 2026 y se ubica más de 30% por debajo del máximo histórico que alcanzó en enero.",
-      "porque": "El mercado asigna más de 80% de probabilidad a una suba de tasas de la Reserva Federal de EE.UU. en enero, y tasas más altas le restan atractivo al oro, que no paga intereses. Un dólar débil, en cambio, lo abarata para quienes compran con otras monedas.",
+      "titulo": "La inflación de Tokio subió al 3,1%, la más alta en 18 meses",
+      "texto": "En diciembre, la inflación de Tokio sin alimentos frescos subió al 3,1% anual, desde el 2,8% de noviembre, impulsada por un aumento del 12,9% en la energía. El Nikkei, principal índice de la Bolsa de Tokio, cerró este viernes con una baja del 0,61%, en 60.244,99 puntos.",
+      "porque": "El dato de Tokio anticipa el nacional, y el Banco de Japón, que subió su tasa el 18 de diciembre, vuelve a reunirse el 21 y el 22 de enero. Tasas más altas en Japón pueden fortalecer al yen, la moneda japonesa, y mover flujos de inversión globales.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "Irán afirma que otros dos petroleros chocaron con minas en Ormuz",
+      "texto": "La Marina de la Guardia Revolucionaria de Irán afirmó este viernes que otros dos petroleros chocaron con minas en el estrecho de Ormuz, sin confirmación del Comando Central de EE.UU. Por el feriado no operó el petróleo: el Brent había cerrado el jueves en US$90,80 por barril.",
+      "porque": "Según Kpler, firma de datos de energía, en la semana al 22 de diciembre cruzaron Ormuz 11,9 millones de barriles diarios, frente a 17,1 millones antes de la guerra. Cada incidente encarece fletes y seguros y presiona el precio del barril.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "Las reservas del Banco Central llegaron a su máximo desde 2019",
+      "texto": "Con los mercados cerrados por Navidad, el último dato es el del jueves: las reservas brutas del Banco Central de la República Argentina subieron a US$52.978 millones, el nivel más alto desde septiembre de 2019. El riesgo país quedó en 792 puntos y el Merval, en 95.538.",
+      "porque": "Más reservas mejoran la capacidad de Argentina para pagar deuda en dólares, lo que suele bajar el riesgo país y el costo de financiarse. En diciembre, el riesgo país bajó de los 800 puntos, aunque sigue arriba del mínimo de octubre, menor a 600.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Paraguay declara la catástrofe climática por inundaciones",
-      "texto": "El Gobierno de Paraguay decretó la catástrofe climática en todo el país por 120 días, tras inundaciones que dejaron al menos 24 muertos y más de 200.000 personas afectadas. El río Paraguay llegó a 8,82 metros en Asunción, cerca del récord de 9,01 metros registrado en 1983.",
-      "porque": "Las lluvias vinculadas a El Niño, un calentamiento del océano Pacífico que altera el clima, afectan a un país sin salida al mar que depende de sus ríos para comerciar. La crecida complica puertos y pasos fronterizos con Argentina y puede demorar envíos.",
+      "titulo": "Perú: el huaico de San Gabán dejó al menos 70 muertos en Puno",
+      "texto": "Un huaico, un alud de lodo y piedras, sepultó un tramo de la carretera Interoceánica Sur en San Gabán, en la región peruana de Puno. Según las autoridades locales, este viernes había 70 fallecidos y decenas de desaparecidos, mientras continúan las tareas de búsqueda y rescate.",
+      "porque": "La Interoceánica Sur une el sur de Perú con Brasil y es clave para el comercio y la minería de la zona, de donde salen oro y estaño. Las lluvias de esta temporada ponen a prueba rutas andinas de las que dependen muchas economías locales.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Más del 80% del comercio exterior de Paraguay, un país sin salida al mar, se transporta por sus ríos, en barcazas empujadas por remolcadores.",
-        "fuente": "Centro de Armadores Fluviales y Marítimos del Paraguay, vía ABC Color"
+        "texto": "Puno aporta el 61% de la fibra de alpaca que se produce en Perú, una de las lanas más valoradas por la industria textil.",
+        "fuente": "Banco Central de Reserva del Perú"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Rige una tregua de Navidad de 48 horas entre Rusia y Ucrania",
-      "texto": "Desde la noche del miércoles rige una pausa de 48 horas en los combates, pedida por EE.UU., que es la primera de tres previstas para las fiestas. Rusia afirma que Ucrania siguió atacando sus posiciones, mientras que el presidente ucraniano denunció ataques rusos con drones y artillería, con víctimas en el frente.",
-      "porque": "Las pausas no forman parte de un acuerdo de paz y los líderes europeos piden extenderlas hasta el 8 de enero. Una baja sostenida de la violencia podría aliviar los precios del trigo, el gas y el aceite de girasol, en los que ambos países pesan mucho.",
+      "titulo": "Termina la tregua navideña en Ucrania y Europa pide extenderla",
+      "texto": "La tregua de 48 horas entre Rusia y Ucrania, mediada por EE.UU., terminaba este viernes con acusaciones cruzadas de violaciones y dos muertos en Donetsk, según la policía ucraniana. Ucrania pidió extenderla hasta enero, con apoyo de Reino Unido, Francia, Alemania, Italia, Polonia y la Unión Europea.",
+      "porque": "Desde julio, los ataques bloquearon los puertos ucranianos del mar Negro y una tregua de dos días no alcanza para reabrirlos. Una pausa más larga podría sumar oferta de trigo y maíz al mundo, que compite con la producción de Argentina.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Según el Gobierno de Ucrania, el país aporta el 46% de las exportaciones mundiales de aceite de girasol y más del 12% del maíz que se comercia en el mundo.",
-        "fuente": "Gobierno de Ucrania (primera ministra Yulia Svyrydenko), vía UkrAgroConsult"
+        "texto": "Antes del bloqueo que empezó en julio, los puertos ucranianos del mar Negro canalizaban el 90% de las exportaciones agrícolas del país.",
+        "fuente": "Ministerio de Política Agraria y Alimentación de Ucrania, citado por ESM Magazine"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Nissan llega a subir 14,6% por posibles alianzas con Toyota y Honda",
-      "texto": "Las acciones de Nissan llegaron a subir 14,6% en Tokio, hasta 292,8 yenes (la moneda de Japón), tras reportes de que Toyota negocia venderle motores híbridos y de que Nissan reabrió charlas de fusión con Honda. Toyota dijo que no evalúa comprar parte de Nissan, que perdió 39.700 millones de yenes en el semestre.",
-      "porque": "La competencia de los autos eléctricos chinos y los aranceles de EE.UU. empujan a las automotrices japonesas a sumar fuerzas para compartir costos de tecnología. Una alianza podría reordenar el mercado mundial de autos, incluido el de Argentina y Brasil.",
+      "titulo": "Bangladesh firmó la compra de 20 aviones de combate chinos J-10CE",
+      "texto": "La Fuerza Aérea de Bangladesh firmó este jueves en Daca un acuerdo de gobierno a gobierno con la empresa china CATIC (Corporación Nacional de Importación y Exportación Aerotecnológica) para comprar 20 cazas J-10CE. No se informaron el precio ni los plazos de entrega.",
+      "porque": "Con este acuerdo, aviones chinos operarán en las fuerzas aéreas de tres países vecinos de India, y China se consolida como proveedor militar en la región. Para Bangladesh, que vive de exportar ropa, el gasto en defensa compite con otras prioridades.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En Japón, 5,59 millones de personas trabajan en la fabricación de autos y en industrias relacionadas, el 8,2% de toda la fuerza laboral del país.",
-        "fuente": "Asociación de Fabricantes de Automóviles de Japón (JAMA)"
+        "texto": "En el año fiscal 2025-26, Bangladesh exportó ropa por US$38.700 millones, y el 49,25% de esas ventas fue a la Unión Europea.",
+        "fuente": "Oficina de Promoción de Exportaciones de Bangladesh, citada por The Financial Express (Bangladesh)"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Un ataque a un buque frente a Omán deja dos marinos desaparecidos",
-      "texto": "Un ataque con un proyectil contra el petrolero Al Tarf, anclado frente a Shinas, en Omán, dejó dos marinos indios desaparecidos y tres heridos, según el ministro de Navegación de India. Luego, el centro marítimo británico UKMTO indicó que el impacto fue en un remolcador y que el buque está a salvo.",
-      "porque": "Los ataques a barcos cerca del estrecho de Ormuz se repiten en medio del conflicto que involucra a Irán y elevan los costos y riesgos del transporte de petróleo. Esos riesgos recaen sobre tripulaciones de India y otros países que sostienen el comercio mundial.",
+      "titulo": "Los hutíes de Yemen dicen que atacaron refinerías saudíes",
+      "texto": "Los hutíes, movimiento armado yemení que controla la capital, Saná, afirmaron que atacaron la refinería de Yanbu y dos instalaciones energéticas en Riad. Arabia Saudita, que lidera una coalición que apoya al gobierno de Yemen, informó que derribó un misil y cuatro drones.",
+      "porque": "La guerra civil en Yemen se reactivó en julio y, según ACLED (organización que registra conflictos armados), este año murieron 13.000 personas. Los ataques a refinerías suman riesgo a la oferta de combustibles del Golfo.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Por el estrecho de Ormuz, que en su punto más angosto mide 33 kilómetros, pasa la quinta parte del petróleo que se consume en el mundo.",
-        "fuente": "Gulf News (Emiratos Árabes Unidos)"
+        "texto": "En 2025, el petróleo representó el 68,7% de las exportaciones de Arabia Saudita, frente al 73,1% de 2024, por el avance de las ventas no petroleras.",
+        "fuente": "Autoridad General de Estadística de Arabia Saudita"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Un tribunal de Kenia demora la compra de EABL por la japonesa Asahi",
-      "texto": "La venta del 65% de East African Breweries (EABL), en manos de la británica Diageo, al grupo japonés Asahi por 306.000 millones de chelines kenianos (la moneda de Kenia) se demorará hasta 2027 por una orden judicial temporal. EABL cotiza en las bolsas de Kenia, Uganda y Tanzania.",
-      "porque": "La operación muestra el peso del capital extranjero en las empresas de consumo de África Oriental. Accionistas minoritarios cuestionan la exención que liberó a Asahi de ofrecerles comprar sus acciones, y el resultado incidirá en las bolsas de la región.",
+      "titulo": "Las inundaciones en Kinshasa dejaron al menos 115 muertos",
+      "texto": "Las lluvias torrenciales del 21 y el 23 de diciembre en Kinshasa, capital de República Democrática del Congo, dejaron 115 muertos y 12 desaparecidos, según el gobierno. La primera ministra, Judith Suminwa, anunció la reubicación de familias en riesgo y un duelo nacional.",
+      "porque": "Las lluvias extremas afectan sobre todo a quienes viven en barrios sin desagües adecuados, y el gobierno estima que entre 20.000 y 30.000 hogares podrían quedar expuestos. Las grandes minas de cobre y cobalto están en el sureste, lejos de la capital.",
       "bloque": "mundo",
       "dato": {
-        "texto": "EABL le compra sorgo, un cereal resistente a la sequía, a 45.000 agricultores de Kenia para elaborar Senator Keg, su cerveza de bajo costo.",
-        "fuente": "Business Daily Africa (Kenia)"
+        "texto": "República Democrática del Congo produce más de 3 millones de toneladas de cobre por año, un metal clave para cables y redes eléctricas.",
+        "fuente": "Ministerio de Minas de República Democrática del Congo, citado por MediaCongo"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "Una huelga de pilotos cancela 46 vuelos de Qantas en Nochebuena",
-      "texto": "La huelga de los pilotos de National Jet Systems, la filial de Qantas que opera sus 18 aviones Airbus A220, provocó la cancelación de 46 vuelos en 13 aeropuertos de Australia. La medida rige del 20 al 27 de diciembre: Qantas afirma que los gremios piden subas de 60% en cuatro años.",
-      "porque": "Los gremios sostienen que estos pilotos están entre los peor pagos del grupo Qantas, porque trabajan para una filial con condiciones distintas a las de la aerolínea principal. Llega en la semana de más viajes, en un mercado dominado por dos aerolíneas.",
+      "titulo": "Fiyi sigue en estado de desastre por la sequía de El Niño",
+      "texto": "Fiyi mantiene hasta el 16 de enero el estado de desastre nacional por la sequía asociada a El Niño, el calentamiento periódico del océano Pacífico. Según el gobierno, 29 de las 44 fuentes de agua monitoreadas están en niveles críticos y ya se repartieron 73 millones de litros.",
+      "porque": "Las islas del Pacífico aportan poco a las emisiones globales, pero sufren primero los extremos del clima, que afectan al agro y al turismo. El Niño también cambia las lluvias en otras regiones, como la zona pampeana de Argentina.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Qantas se fundó en 1920 en Queensland como Servicios Aéreos de Queensland y el Territorio del Norte, y es una de las aerolíneas más antiguas del mundo.",
-        "fuente": "Museo Nacional de Australia"
+        "texto": "En 2025, el turismo le dejó a Fiyi 2.813,8 millones de dólares fiyianos, su moneda, y el 49,4% de ese gasto provino de visitantes de Australia.",
+        "fuente": "Oficina de Estadística de Fiyi, citada por The Fiji Times"
       }
     }
   ]

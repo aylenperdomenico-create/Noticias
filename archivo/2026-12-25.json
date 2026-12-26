@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-25",
+  "titulo": "Lo que pasó el viernes 25 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Trump firmará la ley que limita la venta de chips de IA a China",
+      "texto": "Trump confirmó que firmará la Ley de Modernización de los Controles de Exportación, aprobada por unanimidad, que mantiene al menos 18 meses la prohibición de vender a China chips avanzados como los Blackwell de Nvidia. Este viernes, la cancillería china prometió “contramedidas firmes”.",
+      "porque": "La cadena de la inteligencia artificial depende de vender chips y de las tierras raras, minerales clave para imanes y componentes electrónicos que China domina. Si China restringe esos minerales, podrían encarecerse insumos clave para las tecnológicas.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "La inflación de Tokio subió al 3,1%, la más alta en 18 meses",
+      "texto": "En diciembre, la inflación de Tokio sin alimentos frescos subió al 3,1% anual, desde el 2,8% de noviembre, impulsada por un aumento del 12,9% en la energía. El Nikkei, principal índice de la Bolsa de Tokio, cerró este viernes con una baja del 0,61%, en 60.244,99 puntos.",
+      "porque": "El dato de Tokio anticipa el nacional, y el Banco de Japón, que subió su tasa el 18 de diciembre, vuelve a reunirse el 21 y el 22 de enero. Tasas más altas en Japón pueden fortalecer al yen, la moneda japonesa, y mover flujos de inversión globales.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "Irán afirma que otros dos petroleros chocaron con minas en Ormuz",
+      "texto": "La Marina de la Guardia Revolucionaria de Irán afirmó este viernes que otros dos petroleros chocaron con minas en el estrecho de Ormuz, sin confirmación del Comando Central de EE.UU. Por el feriado no operó el petróleo: el Brent había cerrado el jueves en US$90,80 por barril.",
+      "porque": "Según Kpler, firma de datos de energía, en la semana al 22 de diciembre cruzaron Ormuz 11,9 millones de barriles diarios, frente a 17,1 millones antes de la guerra. Cada incidente encarece fletes y seguros y presiona el precio del barril.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "Las reservas del Banco Central llegaron a su máximo desde 2019",
+      "texto": "Con los mercados cerrados por Navidad, el último dato es el del jueves: las reservas brutas del Banco Central de la República Argentina subieron a US$52.978 millones, el nivel más alto desde septiembre de 2019. El riesgo país quedó en 792 puntos y el Merval, en 95.538.",
+      "porque": "Más reservas mejoran la capacidad de Argentina para pagar deuda en dólares, lo que suele bajar el riesgo país y el costo de financiarse. En diciembre, el riesgo país bajó de los 800 puntos, aunque sigue arriba del mínimo de octubre, menor a 600.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "Perú: el huaico de San Gabán dejó al menos 70 muertos en Puno",
+      "texto": "Un huaico, un alud de lodo y piedras, sepultó un tramo de la carretera Interoceánica Sur en San Gabán, en la región peruana de Puno. Según las autoridades locales, este viernes había 70 fallecidos y decenas de desaparecidos, mientras continúan las tareas de búsqueda y rescate.",
+      "porque": "La Interoceánica Sur une el sur de Perú con Brasil y es clave para el comercio y la minería de la zona, de donde salen oro y estaño. Las lluvias de esta temporada ponen a prueba rutas andinas de las que dependen muchas economías locales.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Puno aporta el 61% de la fibra de alpaca que se produce en Perú, una de las lanas más valoradas por la industria textil.",
+        "fuente": "Banco Central de Reserva del Perú"
+      }
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "Termina la tregua navideña en Ucrania y Europa pide extenderla",
+      "texto": "La tregua de 48 horas entre Rusia y Ucrania, mediada por EE.UU., terminaba este viernes con acusaciones cruzadas de violaciones y dos muertos en Donetsk, según la policía ucraniana. Ucrania pidió extenderla hasta enero, con apoyo de Reino Unido, Francia, Alemania, Italia, Polonia y la Unión Europea.",
+      "porque": "Desde julio, los ataques bloquearon los puertos ucranianos del mar Negro y una tregua de dos días no alcanza para reabrirlos. Una pausa más larga podría sumar oferta de trigo y maíz al mundo, que compite con la producción de Argentina.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Antes del bloqueo que empezó en julio, los puertos ucranianos del mar Negro canalizaban el 90% de las exportaciones agrícolas del país.",
+        "fuente": "Ministerio de Política Agraria y Alimentación de Ucrania, citado por ESM Magazine"
+      }
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "Bangladesh firmó la compra de 20 aviones de combate chinos J-10CE",
+      "texto": "La Fuerza Aérea de Bangladesh firmó este jueves en Daca un acuerdo de gobierno a gobierno con la empresa china CATIC (Corporación Nacional de Importación y Exportación Aerotecnológica) para comprar 20 cazas J-10CE. No se informaron el precio ni los plazos de entrega.",
+      "porque": "Con este acuerdo, aviones chinos operarán en las fuerzas aéreas de tres países vecinos de India, y China se consolida como proveedor militar en la región. Para Bangladesh, que vive de exportar ropa, el gasto en defensa compite con otras prioridades.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En el año fiscal 2025-26, Bangladesh exportó ropa por US$38.700 millones, y el 49,25% de esas ventas fue a la Unión Europea.",
+        "fuente": "Oficina de Promoción de Exportaciones de Bangladesh, citada por The Financial Express (Bangladesh)"
+      }
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Los hutíes de Yemen dicen que atacaron refinerías saudíes",
+      "texto": "Los hutíes, movimiento armado yemení que controla la capital, Saná, afirmaron que atacaron la refinería de Yanbu y dos instalaciones energéticas en Riad. Arabia Saudita, que lidera una coalición que apoya al gobierno de Yemen, informó que derribó un misil y cuatro drones.",
+      "porque": "La guerra civil en Yemen se reactivó en julio y, según ACLED (organización que registra conflictos armados), este año murieron 13.000 personas. Los ataques a refinerías suman riesgo a la oferta de combustibles del Golfo.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En 2025, el petróleo representó el 68,7% de las exportaciones de Arabia Saudita, frente al 73,1% de 2024, por el avance de las ventas no petroleras.",
+        "fuente": "Autoridad General de Estadística de Arabia Saudita"
+      }
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Las inundaciones en Kinshasa dejaron al menos 115 muertos",
+      "texto": "Las lluvias torrenciales del 21 y el 23 de diciembre en Kinshasa, capital de República Democrática del Congo, dejaron 115 muertos y 12 desaparecidos, según el gobierno. La primera ministra, Judith Suminwa, anunció la reubicación de familias en riesgo y un duelo nacional.",
+      "porque": "Las lluvias extremas afectan sobre todo a quienes viven en barrios sin desagües adecuados, y el gobierno estima que entre 20.000 y 30.000 hogares podrían quedar expuestos. Las grandes minas de cobre y cobalto están en el sureste, lejos de la capital.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "República Democrática del Congo produce más de 3 millones de toneladas de cobre por año, un metal clave para cables y redes eléctricas.",
+        "fuente": "Ministerio de Minas de República Democrática del Congo, citado por MediaCongo"
+      }
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "Fiyi sigue en estado de desastre por la sequía de El Niño",
+      "texto": "Fiyi mantiene hasta el 16 de enero el estado de desastre nacional por la sequía asociada a El Niño, el calentamiento periódico del océano Pacífico. Según el gobierno, 29 de las 44 fuentes de agua monitoreadas están en niveles críticos y ya se repartieron 73 millones de litros.",
+      "porque": "Las islas del Pacífico aportan poco a las emisiones globales, pero sufren primero los extremos del clima, que afectan al agro y al turismo. El Niño también cambia las lluvias en otras regiones, como la zona pampeana de Argentina.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En 2025, el turismo le dejó a Fiyi 2.813,8 millones de dólares fiyianos, su moneda, y el 49,4% de ese gasto provino de visitantes de Australia.",
+        "fuente": "Oficina de Estadística de Fiyi, citada por The Fiji Times"
+      }
+    }
+  ]
+}
