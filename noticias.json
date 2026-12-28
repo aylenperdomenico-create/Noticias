@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-25",
-  "titulo": "Lo que pasó el viernes 25 de diciembre",
+  "fecha": "2026-12-28",
+  "titulo": "La semana que empieza · lunes 28 de diciembre",
   "noticias": [
     {
-      "etiqueta": "EMPRESAS",
-      "titulo": "Trump firmará la ley que limita la venta de chips de IA a China",
-      "texto": "Trump confirmó que firmará la Ley de Modernización de los Controles de Exportación, aprobada por unanimidad, que mantiene al menos 18 meses la prohibición de vender a China chips avanzados como los Blackwell de Nvidia. Este viernes, la cancillería china prometió “contramedidas firmes”.",
-      "porque": "La cadena de la inteligencia artificial depende de vender chips y de las tierras raras, minerales clave para imanes y componentes electrónicos que China domina. Si China restringe esos minerales, podrían encarecerse insumos clave para las tecnológicas.",
-      "bloque": "principal"
-    },
-    {
-      "etiqueta": "MUNDO",
-      "titulo": "La inflación de Tokio subió al 3,1%, la más alta en 18 meses",
-      "texto": "En diciembre, la inflación de Tokio sin alimentos frescos subió al 3,1% anual, desde el 2,8% de noviembre, impulsada por un aumento del 12,9% en la energía. El Nikkei, principal índice de la Bolsa de Tokio, cerró este viernes con una baja del 0,61%, en 60.244,99 puntos.",
-      "porque": "El dato de Tokio anticipa el nacional, y el Banco de Japón, que subió su tasa el 18 de diciembre, vuelve a reunirse el 21 y el 22 de enero. Tasas más altas en Japón pueden fortalecer al yen, la moneda japonesa, y mover flujos de inversión globales.",
+      "etiqueta": "MERCADOS",
+      "titulo": "Las principales bolsas de Asia y los futuros de Wall Street bajan",
+      "texto": "Al cierre de Asia, el Kospi de Corea del Sur cayó 2,1%, el Hang Seng de Hong Kong 1,3% y el Nikkei de Japón 0,5%; Australia no operó por feriado. En la apertura de Europa, el DAX alemán subía 0,3%, mientras los futuros del S&P 500 bajaban 0,5% y los del Nasdaq, 1,1%.",
+      "porque": "Pesan el ataque de EE.UU. a Cuba y la nueva ley sobre chips, en una semana corta de fin de año y con poco volumen. El oro al contado cae 1,3%, a US$3.592,51 la onza, por la expectativa de otra suba de tasas en EE.UU., y el Brent sube 0,3%, a US$88,49.",
       "bloque": "principal"
     },
     {
       "etiqueta": "GEOPOLÍTICA",
-      "titulo": "Irán afirma que otros dos petroleros chocaron con minas en Ormuz",
-      "texto": "La Marina de la Guardia Revolucionaria de Irán afirmó este viernes que otros dos petroleros chocaron con minas en el estrecho de Ormuz, sin confirmación del Comando Central de EE.UU. Por el feriado no operó el petróleo: el Brent había cerrado el jueves en US$90,80 por barril.",
-      "porque": "Según Kpler, firma de datos de energía, en la semana al 22 de diciembre cruzaron Ormuz 11,9 millones de barriles diarios, frente a 17,1 millones antes de la guerra. Cada incidente encarece fletes y seguros y presiona el precio del barril.",
+      "titulo": "Estados Unidos lanza un ataque militar contra objetivos en Cuba",
+      "texto": "En la madrugada del lunes, el presidente Donald Trump anunció un ataque contra instalaciones militares y un astillero naval del puerto de La Habana, donde según su gobierno Cuba armaba drones y misiles. El domingo, el presidente cubano, Miguel Díaz-Canel, había dicho que un ataque no tendría legitimidad ni legalidad.",
+      "porque": "Todavía no hay datos oficiales sobre víctimas. La incertidumbre llevó a profundizar la baja de los futuros de Wall Street, mientras México y Brasil rechazan el uso de la fuerza y legisladores de EE.UU. cuestionan que no se pidiera autorización al Congreso.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "ARGENTINA",
-      "titulo": "Las reservas del Banco Central llegaron a su máximo desde 2019",
-      "texto": "Con los mercados cerrados por Navidad, el último dato es el del jueves: las reservas brutas del Banco Central de la República Argentina subieron a US$52.978 millones, el nivel más alto desde septiembre de 2019. El riesgo país quedó en 792 puntos y el Merval, en 95.538.",
-      "porque": "Más reservas mejoran la capacidad de Argentina para pagar deuda en dólares, lo que suele bajar el riesgo país y el costo de financiarse. En diciembre, el riesgo país bajó de los 800 puntos, aunque sigue arriba del mínimo de octubre, menor a 600.",
+      "etiqueta": "EMPRESAS",
+      "titulo": "Una ley de EE.UU. que limita la venta de chips a China pesa en bolsa",
+      "texto": "El jueves, Trump había dicho que firmaría la ley que restringe la venta a China de chips avanzados para inteligencia artificial, como los Blackwell de Nvidia, pero el domingo anunció que no lo hará. Tampoco la vetará, así que entraría en vigor igual; la Cámara de Representantes la aprobó por 331 a 0.",
+      "porque": "Las fabricantes de chips y sus proveedores venden una parte de su producción a China, y perder ese mercado puede reducir sus ganancias. Por eso bajan Kioxia en Tokio y ASML en Europa, mientras China, que protestó, había advertido que podría responder.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AGENDA",
+      "titulo": "Semana corta: minutas de la Reserva Federal y cierre del año",
+      "texto": "• Martes 29: el INDEC publica las Estadísticas de Productos Industriales.\n• Miércoles 30: minutas de la Reserva Federal de EE.UU. y última rueda del año en Argentina.\n• Jueves 31: PMI de China (sondeo a gerentes de compras) y pedidos de subsidio por desempleo en EE.UU.\n• Viernes 1: feriado de Año Nuevo.",
+      "porque": "En las minutas se mira cuántos miembros apoyan otra suba de tasas en enero, que el mercado ve con 85% de probabilidad tras la de diciembre. Tasas más altas en EE.UU. encarecen el crédito y pueden fortalecer al dólar frente a los bonos y monedas emergentes.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Perú: el huaico de San Gabán dejó al menos 70 muertos en Puno",
-      "texto": "Un huaico, un alud de lodo y piedras, sepultó un tramo de la carretera Interoceánica Sur en San Gabán, en la región peruana de Puno. Según las autoridades locales, este viernes había 70 fallecidos y decenas de desaparecidos, mientras continúan las tareas de búsqueda y rescate.",
-      "porque": "La Interoceánica Sur une el sur de Perú con Brasil y es clave para el comercio y la minería de la zona, de donde salen oro y estaño. Las lluvias de esta temporada ponen a prueba rutas andinas de las que dependen muchas economías locales.",
+      "titulo": "El Niño deja muertos y evacuados en Paraguay, Bolivia y Perú",
+      "texto": "Paraguay declaró la catástrofe climática por la crecida del río Paraguay, que en Asunción superó su récord de 1983, con 50.000 evacuados; el sábado se ordenó evacuar Alberdi. En Perú, un alud en San Gabán dejó al menos 73 muertos, y en Bolivia el calor causó 13 muertes en Tarija.",
+      "porque": "Según la Organización Meteorológica Mundial, es el episodio de El Niño (calentamiento periódico del Pacífico) más intenso desde 1950. Las lluvias y sequías pueden afectar cosechas y el traslado de granos por la hidrovía Paraguay-Paraná, que usa Argentina.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Puno aporta el 61% de la fibra de alpaca que se produce en Perú, una de las lanas más valoradas por la industria textil.",
-        "fuente": "Banco Central de Reserva del Perú"
+        "texto": "Paraguay, un país sin salida al mar, tiene la tercera flota fluvial más grande del mundo, después de China y Estados Unidos, con 3.400 embarcaciones registradas.",
+        "fuente": "El Litoral (Paraguay)"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Termina la tregua navideña en Ucrania y Europa pide extenderla",
-      "texto": "La tregua de 48 horas entre Rusia y Ucrania, mediada por EE.UU., terminaba este viernes con acusaciones cruzadas de violaciones y dos muertos en Donetsk, según la policía ucraniana. Ucrania pidió extenderla hasta enero, con apoyo de Reino Unido, Francia, Alemania, Italia, Polonia y la Unión Europea.",
-      "porque": "Desde julio, los ataques bloquearon los puertos ucranianos del mar Negro y una tregua de dos días no alcanza para reabrirlos. Una pausa más larga podría sumar oferta de trigo y maíz al mundo, que compite con la producción de Argentina.",
+      "titulo": "Serbia elige presidente a Radomir Saičić con el 84,75% de los votos",
+      "texto": "Con el 98,64% de las mesas escrutadas, la Comisión Electoral de Serbia da al profesor de química Radomir Saičić, apoyado por el movimiento estudiantil, el 84,75% de los votos. La participación fue de 33%, y el Partido Progresista Serbio, del expresidente Aleksandar Vučić, no participó.",
+      "porque": "Consolida el cambio de octubre, cuando la lista estudiantil ganó el Parlamento tras 14 años de gobiernos del partido de Vučić. Serbia es candidata a entrar a la Unión Europea y mantiene vínculos con Rusia, un equilibrio que definirá el nuevo gobierno.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Antes del bloqueo que empezó en julio, los puertos ucranianos del mar Negro canalizaban el 90% de las exportaciones agrícolas del país.",
-        "fuente": "Ministerio de Política Agraria y Alimentación de Ucrania, citado por ESM Magazine"
+        "texto": "En 2025, los países de la Unión Europea concentraron el 58,3% del comercio exterior de Serbia, que ese año exportó bienes por US$37.320,5 millones.",
+        "fuente": "Oficina de Estadística de la República de Serbia"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Bangladesh firmó la compra de 20 aviones de combate chinos J-10CE",
-      "texto": "La Fuerza Aérea de Bangladesh firmó este jueves en Daca un acuerdo de gobierno a gobierno con la empresa china CATIC (Corporación Nacional de Importación y Exportación Aerotecnológica) para comprar 20 cazas J-10CE. No se informaron el precio ni los plazos de entrega.",
-      "porque": "Con este acuerdo, aviones chinos operarán en las fuerzas aéreas de tres países vecinos de India, y China se consolida como proveedor militar en la región. Para Bangladesh, que vive de exportar ropa, el gasto en defensa compite con otras prioridades.",
+      "titulo": "China y cinco países del Mekong acuerdan otra etapa de cooperación",
+      "texto": "En Guilin, los líderes de China, Tailandia, Camboya, Laos, Myanmar y Vietnam aprobaron el lunes la Declaración de Guilin y nueve documentos sobre agua, cadenas de suministro, transición verde y delitos digitales. El primer ministro chino, Li Qiang, propuso sumar la economía digital y la inteligencia artificial.",
+      "porque": "El mecanismo Lancang-Mekong (Lancang es el nombre chino del río) cumple diez años, y el comercio de China con esos países supera los US$500.000 millones. China busca más influencia en su vecindad, y Vietnam pidió priorizar el uso sostenible del agua.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En el año fiscal 2025-26, Bangladesh exportó ropa por US$38.700 millones, y el 49,25% de esas ventas fue a la Unión Europea.",
-        "fuente": "Oficina de Promoción de Exportaciones de Bangladesh, citada por The Financial Express (Bangladesh)"
+        "texto": "Según el Ministerio de Agricultura y Medio Ambiente de Vietnam, el delta del Mekong cosecharía 25,339 millones de toneladas de arroz con cáscara en 2027, de donde sale el arroz que el país exporta.",
+        "fuente": "Ministerio de Agricultura y Medio Ambiente de Vietnam, vía VietnamPlus"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Los hutíes de Yemen dicen que atacaron refinerías saudíes",
-      "texto": "Los hutíes, movimiento armado yemení que controla la capital, Saná, afirmaron que atacaron la refinería de Yanbu y dos instalaciones energéticas en Riad. Arabia Saudita, que lidera una coalición que apoya al gobierno de Yemen, informó que derribó un misil y cuatro drones.",
-      "porque": "La guerra civil en Yemen se reactivó en julio y, según ACLED (organización que registra conflictos armados), este año murieron 13.000 personas. Los ataques a refinerías suman riesgo a la oferta de combustibles del Golfo.",
+      "titulo": "Irán presenta su presupuesto con una inflación anual del 91%",
+      "texto": "El domingo, el presidente Masoud Pezeshkian presentó al Parlamento el presupuesto para el año que empieza el 21 de marzo de 2027, con un gasto 56,8% mayor y subas de 60% en salarios y jubilaciones. La inflación interanual llegó a 91%, y la de alimentos, a 114,1%.",
+      "porque": "Tras dos guerras en el año, sanciones y un bloqueo naval de EE.UU., Irán destina 13% del gasto a defensa y usa fondos de su Banco Central. Con el rial en mínimos, los aumentos pierden valor rápido y los hogares de menos ingresos sufren más la inflación.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En 2025, el petróleo representó el 68,7% de las exportaciones de Arabia Saudita, frente al 73,1% de 2024, por el avance de las ventas no petroleras.",
-        "fuente": "Autoridad General de Estadística de Arabia Saudita"
+        "texto": "Según el Ministerio de Petróleo de Irán, el país tiene las segundas mayores reservas de gas natural del mundo, y en 2025 anunció el hallazgo del yacimiento Pazan, en la provincia de Fars.",
+        "fuente": "Shana, agencia de noticias del Ministerio de Petróleo de Irán"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Las inundaciones en Kinshasa dejaron al menos 115 muertos",
-      "texto": "Las lluvias torrenciales del 21 y el 23 de diciembre en Kinshasa, capital de República Democrática del Congo, dejaron 115 muertos y 12 desaparecidos, según el gobierno. La primera ministra, Judith Suminwa, anunció la reubicación de familias en riesgo y un duelo nacional.",
-      "porque": "Las lluvias extremas afectan sobre todo a quienes viven en barrios sin desagües adecuados, y el gobierno estima que entre 20.000 y 30.000 hogares podrían quedar expuestos. Las grandes minas de cobre y cobalto están en el sureste, lejos de la capital.",
+      "titulo": "Trump anuncia que prohibirá el envío de remesas de EE.UU. a Somalia",
+      "texto": "El domingo, Trump dijo que firmará una orden para prohibir las transferencias de dinero desde EE.UU. a Somalia, al acusar, sin presentar pruebas, a migrantes somalíes de enviar fondos de fraudes a la asistencia social. Según el Banco Mundial, entre 40% y 60% de los hogares somalíes depende de familiares en el exterior.",
+      "porque": "Somalia vive conflictos desde 1991 y 6,5 millones de personas enfrentan hambre, por lo que las remesas pagan comida, salud y educación. El costo recaería sobre los hogares que reciben el dinero y sobre las empresas de transferencias que mueven esos envíos.",
       "bloque": "mundo",
       "dato": {
-        "texto": "República Democrática del Congo produce más de 3 millones de toneladas de cobre por año, un metal clave para cables y redes eléctricas.",
-        "fuente": "Ministerio de Minas de República Democrática del Congo, citado por MediaCongo"
+        "texto": "El Banco Central de Somalia no emite moneda nacional desde 1991, por eso la economía funciona en gran parte con dólares, muchas veces a través de pagos por el celular.",
+        "fuente": "Banco Central de Somalia, Informe Anual 2025"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "Fiyi sigue en estado de desastre por la sequía de El Niño",
-      "texto": "Fiyi mantiene hasta el 16 de enero el estado de desastre nacional por la sequía asociada a El Niño, el calentamiento periódico del océano Pacífico. Según el gobierno, 29 de las 44 fuentes de agua monitoreadas están en niveles críticos y ya se repartieron 73 millones de litros.",
-      "porque": "Las islas del Pacífico aportan poco a las emisiones globales, pero sufren primero los extremos del clima, que afectan al agro y al turismo. El Niño también cambia las lluvias en otras regiones, como la zona pampeana de Argentina.",
+      "titulo": "Australia cierra 2026 con una tasa de 4,85% e inflación de 4,9%",
+      "texto": "El Banco de la Reserva de Australia subió su tasa cinco veces en 2026, de 3,6% a 4,85%, porque la inflación de precios al consumidor llegó a 4,9% anual en octubre, por encima de su meta de entre 2% y 3%. El desempleo bajó a 4,8% en noviembre, después de subir a 4,9% en octubre.",
+      "porque": "Los economistas esperan una economía más débil en 2027 por el efecto demorado de las subas, aunque la inversión en centros de datos para inteligencia artificial se triplicó en un año. Australia compite con Argentina en minerales como el litio.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En 2025, el turismo le dejó a Fiyi 2.813,8 millones de dólares fiyianos, su moneda, y el 49,4% de ese gasto provino de visitantes de Australia.",
-        "fuente": "Oficina de Estadística de Fiyi, citada por The Fiji Times"
+        "texto": "En el año fiscal 2025-26, Australia obtuvo 403.000 millones de dólares australianos con exportaciones de recursos y energía, y el mineral de hierro aportó 123.000 millones.",
+        "fuente": "Departamento de Industria, Ciencia y Recursos de Australia"
       }
     }
   ]
