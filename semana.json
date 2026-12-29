@@ -2,7 +2,13 @@
   "estado": "en_curso",
   "titulo": "La semana hasta hoy",
   "periodo": "Semana del 28 de diciembre al 1 de enero",
-  "dias": [],
-  "falta": "• Martes 29: el INDEC publica las Estadísticas de Productos Industriales.\n• Miércoles 30: minutas de la Reserva Federal de EE.UU. y última rueda del año en Argentina.\n• Jueves 31: PMI de China y pedidos de subsidio por desempleo en EE.UU.\n• Viernes 1: feriado de Año Nuevo.",
+  "dias": [
+    {
+      "dia": "LUNES 28",
+      "titulo": "Ataque de EE.UU. a Cuba y baja en los mercados",
+      "texto": "EE.UU. bombardeó un astillero militar en La Habana, por lo que Cuba rompió relaciones. Bajaron Wall Street y el oro, Trump dejó avanzar la ley que limita la venta de chips a China, mientras que el riesgo país subió a 795 puntos."
+    }
+  ],
+  "falta": "• Martes 29: datos industriales del INDEC.\n• Miércoles 30: minutas de la Reserva Federal de EE.UU. y última rueda del año en Argentina.\n• Jueves 31: datos de la industria de China y del desempleo en EE.UU.",
   "noticias": []
 }
