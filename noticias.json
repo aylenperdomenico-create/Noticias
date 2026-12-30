@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-28",
-  "titulo": "Lo que pasó el lunes 28 de diciembre",
+  "fecha": "2026-12-29",
+  "titulo": "Lo que pasó el martes 29 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Wall Street cerró en baja y el oro cayó más de 1% en el día",
-      "texto": "El S&P 500 bajó 0,16%, hasta 7.418,97 puntos, el Nasdaq retrocedió 0,38% y el Dow Jones, 0,11%, en una rueda marcada por el ataque de EE.UU. a Cuba y por la nueva ley sobre chips. El oro cayó 1,06%, hasta US$3.607,90 la onza, mientras que el bono del Tesoro a 10 años rindió 5,04%.",
-      "porque": "Con el bono a 10 años por encima del 5%, la renta fija compite con las acciones y encarece el financiamiento de las empresas. En la última semana del año opera menos gente, por eso cualquier noticia geopolítica puede mover más los precios.",
+      "titulo": "Wall Street volvió a bajar con la tasa a 10 años por encima del 5%",
+      "texto": "El S&P 500 cayó 0,34% hasta 7.393,40 puntos y el Nasdaq retrocedió 0,61%, con Micron en baja de más de 4% por dudas sobre los precios de la memoria y la competencia china. El rendimiento del bono del Tesoro a 10 años subió a 5,06% y el oro perdió más de 1,3% en el día.",
+      "porque": "Cuando el bono del Tesoro rinde más del 5%, las acciones de crecimiento y el oro pierden atractivo frente a una renta segura. El miércoles se publican las minutas de la Reserva Federal de EE.UU., que pueden mostrar si las tasas seguirán altas en 2027.",
       "bloque": "principal"
     },
     {
       "etiqueta": "EMPRESAS",
-      "titulo": "Trump no firmará la ley de chips, pero tampoco la frenará",
-      "texto": "Trump dijo que no firmará la Ley de Modernización de Controles de Exportación, que prohíbe vender a China los chips de inteligencia artificial con mayor capacidad de procesamiento, aunque no la vetará y se convertiría en ley en enero. Bajaron Nvidia y Micron, mientras que subieron USA Rare Earth y MP Materials.",
-      "porque": "Si China responde limitando las tierras raras, minerales clave para fabricar chips, imanes y autos eléctricos, sus productoras en EE.UU. ganan valor. Para Nvidia, Micron y el resto del sector, perder ventas a China puede recortar ingresos y ganancias futuras.",
+      "titulo": "Google confirmó el robo del código de dos modelos de IA Gemini",
+      "texto": "Google informó que un atacante usó una credencial de un empleado para entrar a un entorno de pruebas en la nube y llevarse código de los modelos de inteligencia artificial Gemini 4 Hydrogen y Gemini 4 Carbon. Dijo que no hubo acceso a datos de clientes, mientras que las acciones de Alphabet llegaron a caer más de 1,5%.",
+      "porque": "Los modelos de IA son uno de los activos más valiosos de las tecnológicas por las grandes inversiones que requieren. Una filtración puede restarles ventaja frente a la competencia y sumar costos de seguridad, algo que el mercado incorpora al precio.",
       "bloque": "principal"
     },
     {
       "etiqueta": "GEOPOLÍTICA",
-      "titulo": "El petróleo bajó pese al ataque a Cuba y a las minas en Ormuz",
-      "texto": "El Brent cerró en US$90,15 por barril, con una baja de 0,7%, y el WTI cayó 1,29%, hasta US$79,89, después de un breve salto por el ataque de EE.UU. a Cuba. Irán rechazó negociar en los términos de Washington, mientras que siguen los reportes de buques dañados por minas en el estrecho de Ormuz.",
-      "porque": "Cuba no importa crudo desde marzo, según la consultora Kpler, por eso el mercado no lo vio como un problema de oferta. El foco sigue en Ormuz, paso clave del petróleo del Golfo: cada incidente allí suma riesgo al precio del barril.",
+      "titulo": "Nuevos ataques a petroleros en Ormuz no lograron sostener al crudo",
+      "texto": "Nuevos ataques alcanzaron a petroleros cerca de Omán y de Irak, y un marino indio murió en un ataque con drones. El Brent llegó a subir más de 1%, pero bajó a menos de US$90, mientras que la reserva estratégica de crudo de EE.UU. cayó a 255,7 millones de barriles, su mínimo desde 1982.",
+      "porque": "Por el estrecho de Ormuz pasa una parte clave del petróleo mundial y cada ataque suma una prima de riesgo al precio. Esta vez pesaron más el dólar firme y la baja operatoria de fin de año, aunque la reserva baja de EE.UU. deja menos margen ante cortes.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país subió a 795 puntos y el dólar blue marcó un récord",
-      "texto": "El riesgo país subió 4 puntos, hasta 795, y el Merval cayó más de 1% en una rueda de cautela por el ataque a Cuba. El dólar blue subió $15, hasta un récord nominal de $1.720, mientras que las reservas del Banco Central de la República Argentina bajaron US$219 millones, a US$52.759 millones.",
-      "porque": "En enero vencen más de US$4.300 millones de deuda con acreedores privados, y un riesgo país más alto encarece volver a financiarse. Cuando crece la tensión global, los inversores suelen salir de mercados emergentes como Argentina.",
+      "titulo": "El riesgo país superó los 800 puntos y bajaron bonos y acciones",
+      "texto": "El riesgo país subió a 803 puntos, desde 795 el lunes, con bajas en los bonos en dólares y una segunda caída seguida del Merval. El Banco Central de la República Argentina no compró dólares por tercera rueda seguida y las reservas brutas cerraron en US$52.775 millones.",
+      "porque": "Con la tasa del Tesoro de EE.UU. por encima del 5%, los inversores exigen más rendimiento a la deuda de países emergentes. Si el Banco Central no suma dólares, hay menos colchón para los vencimientos de enero, y eso se refleja en el precio de los bonos.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Cuba rompió relaciones con EE.UU. tras un ataque en La Habana",
-      "texto": "Aviones de EE.UU. bombardearon un astillero militar en el puerto de La Habana; Washington dijo que allí se fabricaban drones de ataque, algo que Cuba niega. El Gobierno cubano informó una persona herida, rompió relaciones diplomáticas y pidió una reunión urgente de la ONU.",
-      "porque": "Según la BBC, es el primer ataque directo de EE.UU. a territorio cubano desde 1961, en una disputa de poder y seguridad a 90 millas de Florida. China, Rusia y Brasil lo condenaron, y la tensión pesa sobre el turismo y los vuelos del Caribe.",
+      "titulo": "Brasil pidió represalias comerciales contra la Unión Europea",
+      "texto": "El gobierno de Brasil activó su Ley de Reciprocidad Económica para pedir medidas provisorias contra la Unión Europea, que mantiene desde septiembre restricciones al pollo y la miel brasileños. El bloque cita controles sobre antibióticos en el ganado, pese a una auditoría favorable a Brasil.",
+      "porque": "Las normas sanitarias pueden funcionar como barreras comerciales, y Brasil busca defender sus exportaciones agrícolas antes de que avance el acuerdo Mercosur-Unión Europea. Una disputa abierta podría demorar ese acuerdo, que también afecta a Argentina.",
       "bloque": "mundo",
       "dato": {
-        "texto": "La población de Cuba bajó de 11.181.595 personas en 2020 a 10.055.968 a fines de 2023, una caída de 10,1% impulsada sobre todo por la emigración.",
-        "fuente": "Oficina Nacional de Estadística e Información de Cuba (ONEI), vía OnCuba News"
+        "texto": "Brasil es el mayor exportador de carne de pollo del mundo: en 2025 vendió 5,32 millones de toneladas al exterior, por US$9.800 millones.",
+        "fuente": "Associação Brasileira de Proteína Animal (ABPA)"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Serbia eligió presidente al candidato del movimiento estudiantil",
-      "texto": "Radomir Saičić, profesor de química apoyado por los estudiantes, ganó la presidencia de Serbia con 84,75% de los votos, según el conteo oficial preliminar. La participación fue de 33,2% y el Partido Progresista Serbio, del expresidente Aleksandar Vučić, no presentó candidato.",
-      "porque": "El cambio llega tras la derrota del oficialismo en las elecciones de octubre, que dejó atrás 14 años de liderazgo de Vučić. Serbia es candidata a la Unión Europea y su nuevo rumbo puede influir en inversiones y comercio.",
+      "titulo": "El rey de España propuso a Feijóo como candidato a gobernar",
+      "texto": "El rey Felipe VI propuso a Alberto Núñez Feijóo, líder del Partido Popular, para el debate de investidura, tras las elecciones de noviembre en las que su partido obtuvo 132 de 350 bancas. Para ser elegido necesita el apoyo del partido Vox, que sumó 52 bancas y anunció que lo votará.",
+      "porque": "España es la cuarta economía de la zona del euro, y un gobierno con apoyo estable reduce la incertidumbre sobre su presupuesto y su deuda. Las diferencias entre ambos partidos en política exterior y en impuestos serán clave para ver cuánto dura ese acuerdo.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Serbia tenía 6.647.003 habitantes según el censo de 2022, más de medio millón menos que en el censo anterior, realizado en 2011.",
-        "fuente": "Oficina de Estadística de la República de Serbia; Vreme (Serbia)"
+        "texto": "España es el tercer productor mundial de carne de cerdo, detrás de China y EE.UU., y el primero de la Unión Europea, con el 24% de la producción del bloque.",
+        "fuente": "Ministerio de Agricultura, Pesca y Alimentación de España"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Singapur acusó a Megaspeed por desviar chips de Nvidia a China",
-      "texto": "La policía de Singapur presentó dos cargos penales contra Megaspeed, una empresa de servicios en la nube, por conspirar para desviar 576 servidores con chips de inteligencia artificial de Nvidia valuados en US$161,8 millones. En la causa ya hay cinco personas y siete empresas acusadas.",
-      "porque": "Singapur es un centro clave del comercio de tecnología en Asia y busca mostrar que no sirve de puente para saltear los controles de EE.UU. sobre China. El caso suma presión sobre la cadena de la inteligencia artificial y sus ventas en la región.",
+      "titulo": "Indonesia fijó un cobro de 60% sobre las ganancias de mineras",
+      "texto": "El Ministerio de Finanzas de Indonesia impuso a algunas mineras un cobro del 60% de sus beneficios totales, que suman ganancias, impuestos y regalías. La bolsa de Yakarta cayó 1,4% tras el anuncio, mientras que los índices de energía y de minería bajaron 3,06% y 3,51%.",
+      "porque": "Indonesia es clave en el níquel que usan las baterías de autos eléctricos y en el carbón, y busca quedarse con una parte mayor de esa renta. Si el cobro reduce la inversión o la producción, puede subir el precio de esos minerales en el mundo.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Singapur tiene más de 70 centros de datos, con una capacidad total que supera los 1,4 gigavatios, según datos oficiales de 2026.",
-        "fuente": "Ministerio de Desarrollo Digital e Información de Singapur"
+        "texto": "Indonesia produjo 173 millones de toneladas de mineral de níquel en 2024 y sus reservas sumaban 5.913 millones de toneladas a fines de ese año.",
+        "fuente": "Ministerio de Energía y Recursos Minerales de Indonesia, vía CNBC Indonesia"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Irán sube el gasto militar a 12,9% en su próximo presupuesto",
-      "texto": "El presidente iraní, Masud Pezeshkian, presentó al Parlamento un presupuesto que destina 12,9% del gasto público a defensa, más del doble del mínimo de 5% fijado en su plan quinquenal. El texto prevé vender 600.000 barriles diarios de petróleo y subir 40% los salarios estatales.",
-      "porque": "Con el bloqueo naval de EE.UU., las exportaciones por mar están frenadas desde septiembre y el petróleo solía aportar un tercio de los ingresos del Estado. Más gasto con menos ingresos presiona sobre la inflación, que llegó a 91% anual en noviembre.",
+      "titulo": "Arabia Saudita eliminó el capital mínimo para abrir una corredora",
+      "texto": "El gabinete saudita aprobó quitar de la Ley del Mercado de Capitales el capital mínimo de 50 millones de riyales, la moneda saudita (US$13,31 millones), para las corredoras de bolsa. También dejó de exigirles una forma societaria fija: la Autoridad del Mercado de Capitales fijará las nuevas reglas.",
+      "porque": "Arabia Saudita busca depender menos del petróleo y atraer más inversión a su bolsa, abierta a todos los extranjeros desde febrero. Más corredoras implican más competencia y comisiones más bajas, lo que puede sumar flujos de dinero a la región.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Irán tiene las segundas mayores reservas de gas natural del mundo y comparte con Qatar el yacimiento South Pars, uno de los más grandes del planeta.",
-        "fuente": "Shana, agencia de noticias del Ministerio de Petróleo de Irán; The Jordan Times (Jordania)"
+        "texto": "La bolsa de Arabia Saudita (Tadawul) es la más grande de Medio Oriente y la novena del mundo por valor de mercado de sus empresas.",
+        "fuente": "Saudi Exchange (Tadawul)"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Sudán declaró a Etiopía \"Estado agresor\" por combates en la frontera",
-      "texto": "El consejo de seguridad de Sudán, encabezado por el jefe del Ejército, acusó a Etiopía de permitir que las Fuerzas de Apoyo Rápido, el grupo paramilitar que combate al Ejército, atacaran desde su territorio. Etiopía lo niega; casi 5.000 personas huyeron de Gallabat y Sudán pidió una reunión urgente de la ONU.",
-      "porque": "Los dos países comparten 750 kilómetros de frontera y la región de Gedaref, eje agrícola de Sudán, alberga a 150.000 desplazados. Una escalada podría sumar a vecinos como Egipto y afectar el comercio y la ayuda humanitaria en el noreste de África.",
+      "titulo": "Nigeria presentó un presupuesto 2027 con un déficit de 4,95% del PIB",
+      "texto": "El presidente Bola Tinubu presentó un presupuesto de 69,38 billones de nairas, la moneda de Nigeria, con ingresos de 41,03 billones y un déficit de 4,95% del PIB. Supone un petróleo a US$74 por barril, una producción de 1,9 millones de barriles diarios y 19,50 billones para pagar deuda.",
+      "porque": "El pago de la deuda absorbe el 47,5% de los ingresos previstos, lo que deja menos recursos para salud, educación o salarios. Si el petróleo cae por debajo de US$74 o la producción no llega a la meta, Nigeria necesitará más deuda o recortes.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Antes de la guerra, Sudán aportaba entre el 70% y el 80% de las exportaciones mundiales de goma arábiga, un aditivo usado en bebidas y alimentos de todo el mundo.",
-        "fuente": "Radio Dabanga (Sudán), vía AllAfrica"
+        "texto": "En junio de 2026, Nigeria produjo 1,56 millones de barriles diarios de petróleo crudo, su nivel más alto desde abril de 2020.",
+        "fuente": "Comisión Reguladora de la Producción Petrolera de Nigeria (NUPRC), vía ThisDay"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "Un conflicto laboral en Airnorth canceló vuelos a zonas remotas",
-      "texto": "La aerolínea regional australiana Airnorth canceló vuelos desde Darwin a Milingimbi, Gove y Groote Eylandt por medidas de fuerza de sus ingenieros, que negocian un convenio. El sindicato dice que avisó el 10 de diciembre; Airnorth sostiene que lo supo el fin de semana.",
-      "porque": "En el norte de Australia, muchas comunidades originarias y zonas mineras dependen del avión para trasladar personas e insumos. El conflicto muestra el peso del trabajo calificado: sin técnicos de mantenimiento, no hay servicio ni ingresos para la empresa.",
+      "titulo": "NextDC rechazó una propuesta de control de dos competidores",
+      "texto": "El operador australiano de centros de datos NextDC rechazó la propuesta de Goodman Group y Digital Realty, dueños del 19,9% de la empresa, para sumar sus directores al directorio y aportar activos a cambio de acciones. Dijo que les daba el control sin pagar una prima a los demás accionistas.",
+      "porque": "Los centros de datos son la infraestructura física de la inteligencia artificial, y quien los controla gana poder de negociación sobre su precio. La disputa muestra que la carrera por la IA se juega también en quién se queda con esos activos.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En el Territorio del Norte de Australia, 26,3% de la población se identificó como parte de los pueblos originarios en el censo de 2021, frente a 3,2% en todo el país.",
-        "fuente": "Oficina de Estadísticas de Australia (ABS)"
+        "texto": "Australia tiene 162 centros de datos en operación, y se proyecta que consumirán el 6% de la electricidad de la red en 2030 y el 12% en 2050.",
+        "fuente": "Operador del Mercado Energético de Australia (AEMO)"
       }
     }
   ]

@@ -7,8 +7,13 @@
       "dia": "LUNES 28",
       "titulo": "Ataque de EE.UU. a Cuba y baja en los mercados",
       "texto": "EE.UU. bombardeó un astillero militar en La Habana, por lo que Cuba rompió relaciones. Bajaron Wall Street y el oro, Trump dejó avanzar la ley que limita la venta de chips a China, mientras que el riesgo país subió a 795 puntos."
+    },
+    {
+      "dia": "MARTES 29",
+      "titulo": "Suben las tasas de EE.UU. y el riesgo país pasa 800",
+      "texto": "La tasa a 10 años de EE.UU. superó el 5%, Wall Street bajó y Google confirmó el robo de código de dos modelos de IA. El riesgo país subió a 803 puntos, mientras que Brasil pidió represalias comerciales contra la Unión Europea."
     }
   ],
-  "falta": "• Martes 29: datos industriales del INDEC.\n• Miércoles 30: minutas de la Reserva Federal de EE.UU. y última rueda del año en Argentina.\n• Jueves 31: datos de la industria de China y del desempleo en EE.UU.",
+  "falta": "• Miércoles 30: minutas de la Reserva Federal de EE.UU. y última rueda del año en Argentina.\n• Jueves 31: datos de la industria de China y del desempleo en EE.UU.",
   "noticias": []
 }

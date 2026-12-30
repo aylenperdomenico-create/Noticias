@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-29",
+  "titulo": "Lo que pasó el martes 29 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street volvió a bajar con la tasa a 10 años por encima del 5%",
+      "texto": "El S&P 500 cayó 0,34% hasta 7.393,40 puntos y el Nasdaq retrocedió 0,61%, con Micron en baja de más de 4% por dudas sobre los precios de la memoria y la competencia china. El rendimiento del bono del Tesoro a 10 años subió a 5,06% y el oro perdió más de 1,3% en el día.",
+      "porque": "Cuando el bono del Tesoro rinde más del 5%, las acciones de crecimiento y el oro pierden atractivo frente a una renta segura. El miércoles se publican las minutas de la Reserva Federal de EE.UU., que pueden mostrar si las tasas seguirán altas en 2027.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Google confirmó el robo del código de dos modelos de IA Gemini",
+      "texto": "Google informó que un atacante usó una credencial de un empleado para entrar a un entorno de pruebas en la nube y llevarse código de los modelos de inteligencia artificial Gemini 4 Hydrogen y Gemini 4 Carbon. Dijo que no hubo acceso a datos de clientes, mientras que las acciones de Alphabet llegaron a caer más de 1,5%.",
+      "porque": "Los modelos de IA son uno de los activos más valiosos de las tecnológicas por las grandes inversiones que requieren. Una filtración puede restarles ventaja frente a la competencia y sumar costos de seguridad, algo que el mercado incorpora al precio.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "Nuevos ataques a petroleros en Ormuz no lograron sostener al crudo",
+      "texto": "Nuevos ataques alcanzaron a petroleros cerca de Omán y de Irak, y un marino indio murió en un ataque con drones. El Brent llegó a subir más de 1%, pero bajó a menos de US$90, mientras que la reserva estratégica de crudo de EE.UU. cayó a 255,7 millones de barriles, su mínimo desde 1982.",
+      "porque": "Por el estrecho de Ormuz pasa una parte clave del petróleo mundial y cada ataque suma una prima de riesgo al precio. Esta vez pesaron más el dólar firme y la baja operatoria de fin de año, aunque la reserva baja de EE.UU. deja menos margen ante cortes.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país superó los 800 puntos y bajaron bonos y acciones",
+      "texto": "El riesgo país subió a 803 puntos, desde 795 el lunes, con bajas en los bonos en dólares y una segunda caída seguida del Merval. El Banco Central de la República Argentina no compró dólares por tercera rueda seguida y las reservas brutas cerraron en US$52.775 millones.",
+      "porque": "Con la tasa del Tesoro de EE.UU. por encima del 5%, los inversores exigen más rendimiento a la deuda de países emergentes. Si el Banco Central no suma dólares, hay menos colchón para los vencimientos de enero, y eso se refleja en el precio de los bonos.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "Brasil pidió represalias comerciales contra la Unión Europea",
+      "texto": "El gobierno de Brasil activó su Ley de Reciprocidad Económica para pedir medidas provisorias contra la Unión Europea, que mantiene desde septiembre restricciones al pollo y la miel brasileños. El bloque cita controles sobre antibióticos en el ganado, pese a una auditoría favorable a Brasil.",
+      "porque": "Las normas sanitarias pueden funcionar como barreras comerciales, y Brasil busca defender sus exportaciones agrícolas antes de que avance el acuerdo Mercosur-Unión Europea. Una disputa abierta podría demorar ese acuerdo, que también afecta a Argentina.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Brasil es el mayor exportador de carne de pollo del mundo: en 2025 vendió 5,32 millones de toneladas al exterior, por US$9.800 millones.",
+        "fuente": "Associação Brasileira de Proteína Animal (ABPA)"
+      }
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "El rey de España propuso a Feijóo como candidato a gobernar",
+      "texto": "El rey Felipe VI propuso a Alberto Núñez Feijóo, líder del Partido Popular, para el debate de investidura, tras las elecciones de noviembre en las que su partido obtuvo 132 de 350 bancas. Para ser elegido necesita el apoyo del partido Vox, que sumó 52 bancas y anunció que lo votará.",
+      "porque": "España es la cuarta economía de la zona del euro, y un gobierno con apoyo estable reduce la incertidumbre sobre su presupuesto y su deuda. Las diferencias entre ambos partidos en política exterior y en impuestos serán clave para ver cuánto dura ese acuerdo.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "España es el tercer productor mundial de carne de cerdo, detrás de China y EE.UU., y el primero de la Unión Europea, con el 24% de la producción del bloque.",
+        "fuente": "Ministerio de Agricultura, Pesca y Alimentación de España"
+      }
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "Indonesia fijó un cobro de 60% sobre las ganancias de mineras",
+      "texto": "El Ministerio de Finanzas de Indonesia impuso a algunas mineras un cobro del 60% de sus beneficios totales, que suman ganancias, impuestos y regalías. La bolsa de Yakarta cayó 1,4% tras el anuncio, mientras que los índices de energía y de minería bajaron 3,06% y 3,51%.",
+      "porque": "Indonesia es clave en el níquel que usan las baterías de autos eléctricos y en el carbón, y busca quedarse con una parte mayor de esa renta. Si el cobro reduce la inversión o la producción, puede subir el precio de esos minerales en el mundo.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Indonesia produjo 173 millones de toneladas de mineral de níquel en 2024 y sus reservas sumaban 5.913 millones de toneladas a fines de ese año.",
+        "fuente": "Ministerio de Energía y Recursos Minerales de Indonesia, vía CNBC Indonesia"
+      }
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Arabia Saudita eliminó el capital mínimo para abrir una corredora",
+      "texto": "El gabinete saudita aprobó quitar de la Ley del Mercado de Capitales el capital mínimo de 50 millones de riyales, la moneda saudita (US$13,31 millones), para las corredoras de bolsa. También dejó de exigirles una forma societaria fija: la Autoridad del Mercado de Capitales fijará las nuevas reglas.",
+      "porque": "Arabia Saudita busca depender menos del petróleo y atraer más inversión a su bolsa, abierta a todos los extranjeros desde febrero. Más corredoras implican más competencia y comisiones más bajas, lo que puede sumar flujos de dinero a la región.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "La bolsa de Arabia Saudita (Tadawul) es la más grande de Medio Oriente y la novena del mundo por valor de mercado de sus empresas.",
+        "fuente": "Saudi Exchange (Tadawul)"
+      }
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Nigeria presentó un presupuesto 2027 con un déficit de 4,95% del PIB",
+      "texto": "El presidente Bola Tinubu presentó un presupuesto de 69,38 billones de nairas, la moneda de Nigeria, con ingresos de 41,03 billones y un déficit de 4,95% del PIB. Supone un petróleo a US$74 por barril, una producción de 1,9 millones de barriles diarios y 19,50 billones para pagar deuda.",
+      "porque": "El pago de la deuda absorbe el 47,5% de los ingresos previstos, lo que deja menos recursos para salud, educación o salarios. Si el petróleo cae por debajo de US$74 o la producción no llega a la meta, Nigeria necesitará más deuda o recortes.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En junio de 2026, Nigeria produjo 1,56 millones de barriles diarios de petróleo crudo, su nivel más alto desde abril de 2020.",
+        "fuente": "Comisión Reguladora de la Producción Petrolera de Nigeria (NUPRC), vía ThisDay"
+      }
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "NextDC rechazó una propuesta de control de dos competidores",
+      "texto": "El operador australiano de centros de datos NextDC rechazó la propuesta de Goodman Group y Digital Realty, dueños del 19,9% de la empresa, para sumar sus directores al directorio y aportar activos a cambio de acciones. Dijo que les daba el control sin pagar una prima a los demás accionistas.",
+      "porque": "Los centros de datos son la infraestructura física de la inteligencia artificial, y quien los controla gana poder de negociación sobre su precio. La disputa muestra que la carrera por la IA se juega también en quién se queda con esos activos.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Australia tiene 162 centros de datos en operación, y se proyecta que consumirán el 6% de la electricidad de la red en 2030 y el 12% en 2050.",
+        "fuente": "Operador del Mercado Energético de Australia (AEMO)"
+      }
+    }
+  ]
+}
