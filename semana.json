@@ -12,8 +12,13 @@
       "dia": "MARTES 29",
       "titulo": "Suben las tasas de EE.UU. y el riesgo país pasa 800",
       "texto": "La tasa a 10 años de EE.UU. superó el 5%, Wall Street bajó y Google confirmó el robo de código de dos modelos de IA. El riesgo país subió a 803 puntos, mientras que Brasil pidió represalias comerciales contra la Unión Europea."
+    },
+    {
+      "dia": "MIÉRCOLES 30",
+      "titulo": "Minutas de la Reserva Federal y cierre del año local",
+      "texto": "Las minutas de la Reserva Federal de EE.UU. anticiparon más subas de tasas y Wall Street bajó por tercer día. En la última rueda local del año, el riesgo país cerró por encima de 800 puntos y el Merval perdió más del 24% en dólares en 2026."
     }
   ],
-  "falta": "• Miércoles 30: minutas de la Reserva Federal de EE.UU. y última rueda del año en Argentina.\n• Jueves 31: datos de la industria de China y del desempleo en EE.UU.",
+  "falta": "• Jueves 31: datos de la industria de China y del desempleo en EE.UU.",
   "noticias": []
 }

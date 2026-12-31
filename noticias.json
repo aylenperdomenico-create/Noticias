@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-29",
-  "titulo": "Lo que pasó el martes 29 de diciembre",
+  "fecha": "2026-12-30",
+  "titulo": "Lo que pasó el miércoles 30 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Wall Street volvió a bajar con la tasa a 10 años por encima del 5%",
-      "texto": "El S&P 500 cayó 0,34% hasta 7.393,40 puntos y el Nasdaq retrocedió 0,61%, con Micron en baja de más de 4% por dudas sobre los precios de la memoria y la competencia china. El rendimiento del bono del Tesoro a 10 años subió a 5,06% y el oro perdió más de 1,3% en el día.",
-      "porque": "Cuando el bono del Tesoro rinde más del 5%, las acciones de crecimiento y el oro pierden atractivo frente a una renta segura. El miércoles se publican las minutas de la Reserva Federal de EE.UU., que pueden mostrar si las tasas seguirán altas en 2027.",
+      "titulo": "Las minutas de la Reserva Federal anticipan más subas de tasas",
+      "texto": "Las minutas de la reunión de diciembre de la Reserva Federal de EE.UU., cuando subió la tasa 0,25 puntos porcentuales al rango del 4% al 4,25%, mostraron que casi todos sus miembros ven necesarias más subas. Wall Street bajó por tercer día: el S&P 500 cayó 0,84% y el Dow Jones, 0,98%.",
+      "porque": "Tasas más altas encarecen el crédito y vuelven más atractivos los bonos frente a las acciones, sobre todo las tecnológicas. Algunos miembros no descartan subas mayores a 0,25 puntos si la inflación, que llegó al 3,8% en noviembre, no baja.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El dólar sube por las tasas y el oro va a su peor año desde 2013",
+      "texto": "El índice del dólar, que lo compara con seis monedas fuertes, subió 0,13% hasta 106,92 puntos y acumula una suba anual de más del 8%, mientras que el euro pierde más del 9,5% en 2026. El oro, en cambio, cotiza debajo de US$3.550 la onza y va camino a su peor año desde 2013.",
+      "porque": "La expectativa de más subas de tasas en EE.UU. atrae capitales hacia activos en dólares y le quita atractivo al oro, que no paga interés. Un dólar fuerte suele presionar a la baja los precios de las materias primas y las monedas de los países emergentes.",
       "bloque": "principal"
     },
     {
       "etiqueta": "EMPRESAS",
-      "titulo": "Google confirmó el robo del código de dos modelos de IA Gemini",
-      "texto": "Google informó que un atacante usó una credencial de un empleado para entrar a un entorno de pruebas en la nube y llevarse código de los modelos de inteligencia artificial Gemini 4 Hydrogen y Gemini 4 Carbon. Dijo que no hubo acceso a datos de clientes, mientras que las acciones de Alphabet llegaron a caer más de 1,5%.",
-      "porque": "Los modelos de IA son uno de los activos más valiosos de las tecnológicas por las grandes inversiones que requieren. Una filtración puede restarles ventaja frente a la competencia y sumar costos de seguridad, algo que el mercado incorpora al precio.",
-      "bloque": "principal"
-    },
-    {
-      "etiqueta": "GEOPOLÍTICA",
-      "titulo": "Nuevos ataques a petroleros en Ormuz no lograron sostener al crudo",
-      "texto": "Nuevos ataques alcanzaron a petroleros cerca de Omán y de Irak, y un marino indio murió en un ataque con drones. El Brent llegó a subir más de 1%, pero bajó a menos de US$90, mientras que la reserva estratégica de crudo de EE.UU. cayó a 255,7 millones de barriles, su mínimo desde 1982.",
-      "porque": "Por el estrecho de Ormuz pasa una parte clave del petróleo mundial y cada ataque suma una prima de riesgo al precio. Esta vez pesaron más el dólar firme y la baja operatoria de fin de año, aunque la reserva baja de EE.UU. deja menos margen ante cortes.",
+      "titulo": "Las acciones de ciberseguridad subieron tras el robo a Google",
+      "texto": "CrowdStrike llegó a subir más del 5% y Rubrik, más del 8%, con alzas también en Okta, Zscaler y Palo Alto Networks, luego de conocerse que el FBI (la policía federal de EE.UU.) investiga el robo de código de dos modelos de IA de Google. Nvidia y Meta, en cambio, cayeron más del 2%.",
+      "porque": "Los ataques que usan inteligencia artificial hacen prever que empresas y gobiernos gastarán más en protegerse, lo que mejora las perspectivas de ventas del sector. A la vez, suman dudas sobre el costo de cuidar los modelos de IA de las grandes tecnológicas.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país superó los 800 puntos y bajaron bonos y acciones",
-      "texto": "El riesgo país subió a 803 puntos, desde 795 el lunes, con bajas en los bonos en dólares y una segunda caída seguida del Merval. El Banco Central de la República Argentina no compró dólares por tercera rueda seguida y las reservas brutas cerraron en US$52.775 millones.",
-      "porque": "Con la tasa del Tesoro de EE.UU. por encima del 5%, los inversores exigen más rendimiento a la deuda de países emergentes. Si el Banco Central no suma dólares, hay menos colchón para los vencimientos de enero, y eso se refleja en el precio de los bonos.",
+      "titulo": "El riesgo país terminó 2026 arriba de 800 puntos y bajó el Merval",
+      "texto": "En la última rueda del año, el riesgo país quedó por encima de 800 puntos, con una suba anual de más del 40%, y el Merval cerró 2026 con una caída de más del 24% en dólares. El dólar mayorista terminó en $1.630, mientras que el Banco Central de la República Argentina no compró divisas por cuarta rueda seguida.",
+      "porque": "Un riesgo país más alto encarece el financiamiento de Argentina y de sus empresas en el exterior, en un año que tuvo un mínimo de 402 puntos en julio. El mercado local vuelve a operar el 4 de enero, pero los ADRs cotizan el jueves en Wall Street.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "Brasil pidió represalias comerciales contra la Unión Europea",
-      "texto": "El gobierno de Brasil activó su Ley de Reciprocidad Económica para pedir medidas provisorias contra la Unión Europea, que mantiene desde septiembre restricciones al pollo y la miel brasileños. El bloque cita controles sobre antibióticos en el ganado, pese a una auditoría favorable a Brasil.",
-      "porque": "Las normas sanitarias pueden funcionar como barreras comerciales, y Brasil busca defender sus exportaciones agrícolas antes de que avance el acuerdo Mercosur-Unión Europea. Una disputa abierta podría demorar ese acuerdo, que también afecta a Argentina.",
+      "titulo": "El Niño dejó 40.000 hectáreas de cultivos perdidas en Ecuador",
+      "texto": "Las lluvias e inundaciones de El Niño, el calentamiento del Pacífico que altera el clima, causaron 111 muertes, afectaron a 384.967 personas y arruinaron 40.000 hectáreas en la costa de Ecuador. Los exportadores de cacao prevén que su producción de 2027 caiga entre el 23% y el 24%.",
+      "porque": "Ecuador es uno de los principales exportadores de cacao, por lo que una menor cosecha puede subir los precios internacionales y reducir el ingreso de dólares a una economía que usa esa moneda. Los productores de maíz piden importar para cubrir el faltante.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Brasil es el mayor exportador de carne de pollo del mundo: en 2025 vendió 5,32 millones de toneladas al exterior, por US$9.800 millones.",
-        "fuente": "Associação Brasileira de Proteína Animal (ABPA)"
+        "texto": "Ecuador es el mayor exportador de banano del mundo, con el 26% de las ventas globales; lo siguen Filipinas y Costa Rica, con el 9% cada uno.",
+        "fuente": "Revista Vistazo (Ecuador), con datos del Banco Central del Ecuador"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "El rey de España propuso a Feijóo como candidato a gobernar",
-      "texto": "El rey Felipe VI propuso a Alberto Núñez Feijóo, líder del Partido Popular, para el debate de investidura, tras las elecciones de noviembre en las que su partido obtuvo 132 de 350 bancas. Para ser elegido necesita el apoyo del partido Vox, que sumó 52 bancas y anunció que lo votará.",
-      "porque": "España es la cuarta economía de la zona del euro, y un gobierno con apoyo estable reduce la incertidumbre sobre su presupuesto y su deuda. Las diferencias entre ambos partidos en política exterior y en impuestos serán clave para ver cuánto dura ese acuerdo.",
+      "titulo": "Rusia atacó la red eléctrica de Ucrania antes de una tregua",
+      "texto": "Antes de una tregua de 48 horas impulsada por EE.UU., Rusia lanzó 55 misiles y 350 drones contra Ucrania, según Kiev, y más de 420.000 familias quedaron sin luz. En Kryvyi Rih, centro minero del hierro, 332 mineros fueron evacuados tras un apagón, mientras que un ataque ucraniano dejó dos muertos en Briansk, en Rusia.",
+      "porque": "Los ataques a la energía buscan debilitar la economía y la producción del rival, y las treguas cortas reflejan la presión de EE.UU. por un acuerdo. Ucrania exporta mineral de hierro, por lo que los cortes pueden afectar la oferta para el acero.",
       "bloque": "mundo",
       "dato": {
-        "texto": "España es el tercer productor mundial de carne de cerdo, detrás de China y EE.UU., y el primero de la Unión Europea, con el 24% de la producción del bloque.",
-        "fuente": "Ministerio de Agricultura, Pesca y Alimentación de España"
+        "texto": "Ucrania exportó 30,99 millones de toneladas de mineral de hierro en 2025, y más de la mitad fue a China; Eslovaquia y Polonia le siguieron como destinos.",
+        "fuente": "GMK Center (Ucrania), con datos del Servicio Estatal de Aduanas de Ucrania"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "Indonesia fijó un cobro de 60% sobre las ganancias de mineras",
-      "texto": "El Ministerio de Finanzas de Indonesia impuso a algunas mineras un cobro del 60% de sus beneficios totales, que suman ganancias, impuestos y regalías. La bolsa de Yakarta cayó 1,4% tras el anuncio, mientras que los índices de energía y de minería bajaron 3,06% y 3,51%.",
-      "porque": "Indonesia es clave en el níquel que usan las baterías de autos eléctricos y en el carbón, y busca quedarse con una parte mayor de esa renta. Si el cobro reduce la inversión o la producción, puede subir el precio de esos minerales en el mundo.",
+      "titulo": "La bolsa de Tokio cerró 2026 con una suba anual del 21,3%",
+      "texto": "El índice Nikkei de la bolsa de Tokio cerró la última rueda del año en 61.060,46 puntos, con una suba anual del 21,3%, tras un 2025 en el que había ganado el 26,2%. El año tuvo un máximo de 72.366,34 puntos en junio y bajas posteriores por dudas sobre la rentabilidad de la IA.",
+      "porque": "Japón es una pieza clave en la cadena de los chips, por lo que su bolsa refleja el entusiasmo y las dudas sobre la IA. Su moneda, el yen, débil a 162,5 por dólar, ayuda a sus exportadores, pero encarece la energía y los alimentos que importa.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Indonesia produjo 173 millones de toneladas de mineral de níquel en 2024 y sus reservas sumaban 5.913 millones de toneladas a fines de ese año.",
-        "fuente": "Ministerio de Energía y Recursos Minerales de Indonesia, vía CNBC Indonesia"
+        "texto": "El índice Nikkei se calcula desde septiembre de 1950, cuando la Bolsa de Tokio empezó a publicar un promedio de precios de sus acciones.",
+        "fuente": "Nikkei Inc. (Japón)"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Arabia Saudita eliminó el capital mínimo para abrir una corredora",
-      "texto": "El gabinete saudita aprobó quitar de la Ley del Mercado de Capitales el capital mínimo de 50 millones de riyales, la moneda saudita (US$13,31 millones), para las corredoras de bolsa. También dejó de exigirles una forma societaria fija: la Autoridad del Mercado de Capitales fijará las nuevas reglas.",
-      "porque": "Arabia Saudita busca depender menos del petróleo y atraer más inversión a su bolsa, abierta a todos los extranjeros desde febrero. Más corredoras implican más competencia y comisiones más bajas, lo que puede sumar flujos de dinero a la región.",
+      "titulo": "Los hutíes dicen haber atacado sitios de energía en Arabia Saudita",
+      "texto": "Los hutíes, el movimiento armado que controla parte de Yemen, afirmaron haber atacado instalaciones energéticas en Jazán, Najrán y cerca de Yanbu, y pidieron evacuar siete puertos sauditas del mar Rojo. Arabia Saudita no confirmó los ataques, mientras que un buque fue alcanzado en la refinería de Jazán, sin heridos.",
+      "porque": "Los hutíes dicen responder a ataques sauditas como el de Moca, donde según su gobierno murieron 37 personas, mientras que la coalición saudita sostiene que atacó objetivos militares. El riesgo en el mar Rojo puede encarecer los fletes y seguros del crudo.",
       "bloque": "mundo",
       "dato": {
-        "texto": "La bolsa de Arabia Saudita (Tadawul) es la más grande de Medio Oriente y la novena del mundo por valor de mercado de sus empresas.",
-        "fuente": "Saudi Exchange (Tadawul)"
+        "texto": "Arabia Saudita llegó en 2026 a bombear 7 millones de barriles diarios por su oleoducto Este-Oeste, y sus exportaciones de crudo desde Yanbu alcanzaron 5 millones.",
+        "fuente": "Saudi Gazette (Arabia Saudita)"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Nigeria presentó un presupuesto 2027 con un déficit de 4,95% del PIB",
-      "texto": "El presidente Bola Tinubu presentó un presupuesto de 69,38 billones de nairas, la moneda de Nigeria, con ingresos de 41,03 billones y un déficit de 4,95% del PIB. Supone un petróleo a US$74 por barril, una producción de 1,9 millones de barriles diarios y 19,50 billones para pagar deuda.",
-      "porque": "El pago de la deuda absorbe el 47,5% de los ingresos previstos, lo que deja menos recursos para salud, educación o salarios. Si el petróleo cae por debajo de US$74 o la producción no llega a la meta, Nigeria necesitará más deuda o recortes.",
+      "titulo": "Somalia advirtió por el plan de EE.UU. de prohibir las remesas",
+      "texto": "El Banco Central de Somalia advirtió que prohibir las remesas desde EE.UU., como anunció Donald Trump, puede desviar el dinero hacia canales informales más difíciles de controlar. En 2025 el país recibió US$3.130 millones en remesas, el 24% de su PIB, según el banco central.",
+      "porque": "Trump vinculó esos envíos con grupos armados sin presentar pruebas, mientras que Somalia y la IGAD (bloque regional de África oriental) piden proteger los canales legales. Para muchas familias, en un país con hambre extendida, las remesas son un sostén clave.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En junio de 2026, Nigeria produjo 1,56 millones de barriles diarios de petróleo crudo, su nivel más alto desde abril de 2020.",
-        "fuente": "Comisión Reguladora de la Producción Petrolera de Nigeria (NUPRC), vía ThisDay"
+        "texto": "Somalia tiene la costa nacional más larga de África, con más de 3.000 kilómetros, y desde marzo de 2024 integra la Comunidad de África Oriental.",
+        "fuente": "Comunidad de África Oriental"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "NextDC rechazó una propuesta de control de dos competidores",
-      "texto": "El operador australiano de centros de datos NextDC rechazó la propuesta de Goodman Group y Digital Realty, dueños del 19,9% de la empresa, para sumar sus directores al directorio y aportar activos a cambio de acciones. Dijo que les daba el control sin pagar una prima a los demás accionistas.",
-      "porque": "Los centros de datos son la infraestructura física de la inteligencia artificial, y quien los controla gana poder de negociación sobre su precio. La disputa muestra que la carrera por la IA se juega también en quién se queda con esos activos.",
+      "titulo": "El dólar neozelandés se encamina a perder el 7% en 2026",
+      "texto": "La moneda de Nueva Zelanda, el dólar neozelandés, bajó 0,1% frente al dólar estadounidense y va camino a una caída anual del 7%, tras tocar el 17 de diciembre su nivel más bajo desde 2009. En diciembre, el banco central del país subió su tasa al 3%, la tercera suba del año.",
+      "porque": "Con tasas en EE.UU. más altas que en Nueva Zelanda, los capitales prefieren el dólar estadounidense; además, la economía crece poco y aún no hay acuerdo para formar gobierno. Una moneda débil favorece a los exportadores de lácteos, pero encarece lo importado.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Australia tiene 162 centros de datos en operación, y se proyecta que consumirán el 6% de la electricidad de la red en 2030 y el 12% en 2050.",
-        "fuente": "Operador del Mercado Energético de Australia (AEMO)"
+        "texto": "En 2025 las exportaciones de Nueva Zelanda superaron por primera vez los 80.000 millones de dólares neozelandeses, con la leche en polvo, la manteca y el queso a la cabeza.",
+        "fuente": "Stats NZ, el instituto de estadística de Nueva Zelanda"
       }
     }
   ]

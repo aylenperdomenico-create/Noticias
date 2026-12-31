@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-30",
+  "titulo": "Lo que pasó el miércoles 30 de diciembre",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Las minutas de la Reserva Federal anticipan más subas de tasas",
+      "texto": "Las minutas de la reunión de diciembre de la Reserva Federal de EE.UU., cuando subió la tasa 0,25 puntos porcentuales al rango del 4% al 4,25%, mostraron que casi todos sus miembros ven necesarias más subas. Wall Street bajó por tercer día: el S&P 500 cayó 0,84% y el Dow Jones, 0,98%.",
+      "porque": "Tasas más altas encarecen el crédito y vuelven más atractivos los bonos frente a las acciones, sobre todo las tecnológicas. Algunos miembros no descartan subas mayores a 0,25 puntos si la inflación, que llegó al 3,8% en noviembre, no baja.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "MUNDO",
+      "titulo": "El dólar sube por las tasas y el oro va a su peor año desde 2013",
+      "texto": "El índice del dólar, que lo compara con seis monedas fuertes, subió 0,13% hasta 106,92 puntos y acumula una suba anual de más del 8%, mientras que el euro pierde más del 9,5% en 2026. El oro, en cambio, cotiza debajo de US$3.550 la onza y va camino a su peor año desde 2013.",
+      "porque": "La expectativa de más subas de tasas en EE.UU. atrae capitales hacia activos en dólares y le quita atractivo al oro, que no paga interés. Un dólar fuerte suele presionar a la baja los precios de las materias primas y las monedas de los países emergentes.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "Las acciones de ciberseguridad subieron tras el robo a Google",
+      "texto": "CrowdStrike llegó a subir más del 5% y Rubrik, más del 8%, con alzas también en Okta, Zscaler y Palo Alto Networks, luego de conocerse que el FBI (la policía federal de EE.UU.) investiga el robo de código de dos modelos de IA de Google. Nvidia y Meta, en cambio, cayeron más del 2%.",
+      "porque": "Los ataques que usan inteligencia artificial hacen prever que empresas y gobiernos gastarán más en protegerse, lo que mejora las perspectivas de ventas del sector. A la vez, suman dudas sobre el costo de cuidar los modelos de IA de las grandes tecnológicas.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país terminó 2026 arriba de 800 puntos y bajó el Merval",
+      "texto": "En la última rueda del año, el riesgo país quedó por encima de 800 puntos, con una suba anual de más del 40%, y el Merval cerró 2026 con una caída de más del 24% en dólares. El dólar mayorista terminó en $1.630, mientras que el Banco Central de la República Argentina no compró divisas por cuarta rueda seguida.",
+      "porque": "Un riesgo país más alto encarece el financiamiento de Argentina y de sus empresas en el exterior, en un año que tuvo un mínimo de 402 puntos en julio. El mercado local vuelve a operar el 4 de enero, pero los ADRs cotizan el jueves en Wall Street.",
+      "bloque": "principal"
+    },
+    {
+      "etiqueta": "AMÉRICA",
+      "titulo": "El Niño dejó 40.000 hectáreas de cultivos perdidas en Ecuador",
+      "texto": "Las lluvias e inundaciones de El Niño, el calentamiento del Pacífico que altera el clima, causaron 111 muertes, afectaron a 384.967 personas y arruinaron 40.000 hectáreas en la costa de Ecuador. Los exportadores de cacao prevén que su producción de 2027 caiga entre el 23% y el 24%.",
+      "porque": "Ecuador es uno de los principales exportadores de cacao, por lo que una menor cosecha puede subir los precios internacionales y reducir el ingreso de dólares a una economía que usa esa moneda. Los productores de maíz piden importar para cubrir el faltante.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Ecuador es el mayor exportador de banano del mundo, con el 26% de las ventas globales; lo siguen Filipinas y Costa Rica, con el 9% cada uno.",
+        "fuente": "Revista Vistazo (Ecuador), con datos del Banco Central del Ecuador"
+      }
+    },
+    {
+      "etiqueta": "EUROPA",
+      "titulo": "Rusia atacó la red eléctrica de Ucrania antes de una tregua",
+      "texto": "Antes de una tregua de 48 horas impulsada por EE.UU., Rusia lanzó 55 misiles y 350 drones contra Ucrania, según Kiev, y más de 420.000 familias quedaron sin luz. En Kryvyi Rih, centro minero del hierro, 332 mineros fueron evacuados tras un apagón, mientras que un ataque ucraniano dejó dos muertos en Briansk, en Rusia.",
+      "porque": "Los ataques a la energía buscan debilitar la economía y la producción del rival, y las treguas cortas reflejan la presión de EE.UU. por un acuerdo. Ucrania exporta mineral de hierro, por lo que los cortes pueden afectar la oferta para el acero.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Ucrania exportó 30,99 millones de toneladas de mineral de hierro en 2025, y más de la mitad fue a China; Eslovaquia y Polonia le siguieron como destinos.",
+        "fuente": "GMK Center (Ucrania), con datos del Servicio Estatal de Aduanas de Ucrania"
+      }
+    },
+    {
+      "etiqueta": "ASIA",
+      "titulo": "La bolsa de Tokio cerró 2026 con una suba anual del 21,3%",
+      "texto": "El índice Nikkei de la bolsa de Tokio cerró la última rueda del año en 61.060,46 puntos, con una suba anual del 21,3%, tras un 2025 en el que había ganado el 26,2%. El año tuvo un máximo de 72.366,34 puntos en junio y bajas posteriores por dudas sobre la rentabilidad de la IA.",
+      "porque": "Japón es una pieza clave en la cadena de los chips, por lo que su bolsa refleja el entusiasmo y las dudas sobre la IA. Su moneda, el yen, débil a 162,5 por dólar, ayuda a sus exportadores, pero encarece la energía y los alimentos que importa.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "El índice Nikkei se calcula desde septiembre de 1950, cuando la Bolsa de Tokio empezó a publicar un promedio de precios de sus acciones.",
+        "fuente": "Nikkei Inc. (Japón)"
+      }
+    },
+    {
+      "etiqueta": "MEDIO ORIENTE",
+      "titulo": "Los hutíes dicen haber atacado sitios de energía en Arabia Saudita",
+      "texto": "Los hutíes, el movimiento armado que controla parte de Yemen, afirmaron haber atacado instalaciones energéticas en Jazán, Najrán y cerca de Yanbu, y pidieron evacuar siete puertos sauditas del mar Rojo. Arabia Saudita no confirmó los ataques, mientras que un buque fue alcanzado en la refinería de Jazán, sin heridos.",
+      "porque": "Los hutíes dicen responder a ataques sauditas como el de Moca, donde según su gobierno murieron 37 personas, mientras que la coalición saudita sostiene que atacó objetivos militares. El riesgo en el mar Rojo puede encarecer los fletes y seguros del crudo.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Arabia Saudita llegó en 2026 a bombear 7 millones de barriles diarios por su oleoducto Este-Oeste, y sus exportaciones de crudo desde Yanbu alcanzaron 5 millones.",
+        "fuente": "Saudi Gazette (Arabia Saudita)"
+      }
+    },
+    {
+      "etiqueta": "ÁFRICA",
+      "titulo": "Somalia advirtió por el plan de EE.UU. de prohibir las remesas",
+      "texto": "El Banco Central de Somalia advirtió que prohibir las remesas desde EE.UU., como anunció Donald Trump, puede desviar el dinero hacia canales informales más difíciles de controlar. En 2025 el país recibió US$3.130 millones en remesas, el 24% de su PIB, según el banco central.",
+      "porque": "Trump vinculó esos envíos con grupos armados sin presentar pruebas, mientras que Somalia y la IGAD (bloque regional de África oriental) piden proteger los canales legales. Para muchas familias, en un país con hambre extendida, las remesas son un sostén clave.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "Somalia tiene la costa nacional más larga de África, con más de 3.000 kilómetros, y desde marzo de 2024 integra la Comunidad de África Oriental.",
+        "fuente": "Comunidad de África Oriental"
+      }
+    },
+    {
+      "etiqueta": "OCEANÍA",
+      "titulo": "El dólar neozelandés se encamina a perder el 7% en 2026",
+      "texto": "La moneda de Nueva Zelanda, el dólar neozelandés, bajó 0,1% frente al dólar estadounidense y va camino a una caída anual del 7%, tras tocar el 17 de diciembre su nivel más bajo desde 2009. En diciembre, el banco central del país subió su tasa al 3%, la tercera suba del año.",
+      "porque": "Con tasas en EE.UU. más altas que en Nueva Zelanda, los capitales prefieren el dólar estadounidense; además, la economía crece poco y aún no hay acuerdo para formar gobierno. Una moneda débil favorece a los exportadores de lácteos, pero encarece lo importado.",
+      "bloque": "mundo",
+      "dato": {
+        "texto": "En 2025 las exportaciones de Nueva Zelanda superaron por primera vez los 80.000 millones de dólares neozelandeses, con la leche en polvo, la manteca y el queso a la cabeza.",
+        "fuente": "Stats NZ, el instituto de estadística de Nueva Zelanda"
+      }
+    }
+  ]
+}
