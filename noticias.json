@@ -1,99 +1,99 @@
 {
-  "fecha": "2026-12-30",
-  "titulo": "Lo que pasó el miércoles 30 de diciembre",
+  "fecha": "2026-12-31",
+  "titulo": "Lo que pasó el jueves 31 de diciembre",
   "noticias": [
     {
       "etiqueta": "MERCADOS",
-      "titulo": "Las minutas de la Reserva Federal anticipan más subas de tasas",
-      "texto": "Las minutas de la reunión de diciembre de la Reserva Federal de EE.UU., cuando subió la tasa 0,25 puntos porcentuales al rango del 4% al 4,25%, mostraron que casi todos sus miembros ven necesarias más subas. Wall Street bajó por tercer día: el S&P 500 cayó 0,84% y el Dow Jones, 0,98%.",
-      "porque": "Tasas más altas encarecen el crédito y vuelven más atractivos los bonos frente a las acciones, sobre todo las tecnológicas. Algunos miembros no descartan subas mayores a 0,25 puntos si la inflación, que llegó al 3,8% en noviembre, no baja.",
+      "titulo": "Wall Street cerró 2026 con subas, aunque bajó en el último día",
+      "texto": "El S&P 500 bajó 0,90% en la última rueda del año y sumó cuatro días en baja, pero terminó 2026 con una suba del 6,1%, su menor avance anual desde 2022. El Nasdaq ganó 5,3% en el año y el Dow Jones, 3%, mientras que los pedidos de subsidio por desempleo fueron 188.000.",
+      "porque": "Un mercado laboral firme le da margen a la Reserva Federal de EE.UU. para seguir subiendo tasas, lo que presiona a las acciones. La tasa del bono a 10 años subió más de 1 punto porcentual en 2026 y encareció el crédito para empresas y países como Argentina.",
       "bloque": "principal"
     },
     {
-      "etiqueta": "MUNDO",
-      "titulo": "El dólar sube por las tasas y el oro va a su peor año desde 2013",
-      "texto": "El índice del dólar, que lo compara con seis monedas fuertes, subió 0,13% hasta 106,92 puntos y acumula una suba anual de más del 8%, mientras que el euro pierde más del 9,5% en 2026. El oro, en cambio, cotiza debajo de US$3.550 la onza y va camino a su peor año desde 2013.",
-      "porque": "La expectativa de más subas de tasas en EE.UU. atrae capitales hacia activos en dólares y le quita atractivo al oro, que no paga interés. Un dólar fuerte suele presionar a la baja los precios de las materias primas y las monedas de los países emergentes.",
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El petróleo subió ante la posibilidad de nuevos ataques a Irán",
+      "texto": "Según The New York Times y Axios, Trump evalúa nuevos ataques contra Irán, mientras que las Fuerzas Armadas iraníes informaron que 13 petroleros chocaron con minas cerca del estrecho de Ormuz en dos días. El WTI subió 5,91% a US$80,87 y el Brent cerró el año en US$90,09.",
+      "porque": "Por el estrecho de Ormuz pasa la quinta parte del petróleo mundial, así que cualquier riesgo allí encarece la energía. El Brent subió más del 47% en 2026: eso alimenta la inflación global, aunque mejora los ingresos por exportaciones de Vaca Muerta.",
       "bloque": "principal"
     },
     {
       "etiqueta": "EMPRESAS",
-      "titulo": "Las acciones de ciberseguridad subieron tras el robo a Google",
-      "texto": "CrowdStrike llegó a subir más del 5% y Rubrik, más del 8%, con alzas también en Okta, Zscaler y Palo Alto Networks, luego de conocerse que el FBI (la policía federal de EE.UU.) investiga el robo de código de dos modelos de IA de Google. Nvidia y Meta, en cambio, cayeron más del 2%.",
-      "porque": "Los ataques que usan inteligencia artificial hacen prever que empresas y gobiernos gastarán más en protegerse, lo que mejora las perspectivas de ventas del sector. A la vez, suman dudas sobre el costo de cuidar los modelos de IA de las grandes tecnológicas.",
+      "titulo": "Arancel de EE.UU. al cobre refinado: el metal subió 9,68%",
+      "texto": "Trump firmó un arancel del 15% a las importaciones de cobre refinado que rige desde el 1 de enero y subirá al 30% en 2028. Los futuros del cobre en EE.UU. subieron 9,68% a US$6,01 por libra, mientras que también subieron las acciones de mineras como Freeport-McMoRan y Southern Copper.",
+      "porque": "El arancel encarece el cobre dentro de EE.UU. y favorece a quienes lo producen allí, pero afecta a exportadores como Chile, su principal proveedor. Para Argentina, con proyectos en San Juan y Catamarca, un precio alto vuelve más atractivas esas inversiones.",
       "bloque": "principal"
     },
     {
       "etiqueta": "ARGENTINA",
-      "titulo": "El riesgo país terminó 2026 arriba de 800 puntos y bajó el Merval",
-      "texto": "En la última rueda del año, el riesgo país quedó por encima de 800 puntos, con una suba anual de más del 40%, y el Merval cerró 2026 con una caída de más del 24% en dólares. El dólar mayorista terminó en $1.630, mientras que el Banco Central de la República Argentina no compró divisas por cuarta rueda seguida.",
-      "porque": "Un riesgo país más alto encarece el financiamiento de Argentina y de sus empresas en el exterior, en un año que tuvo un mínimo de 402 puntos en julio. El mercado local vuelve a operar el 4 de enero, pero los ADRs cotizan el jueves en Wall Street.",
+      "titulo": "El Banco Central compró US$17.148 millones en 2026",
+      "texto": "El Banco Central de la República Argentina cerró 2026 con compras de divisas por US$17.148 millones, su segundo mejor registro desde 2003, detrás de 2024. Las reservas brutas terminaron en US$50.359 millones, tras bajar US$2.416 millones el último día por ajustes de fin de año de los bancos.",
+      "porque": "Más reservas mejoran la capacidad de pago del país antes de los vencimientos de los bonos Bonares y Globales del 9 de enero. Aun así, el riesgo país terminó el año por encima de 800 puntos: los inversores todavía piden una prima alta para prestarle al país.",
       "bloque": "principal"
     },
     {
       "etiqueta": "AMÉRICA",
-      "titulo": "El Niño dejó 40.000 hectáreas de cultivos perdidas en Ecuador",
-      "texto": "Las lluvias e inundaciones de El Niño, el calentamiento del Pacífico que altera el clima, causaron 111 muertes, afectaron a 384.967 personas y arruinaron 40.000 hectáreas en la costa de Ecuador. Los exportadores de cacao prevén que su producción de 2027 caiga entre el 23% y el 24%.",
-      "porque": "Ecuador es uno de los principales exportadores de cacao, por lo que una menor cosecha puede subir los precios internacionales y reducir el ingreso de dólares a una economía que usa esa moneda. Los productores de maíz piden importar para cubrir el faltante.",
+      "titulo": "El peso mexicano cerró 2026 por encima de los 20 por dólar",
+      "texto": "La moneda de México, el peso, terminó el año por encima de los 20 pesos por dólar y perdió más del 10% en 2026, según datos del Banco de México. La caída se concentró en los últimos cuatro meses: el 4 de septiembre había llegado a 16,89 pesos por dólar, su mejor nivel del año.",
+      "porque": "La diferencia de tasas con EE.UU. se achicó a 2 puntos porcentuales y el dólar se fortaleció en el mundo, lo que redujo el atractivo de invertir en pesos. Un peso más débil abarata lo que México vende a EE.UU. y encarece lo que compra afuera.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Ecuador es el mayor exportador de banano del mundo, con el 26% de las ventas globales; lo siguen Filipinas y Costa Rica, con el 9% cada uno.",
-        "fuente": "Revista Vistazo (Ecuador), con datos del Banco Central del Ecuador"
+        "texto": "México recibió US$61.791 millones en remesas en 2025, una de sus principales fuentes de dólares, aunque fueron 4,6% menos que el año anterior.",
+        "fuente": "Banco de México"
       }
     },
     {
       "etiqueta": "EUROPA",
-      "titulo": "Rusia atacó la red eléctrica de Ucrania antes de una tregua",
-      "texto": "Antes de una tregua de 48 horas impulsada por EE.UU., Rusia lanzó 55 misiles y 350 drones contra Ucrania, según Kiev, y más de 420.000 familias quedaron sin luz. En Kryvyi Rih, centro minero del hierro, 332 mineros fueron evacuados tras un apagón, mientras que un ataque ucraniano dejó dos muertos en Briansk, en Rusia.",
-      "porque": "Los ataques a la energía buscan debilitar la economía y la producción del rival, y las treguas cortas reflejan la presión de EE.UU. por un acuerdo. Ucrania exporta mineral de hierro, por lo que los cortes pueden afectar la oferta para el acero.",
+      "titulo": "Ucrania y Rusia intercambiaron prisioneros durante la tregua",
+      "texto": "Ucrania y Rusia intercambiaron 350 prisioneros de guerra cada uno, en la cuarta etapa del mayor canje desde 2022, con mediación de EE.UU. La tregua de Año Nuevo rige hasta el 1 de enero: según Euronews parecía sostenerse, mientras que el Kyiv Independent informó violaciones rusas.",
+      "porque": "Los canjes humanitarios generan una confianza mínima entre las partes, en medio de negociaciones de paz impulsadas por EE.UU. Un avance hacia la paz podría bajar el costo de la energía y del trigo en Europa y sumar competencia al agro argentino.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Ucrania exportó 30,99 millones de toneladas de mineral de hierro en 2025, y más de la mitad fue a China; Eslovaquia y Polonia le siguieron como destinos.",
-        "fuente": "GMK Center (Ucrania), con datos del Servicio Estatal de Aduanas de Ucrania"
+        "texto": "Según la primera ministra de Ucrania, Yulia Svyrydenko, su país provee el 46% de las exportaciones mundiales de aceite de girasol.",
+        "fuente": "UkrAgroConsult"
       }
     },
     {
       "etiqueta": "ASIA",
-      "titulo": "La bolsa de Tokio cerró 2026 con una suba anual del 21,3%",
-      "texto": "El índice Nikkei de la bolsa de Tokio cerró la última rueda del año en 61.060,46 puntos, con una suba anual del 21,3%, tras un 2025 en el que había ganado el 26,2%. El año tuvo un máximo de 72.366,34 puntos en junio y bajas posteriores por dudas sobre la rentabilidad de la IA.",
-      "porque": "Japón es una pieza clave en la cadena de los chips, por lo que su bolsa refleja el entusiasmo y las dudas sobre la IA. Su moneda, el yen, débil a 162,5 por dólar, ayuda a sus exportadores, pero encarece la energía y los alimentos que importa.",
+      "titulo": "La industria de China se contrajo por tercer mes consecutivo",
+      "texto": "El índice de gerentes de compras (PMI, un indicador que anticipa la actividad) de la industria china marcó 49,5 en diciembre, debajo de 50, el límite entre expansión y contracción. Los servicios subieron a 50,2, mientras que los pedidos de exportación bajaron a 48,5.",
+      "porque": "La demanda externa débil y las tensiones comerciales con EE.UU. frenan a las fábricas chinas, y Pekín responde con subsidios y bonos especiales. Una China más lenta compra menos materias primas, como la soja y el litio que exporta Argentina.",
       "bloque": "mundo",
       "dato": {
-        "texto": "El índice Nikkei se calcula desde septiembre de 1950, cuando la Bolsa de Tokio empezó a publicar un promedio de precios de sus acciones.",
-        "fuente": "Nikkei Inc. (Japón)"
+        "texto": "China es el país con la mayor industria manufacturera del mundo por tamaño desde hace 15 años consecutivos, según su gobierno.",
+        "fuente": "Ministerio de Industria y Tecnología de la Información de China"
       }
     },
     {
       "etiqueta": "MEDIO ORIENTE",
-      "titulo": "Los hutíes dicen haber atacado sitios de energía en Arabia Saudita",
-      "texto": "Los hutíes, el movimiento armado que controla parte de Yemen, afirmaron haber atacado instalaciones energéticas en Jazán, Najrán y cerca de Yanbu, y pidieron evacuar siete puertos sauditas del mar Rojo. Arabia Saudita no confirmó los ataques, mientras que un buque fue alcanzado en la refinería de Jazán, sin heridos.",
-      "porque": "Los hutíes dicen responder a ataques sauditas como el de Moca, donde según su gobierno murieron 37 personas, mientras que la coalición saudita sostiene que atacó objetivos militares. El riesgo en el mar Rojo puede encarecer los fletes y seguros del crudo.",
+      "titulo": "Termina el mandato de la fuerza de paz de la ONU en el Líbano",
+      "texto": "Este jueves vence el mandato de la FINUL (Fuerza Interina de las Naciones Unidas en el Líbano), presente en el sur del país desde 1978 con soldados de 45 países. Su retiro será gradual a lo largo de 2027, mientras que tropas israelíes siguen dentro del sur libanés.",
+      "porque": "Según diplomáticos citados por Reuters, el Líbano buscó extender la misión sin superar la oposición de EE.UU. e Israel; la ONU advierte un riesgo de vacío de seguridad. En un país en crisis económica, la salida también afecta empleos locales y rutas de ayuda.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Arabia Saudita llegó en 2026 a bombear 7 millones de barriles diarios por su oleoducto Este-Oeste, y sus exportaciones de crudo desde Yanbu alcanzaron 5 millones.",
-        "fuente": "Saudi Gazette (Arabia Saudita)"
+        "texto": "El Líbano recibió US$5.800 millones en remesas en 2024, el equivalente al 17,7% de su producto bruto, una de las proporciones más altas del mundo.",
+        "fuente": "L'Orient Today"
       }
     },
     {
       "etiqueta": "ÁFRICA",
-      "titulo": "Somalia advirtió por el plan de EE.UU. de prohibir las remesas",
-      "texto": "El Banco Central de Somalia advirtió que prohibir las remesas desde EE.UU., como anunció Donald Trump, puede desviar el dinero hacia canales informales más difíciles de controlar. En 2025 el país recibió US$3.130 millones en remesas, el 24% de su PIB, según el banco central.",
-      "porque": "Trump vinculó esos envíos con grupos armados sin presentar pruebas, mientras que Somalia y la IGAD (bloque regional de África oriental) piden proteger los canales legales. Para muchas familias, en un país con hambre extendida, las remesas son un sostén clave.",
+      "titulo": "EE.UU. saca a Sudáfrica y Ruanda de su programa sin aranceles",
+      "texto": "Trump firmó la salida de Sudáfrica y Ruanda de la AGOA (ley que da a países africanos acceso a EE.UU. sin aranceles) desde el 1 de enero. Sudáfrica exportó US$1.700 millones con ese beneficio en 2025, sobre todo autopartes, cítricos y vino, mientras que Ruanda vende café y minerales.",
+      "porque": "Washington usa el acceso a su mercado como forma de presión, mientras que el resto de África conserva el beneficio hasta 2028. Sudáfrica busca vender al área de libre comercio africana, China, India y Europa, donde sus cítricos compiten con los argentinos.",
       "bloque": "mundo",
       "dato": {
-        "texto": "Somalia tiene la costa nacional más larga de África, con más de 3.000 kilómetros, y desde marzo de 2024 integra la Comunidad de África Oriental.",
-        "fuente": "Comunidad de África Oriental"
+        "texto": "Sudáfrica fue el mayor exportador de cítricos del mundo en 2025, con 2,9 millones de toneladas, por delante de España, el segundo.",
+        "fuente": "Citrus Growers' Association of Southern Africa (asociación de citricultores), vía Engineering News"
       }
     },
     {
       "etiqueta": "OCEANÍA",
-      "titulo": "El dólar neozelandés se encamina a perder el 7% en 2026",
-      "texto": "La moneda de Nueva Zelanda, el dólar neozelandés, bajó 0,1% frente al dólar estadounidense y va camino a una caída anual del 7%, tras tocar el 17 de diciembre su nivel más bajo desde 2009. En diciembre, el banco central del país subió su tasa al 3%, la tercera suba del año.",
-      "porque": "Con tasas en EE.UU. más altas que en Nueva Zelanda, los capitales prefieren el dólar estadounidense; además, la economía crece poco y aún no hay acuerdo para formar gobierno. Una moneda débil favorece a los exportadores de lácteos, pero encarece lo importado.",
+      "titulo": "Ciberataques a Woolworths: menos ventas en Australia y Nueva Zelanda",
+      "texto": "La cadena de supermercados Woolworths informó que los ciberataques del 4 y el 8 de diciembre le restaron más de 1.000 millones de dólares australianos en ventas en tres semanas. En Nueva Zelanda el impacto fue de 90 millones de dólares neozelandeses y la venta online sigue sin funcionar.",
+      "porque": "Pocas cadenas concentran la venta de alimentos en ambos países, por lo que un ataque a una sola empresa afecta el abastecimiento de muchas familias. El caso muestra que la ciberseguridad ya es un riesgo financiero para el comercio minorista.",
       "bloque": "mundo",
       "dato": {
-        "texto": "En 2025 las exportaciones de Nueva Zelanda superaron por primera vez los 80.000 millones de dólares neozelandeses, con la leche en polvo, la manteca y el queso a la cabeza.",
-        "fuente": "Stats NZ, el instituto de estadística de Nueva Zelanda"
+        "texto": "Según la autoridad de competencia de Australia, Coles, Woolworths y Aldi están entre las cadenas de supermercados más rentables del mundo.",
+        "fuente": "Comisión Australiana de Competencia y del Consumidor"
       }
     }
   ]

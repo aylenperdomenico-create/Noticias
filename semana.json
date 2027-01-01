@@ -17,8 +17,13 @@
       "dia": "MIÉRCOLES 30",
       "titulo": "Minutas de la Reserva Federal y cierre del año local",
       "texto": "Las minutas de la Reserva Federal de EE.UU. anticiparon más subas de tasas y Wall Street bajó por tercer día. En la última rueda local del año, el riesgo país cerró por encima de 800 puntos y el Merval perdió más del 24% en dólares en 2026."
+    },
+    {
+      "dia": "JUEVES 31",
+      "titulo": "Suba del petróleo y cierre del año en Wall Street",
+      "texto": "El petróleo subió ante la posibilidad de nuevos ataques de EE.UU. a Irán y Wall Street bajó por cuarto día, aunque cerró 2026 con una suba del 6,1%. El Banco Central de la República Argentina compró US$17.148 millones en el año."
     }
   ],
-  "falta": "• Jueves 31: datos de la industria de China y del desempleo en EE.UU.",
+  "falta": "Viernes 1: feriado por Año Nuevo, con los mercados cerrados en Argentina y EE.UU.",
   "noticias": []
 }
