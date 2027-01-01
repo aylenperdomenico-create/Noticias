@@ -1,6 +1,6 @@
 {
-  "estado": "en_curso",
-  "titulo": "La semana hasta hoy",
+  "estado": "cerrado",
+  "titulo": "Resumen de la semana",
   "periodo": "Semana del 28 de diciembre al 1 de enero",
   "dias": [
     {
@@ -24,6 +24,31 @@
       "texto": "El petróleo subió ante la posibilidad de nuevos ataques de EE.UU. a Irán y Wall Street bajó por cuarto día, aunque cerró 2026 con una suba del 6,1%. El Banco Central de la República Argentina compró US$17.148 millones en el año."
     }
   ],
-  "falta": "Viernes 1: feriado por Año Nuevo, con los mercados cerrados en Argentina y EE.UU.",
-  "noticias": []
+  "falta": "",
+  "noticias": [
+    {
+      "etiqueta": "MERCADOS",
+      "titulo": "Wall Street cierra la semana con una baja de 2,2% en el S&P 500",
+      "texto": "El S&P 500 bajó en las cuatro ruedas de la semana y perdió 2,2%, hasta 7.265,61 puntos, mientras que el Nasdaq cayó 2,8% y el Dow Jones, 2%. Las minutas de la Reserva Federal de EE.UU. anticiparon más subas de tasas, y el índice cerró 2026 con un alza de 6,1%, la menor desde 2022.",
+      "porque": "Con la tasa del bono a 10 años por encima del 5%, la renta fija compite con las acciones y encarece el crédito. Para quien invierte desde Argentina, la baja llega a los CEDEARs, y las tasas altas en EE.UU. también presionan a los bonos emergentes."
+    },
+    {
+      "etiqueta": "GEOPOLÍTICA",
+      "titulo": "El ataque de EE.UU. a Cuba y la tensión con Irán mueven al petróleo",
+      "texto": "El lunes, EE.UU. bombardeó un astillero militar en La Habana y Cuba rompió relaciones diplomáticas. En el Golfo siguieron los ataques a petroleros y el jueves el WTI subió 5,91%, a US$80,87, ante informes de posibles nuevos ataques a Irán; el Brent cerró 2026 con un alza de más del 47%.",
+      "porque": "Cuba no importa crudo, por eso el precio reaccionó más al riesgo en el estrecho de Ormuz, paso clave del petróleo del Golfo. Un barril más caro alimenta la inflación global, aunque mejora los ingresos por las exportaciones de Vaca Muerta."
+    },
+    {
+      "etiqueta": "EMPRESAS",
+      "titulo": "La ley de chips y el robo de código a Google pesan en tecnológicas",
+      "texto": "Trump dijo que no firmará ni vetará la ley que limita la venta a China de chips de inteligencia artificial, que entraría en vigor en enero, y bajaron Nvidia y Micron. Además, Google confirmó el robo de código de dos modelos Gemini, lo que impulsó a acciones de ciberseguridad como CrowdStrike y Rubrik.",
+      "porque": "China es un mercado clave para la cadena de los chips, y perder esas ventas puede recortar ingresos de un sector con mucho peso en el Nasdaq. Eso se reflejó en los CEDEARs tecnológicos, mientras que la ciberseguridad ganó por el mayor gasto esperado."
+    },
+    {
+      "etiqueta": "ARGENTINA",
+      "titulo": "El riesgo país termina 2026 por encima de los 800 puntos",
+      "texto": "El riesgo país pasó de 792 puntos el jueves anterior a más de 800 en la última rueda del año, el miércoles, y sumó 250 puntos en 2026, mientras que el Merval perdió 24,1% en dólares en el año. El Banco Central de la República Argentina compró US$17.148 millones en 2026 y sus reservas cerraron en US$50.359 millones.",
+      "porque": "El 9 de enero vencen más de US$4.300 millones de los bonos Bonares y Globales, y un riesgo país alto encarece volver a financiarse. Las mayores reservas dan margen para pagar, aunque las tasas de EE.UU. por encima del 5% siguen presionando a los bonos."
+    }
+  ]
 }
